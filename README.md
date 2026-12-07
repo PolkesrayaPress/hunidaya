@@ -1,57 +1,276 @@
-# HUNIDAYA v1.6.2 (PWA)
+<p align="center"><img src="icons/icon-192.png" alt="Logo HUNIDAYA" width="96"></p>
 
-*Pahami kemampuanmu, rencanakan rumahmu.*
+<h1 align="center">HUNIDAYA</h1>
+<p align="center"><strong>Pahami kemampuanmu, rencanakan rumahmu.</strong><br>Asisten kesiapan pembiayaan rumah bagi pekerja berpenghasilan tidak tetap</p>
+<p align="center"><img alt="Versi" src="https://img.shields.io/badge/versi-1.6.5-329DD2"> <img alt="Status" src="https://img.shields.io/badge/status-CANDIDATE-orange"> <img alt="Platform" src="https://img.shields.io/badge/platform-PWA-080F1B"> <img alt="Bahasa" src="https://img.shields.io/badge/bahasa-Indonesia-329DD2"></p>
+<p align="center"><a href="https://polkesrayapress.github.io/hunidaya/">Buka HUNIDAYA</a> · <a href="https://polkesrayapress.github.io/hunidaya/#panduan">Panduan</a> · <a href="https://polkesrayapress.github.io/hunidaya/#keamanan">Keamanan</a> · <a href="CHANGELOG.md">Riwayat versi</a></p>
 
-Aplikasi cek kesiapan cicilan rumah bagi pekerja berpenghasilan tidak tetap. Semua perhitungan berjalan di perangkat pengguna. Tidak ada akun, tidak ada server, dan tidak ada data yang dikirim.
+![Lingkungan perumahan dengan pepohonan](assets/Housing.webp)
 
-## Isi folder
+*Foto ilustrasi: [Housing.jpg](https://commons.wikimedia.org/wiki/File:Housing.jpg) oleh Awtux, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Versi WebP dari unggahan (ukuran dan format berbeda dari JPEG asli), tanpa pengeditan tambahan pada batch ini. Hero aplikasi menggunakan pemotongan visual. Bukan foto penawaran rumah subsidi. Lihat [PHOTO_LICENSE.md](PHOTO_LICENSE.md).*
 
-| File | Fungsi |
+> **Status:** v1.6.5 Documentation & Attribution CANDIDATE, 7 Desember 2026. Prototipe independen, bukan layanan resmi BTN, BP Tapera atau lembaga pemberi kredit. Hasil simulasi bukan persetujuan kredit maupun nasihat keuangan personal. URL di atas merupakan alamat proyek existing; versi terpasang belum diverifikasi. Gunakan data sintetis untuk evaluasi kandidat.
+
+## Daftar isi
+
+1. [Tentang HUNIDAYA](#1-tentang-hunidaya)
+2. [Tujuan dan pengguna](#2-tujuan-dan-pengguna)
+3. [Fitur utama](#3-fitur-utama)
+4. [Cara menggunakan](#4-cara-menggunakan)
+5. [Metode dan keterbatasan](#5-metode-dan-keterbatasan)
+6. [Desain dan aksesibilitas](#6-desain-dan-aksesibilitas)
+7. [Arsitektur teknis](#7-arsitektur-teknis)
+8. [Privasi dan keamanan](#8-privasi-dan-keamanan)
+9. [Instalasi dan penggunaan offline](#9-instalasi-dan-penggunaan-offline)
+10. [Struktur repositori](#10-struktur-repositori)
+11. [Pengujian dan status rilis](#11-pengujian-dan-status-rilis)
+12. [Pembaruan dan rollback](#12-pembaruan-dan-rollback)
+13. [FAQ dan bantuan](#13-faq-dan-bantuan)
+14. [Roadmap dan tata kelola](#14-roadmap-dan-tata-kelola)
+15. [Sumber dan lisensi](#15-sumber-dan-lisensi)
+16. [Tim pengembang](#16-tim-pengembang)
+
+## 1. Tentang HUNIDAYA
+
+HUNIDAYA adalah aplikasi web ringan untuk membantu calon pembeli rumah memahami kesiapan dokumentasi, ketahanan keuangan, dan syarat awal program pembiayaan. Berbeda dari simulasi cicilan sederhana, aplikasi menggunakan catatan enam bulan serta skenario pendapatan menurun dan pengeluaran berat. Pengguna mendapatkan gambaran kondisi dan rencana persiapan, bukan prediksi keputusan bank.
+
+Gagasan dikembangkan oleh Tim Polkesraya untuk BTN Housingpreneur Batch 3. Penyebutan program dan bank tidak berarti terdapat kemitraan resmi, persetujuan, sertifikasi atau dukungan dari penyelenggara. Konsep awal mendokumentasikan rencana model B2B2C dan pilot dengan pendamping; keduanya masih rencana, bukan layanan berbayar aktif.
+
+## 2. Tujuan dan pengguna
+
+| Pengguna | Kebutuhan yang ditangani |
 |---|---|
-| `index.html` | Aplikasi lengkap (satu file) |
-| `manifest.webmanifest` | Nama, warna, dan ikon saat dipasang di ponsel |
-| `sw.js` | Service worker: aplikasi tetap terbuka tanpa internet |
-| `icons/` | Ikon 192, 512, maskable 512, dan ikon Apple 180 |
+| Pedagang, pekerja lepas, pekerja musiman | Memahami kondisi arus kas yang berubah dari bulan ke bulan |
+| Calon pembeli rumah pertama | Membandingkan simulasi, menyiapkan dokumen dan menabung |
+| Koperasi, komunitas atau pendamping | Mendampingi pengguna dengan persetujuan dan profil berkode |
+| Tim pengembang/evaluator | Menguji pengalaman penggunaan dengan data sintetis, menelusuri versi dan keterbatasan |
 
-## Cara terbit di GitHub Pages (sekitar 5 menit)
+Tujuan pembelajaran: membedakan kecocokan syarat awal dari kemampuan membayar, memahami risiko defisit, mengenali dokumen yang perlu disiapkan, dan menyusun langkah selanjutnya. Aplikasi tidak menggantikan penasihat keuangan, bank, ataupun verifikasi SLIK oleh pihak berwenang.
 
-1. Buat repositori baru, misalnya `hunidaya`, di akun atau organisasi GitHub Anda.
-2. Unggah **seluruh isi folder ini** (bukan foldernya) ke cabang `main`.
-3. Buka **Settings > Pages**, pilih **Deploy from a branch**, cabang `main`, folder `/ (root)`, lalu **Save**.
-4. Tunggu 1 sampai 2 menit. Alamatnya akan berbentuk `https://<nama-akun>.github.io/hunidaya/`.
+## 3. Fitur utama
 
-Service worker hanya berjalan di alamat `https://` atau `localhost`. Membuka `index.html` langsung dari folder tetap bisa dipakai, tetapi tanpa fitur pasang dan offline.
+| Fitur | Kegunaan |
+|---|---|
+| Beranda | Pengenalan manfaat, mulai dengan isian sendiri atau contoh |
+| Profil dan rumah | Lokasi, harga, umur, dokumen awal, tabungan, sewa/kos |
+| Catatan keuangan | Pemasukan bersih, pengeluaran, tabungan, jenis bukti selama enam bulan |
+| Ketahanan cicilan | Sisa kas normal, skenario ekstrem gabungan, penurunan pendapatan |
+| Harga rumah aman | Batas harga menurut aturan model, bukan penawaran pasar |
+| Rencana menuju Aman | Eksplorasi harga, tenor, uang muka dan target tabungan |
+| Kecocokan program | Pemeriksaan awal FLPP/KPP terpisah dari status finansial |
+| Indeks kesiapan dokumentasi | Penilaian kelengkapan catatan dan bukti, bukan credit scoring |
+| Ringkasan dan ekspor | Cetak, teks, JSON, berbagi, QR dengan persetujuan yang berlaku |
+| Rencana 30 hari | Langkah persiapan, daftar tugas dan kalender ICS |
+| Kamus istilah | 39 istilah dalam bahasa sehari-hari dan bantuan kontekstual |
+| Bacakan hasil | Ringkasan suara jika layanan perangkat mendukung |
+| Mode pendamping | Simpan profil berkode, lihat rekap, ekspor CSV/JSON atas persetujuan, hapus profil |
+| Uji pengguna | Kuesioner sebelum/sesudah, kemudahan, komentar dan ekspor dengan kode serta versi |
+| Demo | Contoh Bu Rina dan alur demonstrasi |
+| Panduan dan keamanan | Petunjuk penggunaan, batas model, pengelolaan data dan risiko |
+| Tema terang/gelap dan PWA | Preferensi tampilan, pemasangan dan cache offline pada browser yang mendukung |
 
-## Cara pasang di ponsel
+## 4. Cara menggunakan
 
-- **Android (Chrome):** buka alamatnya, ketuk menu titik tiga, pilih **Tambahkan ke layar utama** atau **Instal aplikasi**.
-- **iPhone (Safari):** buka alamatnya, ketuk tombol **Bagikan**, pilih **Tambahkan ke Layar Utama**.
+1. Buka beranda. Untuk belajar tanpa data pribadi, pilih **Coba contoh dulu**. Untuk simulasi pribadi setelah memahami batas aplikasi, pilih **Mulai dengan data saya**. Jangan gunakan data nyata dalam pengujian kandidat.
+2. Pada **Profil dan rumah**, tentukan harga, wilayah, umur, tabungan dan jawaban syarat awal. Isi sewa/kos dengan benar agar tidak dihitung ganda saat pindah rumah.
+3. Pada **Catatan keuangan**, isi enam bulan pemasukan bersih (setelah modal usaha), pengeluaran, tabungan dan bukti yang dimiliki. Jangan memasukkan nilai tebakan atau menganggap data yang tidak diketahui sebagai nol.
+4. Pada **Cek kemampuan bayar**, perhatikan uang muka, tenor, biaya awal, pengeluaran rumah baru, skenario pendapatan turun, serta keterbatasan cadangan. Bandingkan harga dan rencana menuju Aman.
+5. Pada **Pilihan pembiayaan**, lihat syarat awal FLPP/KPP serta kemampuan membayar secara terpisah. Konfirmasikan ketentuan aktual dengan bank.
+6. Pada **Ringkasan kesiapan**, baca hasil dan langkah 30 hari. Berikan persetujuan sebelum tindakan ekspor yang memerlukannya; periksa isi dan tujuan sebelum berbagi.
 
-Setelah dibuka sekali dengan internet, aplikasi tetap bisa dipakai tanpa internet.
+**Navigasi:** `#beranda`, `#panduan`, `#keamanan`, `#app`; demo `#demo` dan `?demo=1`. Dalam simulasi tersedia lima langkah dan bagian Cara hitung dan sumber. Tema dapat diganti melalui tombol pada header. Mode pendamping serta uji pengguna berada pada Alat tambahan.
 
-## Fitur baru di v1.3
+### Penggunaan pendamping dan uji pengguna
 
-Versi 1.3.1 mengganti nama dari JEJAK CICIL menjadi HUNIDAYA. Versi 1.3.2 mengganti kunci penyimpanan hasil uji pengguna menjadi `hunidaya.uji.v1`; sesi lama dipindahkan otomatis saat aplikasi pertama kali dibuka, lalu kunci lama dihapus.
+Jelaskan tujuan, data yang disimpan, dan siapa yang dapat mengakses perangkat sebelum meminta izin. Gunakan kode anggota, bukan identitas lengkap. Simpan, buka kembali, atau hapus profil melalui Mode pendamping. Kode yang sudah terpakai membutuhkan konfirmasi sebelum penggantian. Persetujuan ekspor diminta tersendiri. Uji pengguna berisi lima pertanyaan sebelum dan sesudah, penilaian kemudahan serta isian singkat. Data mentah evaluasi bukan materi publik dan tidak perlu diunggah ke repositori. Gunakan kode dan data sintetis dalam pengujian teknis.
 
-- **Putar demo:** menjalankan contoh Bu Rina melewati 5 langkah dalam 15 adegan, sekitar 105 detik. Tombol Jeda, Kembali, Lanjut, dan Selesai tersedia; tombol Esc menghentikan demo. Alamat yang diakhiri `#demo` langsung memutar demo, berguna untuk merekam video.
-- **Bantuan istilah (v1.4):** tombol "Bantuan istilah" membuka kamus 39 istilah (FLPP, SBUM, KPP, DSR, plafon, SLIK, dan lainnya) dalam bahasa sehari-hari, bisa dicari dan dikelompokkan. Tanda tanya kecil di samping isian langsung membuka penjelasan istilah itu.
-- **Tampilan buku kas (v1.6):** isi aplikasi tampil sebagai satu lembar seperti buku kas, dengan garis baris biru dan garis margin merah. Blok pembuka gelap tetap dipertahankan. Kotak hanya dipakai untuk status dan peringatan. Fungsi dan hitungan tidak berubah.
-- **Pemasukan bersih (v1.6):** kolom catatan bulanan kini bernama "Pemasukan bersih", dengan tombol tanda tanya yang menjelaskan cara mengisinya untuk pedagang, pekerja lepas atau remote, dan karyawan, serta peringatan agar biaya bersama seperti internet tidak dicatat dua kali.
-- **Harga rumah yang aman (v1.5):** di Langkah 3, aplikasi mencari harga rumah tertinggi yang masih berstatus Aman dan Waspada dengan data pengguna. Bila angkanya jauh di bawah batas wilayah, aplikasi menjelaskan penyebabnya (tabungan atau cicilan).
-- **Rencana menuju Aman (v1.5):** kotak "bagaimana jika" untuk mencoba harga, tenor, uang muka, dan kemampuan menabung tanpa mengubah isian utama. Hasilnya: tambahan tabungan yang dibutuhkan dan perkiraan lama menabung, atau saran harga dan tenor bila cicilan yang terlalu besar. Usia lunas di atas 65 tahun diberi peringatan.
-- **Rencana persiapan 30 hari (v1.5):** di Langkah 5, daftar langkah berurutan (bukti transaksi, NPWP, NIB, cek SLIK, menabung, ke bank) disusun dari jawaban pengguna. Bisa diunduh sebagai file kalender `.ics` setelah pengguna setuju.
-- **Bacakan hasil (v1.5):** tombol "Bacakan" membacakan ringkasan dengan suara bahasa Indonesia di perangkat. Bila perangkat belum punya suara Indonesia, aplikasi memberi tahu cara memasangnya.
-- **Mode pendamping (v1.5):** untuk kader, koperasi, atau petugas. Menyimpan banyak profil anggota dengan kode (tanpa nama) di perangkat pendamping, setelah anggota setuju. Tersedia tabel ringkas, rekap `.csv`, ekspor `.json`, dan hapus semua.
-- **Uji pengguna:** 5 pertanyaan sebelum dan sesudah memakai aplikasi (skala 1 sampai 5), ditambah satu pertanyaan kemudahan dan dua isian singkat. Hasil disimpan di perangkat dengan kode peserta tanpa nama, lalu bisa diunduh sebagai `.csv` atau `.json`.
-- **Bilah panduan uji (v1.6.1):** selama sesi uji, bilah gelap di bawah layar menunjukkan "langkah X dari 5" dengan tombol "Lanjut ke langkah berikutnya". Di Langkah 5 tombolnya menjadi "Isi jawaban akhir". Tombol contoh, demo, mode pendamping, dan cetak disembunyikan selama sesi agar peserta memakai datanya sendiri. Label "Uji berjalan" di atas bisa diketuk untuk kembali ke kuesioner. Kartu "Mulai sesi uji baru" kini memuat urutan empat tahap untuk pendamping. Di Langkah 5 ada juga tombol cadangan "Isi jawaban akhir" di atas hasil. File ekspor uji kini mencatat `"versi": "1.6.1"` agar sesi dari versi lama bisa dibedakan.
-- **Pertanyaan sewa di Langkah 1 (v1.6.2):** "Sekarang tinggal di rumah kontrakan atau kos?" kini ditanyakan di profil, dengan isian besar sewa yang langsung terhubung ke perhitungan. Bila belum dijawab, Langkah 3 dan 5 menampilkan peringatan bahwa hasil bisa terlalu berat. Temuan uji: dua peserta yang mengontrak mengisi sewa lama Rp0 karena kolomnya tersembunyi di pengaturan Langkah 3. Semua file ekspor kini mencatat versi 1.6.2.
-- **Ringkasan lebih lengkap (v1.6.1):** teks ringkasan dan file rapor kini memuat sisa uang di bulan pemasukan terendah dan saat pemasukan turun, bukan hanya bulan biasa.
-- **Bagikan ringkasan:** teks ringkasan tanpa nama lewat menu bagikan ponsel atau salin, serta kode QR yang bisa dipindai pendamping. Keduanya baru aktif setelah pengguna mencentang persetujuan.
+## 5. Metode dan keterbatasan
 
-## Memperbarui aplikasi
+HUNIDAYA memberikan tiga hasil independen:
 
-Jika `index.html` diubah, naikkan juga nama cache di baris kedua `sw.js` (misalnya `hunidaya-v1.5`). Tanpa itu, ponsel yang sudah memasang aplikasi bisa tetap memakai versi lama.
+| Hasil | Arti |
+|---|---|
+| Kesiapan dokumentasi | Indikator catatan, bukti, kebiasaan menabung dan dokumen dasar |
+| Ketahanan finansial | Status Aman, Waspada atau Berisiko menurut asumsi model |
+| Kecocokan program | Syarat awal program menurut isian, bukan keputusan bank |
 
-## Lisensi pihak ketiga
+Untuk cicilan anuitas, bentuk dasar perhitungan adalah `P × r / (1 - (1 + r)^(-n))`, dengan pokok pinjaman P, bunga per periode r dan jumlah periode n. Rincian biaya, parameter produk, sisa kas dan penilaian mengikuti mesin hitung existing di `index.html`. Skenario ekstrem menggabungkan pemasukan minimum dan pengeluaran maksimum, yang dapat berasal dari bulan berbeda; ini bukan satu bulan aktual. Model juga menguji penurunan pemasukan (default 20%). Status dihitung konservatif tanpa mengandalkan SBUM yang belum pasti. KPP memakai dua masa bunga dengan asumsi pascasubsidi yang dapat diatur. Batas FLPP, KPP, tenor, usia dan wilayah harus dicek kembali terhadap aturan resmi yang berlaku.
 
-Pembuat kode QR: *QR Code Generator for JavaScript*, Kazuhiko Arase, lisensi MIT (tercantum di dalam `index.html`).
+**Batas penting:** kebijakan cadangan pada mesin existing masih perlu validasi, termasuk kemungkinan status Aman saat cadangan nol bila skenario model tidak defisit. Klasifikasi tidak menjamin kemampuan membayar saat kejadian di luar model. Angka harga aman dapat jauh lebih rendah dari harga rumah di pasar. Penghasilan, dokumen, SLIK, suku bunga, syarat dan persetujuan akhir tetap diperiksa bank.
+
+### Contoh pembelajaran
+
+Profil Bu Rina adalah data simulasi, bukan pengguna nyata. Pitch deck mencatat contoh rumah Rp182 juta, estimasi cicilan FLPP sekitar Rp1.189.108, sisa kas normal sekitar Rp160.892, dan skenario ekstrem gabungan sekitar minus Rp1.439.108. Angka ini adalah ilustrasi dari baseline, bukan hasil uji domain baru atau jaminan. Parameter dan hasil finansial tidak diubah pada v1.6.5.
+
+## 6. Desain dan aksesibilitas
+
+Antarmuka mengutamakan pengguna awam: halaman pengenalan terpisah, label langkah pada navigasi mobile, bahasa sehari-hari, bantuan istilah, serta isian per bulan pada layar kecil. Palet existing: navy `#080F1B`, azure `#329DD2`, vermilion `#FF4C2B`, permukaan terang dan mode gelap `#101828`. Preferensi tema disimpan lokal jika penyimpanan tersedia. Google Fonts memakai fallback sistem bila font jaringan tidak tersedia. Foto hero lokal dan atribusi ditampilkan bersama. Footer memuat tiga pengembang di kiri pada halaman publik serta simulasi, mengikuti alur dokumen agar tidak menutup formulir. Pengujian aksesibilitas menyeluruh dan lintas perangkat belum selesai.
+
+## 7. Arsitektur teknis
+
+HTML, CSS dan JavaScript tanpa framework tambahan; PWA dengan manifest, ikon dan service worker. Tidak ada backend aplikasi, akun, database pusat, API AI berbayar atau proses build wajib.
+
+```mermaid
+flowchart TD
+  A[Beranda dan panduan] --> B[Simulasi lima langkah]
+  B --> C[Validasi input dan mesin hitung lokal]
+  C --> D[Kesiapan dokumentasi]
+  C --> E[Ketahanan keuangan]
+  C --> F[Syarat awal program]
+  D --> G[Ringkasan dan rencana persiapan]
+  E --> G
+  F --> G
+  G --> H[Ekspor atas persetujuan]
+  B --> I[Mode pendamping dan uji pengguna]
+  I --> J[LocalStorage browser]
+  K[Service worker] --> L[Cache aset PWA dalam scope]
+```
+
+| Komponen | Tanggung jawab |
+|---|---|
+| `index.html` | UI existing, halaman publik, domain finansial, pengelolaan profil, demo dan ekspor |
+| `assets/ux.css` | Layout, tema dan responsivitas termasuk footer |
+| `assets/ux.js` | Navigasi fragmen, preferensi tema, pintasan dan fallback foto |
+| `sw.js` | Cache shell dan aset lokal, namespace per scope pemasangan |
+| `manifest.webmanifest` | Identitas dan konfigurasi pemasangan PWA |
+| `assets/Housing.webp` | Foto hero lokal dengan atribusi CC BY 4.0 |
+
+Isian utama berada dalam memori selama sesi dan tidak dijanjikan bertahan setelah reload. Data pendamping: `hunidaya.dampingan.v1`. Data uji: `hunidaya.uji.v1` (migrasi dari `jejakcicil.uji.v1` existing). Preferensi tema: `hunidaya.ui.theme.v1`. Nama kunci dan schema tidak diubah dalam batch ini.
+
+## 8. Privasi dan keamanan
+
+Perhitungan berlangsung dalam browser. Data profil berkode dan jawaban uji yang disimpan masih dapat bersifat pribadi. Tidak ada enkripsi khusus aplikasi atau login yang melindungi localStorage. Jangan gunakan perangkat bersama untuk data nyata; gunakan kunci layar, persetujuan, minimisasi data, dan hapus profil/hasil uji serta berkas unduhan saat tidak dibutuhkan.
+
+Foto hero dilayani dari paket yang sama, bukan hotlink Wikimedia. Font Google masih dapat menerima permintaan eksternal; penyedia hosting/font dapat memperoleh informasi teknis jaringan. Tautan atribusi atau referensi mengarah keluar jika dibuka. Fitur suara bergantung pada layanan perangkat dan dapat menggunakan jaringan. Ekspor, clipboard, kalender, QR, cetak dan berbagi melibatkan aplikasi lain; hasil berada di luar kendali HUNIDAYA setelah dibagikan. Jangan menyertakan NIK, rekening, kata sandi atau slip gaji. Tidak ada kemampuan penghapusan data jarak jauh.
+
+Hardening existing mencakup isolasi cache per scope, penghindaran tabrakan kode profil, persetujuan ekspor dan penanganan gagal simpan pendamping. Risiko perangkat bersama, penyimpanan multi-tab, fitur suara serta modul uji pengguna masih memerlukan pengujian lebih lanjut. Tidak ada klaim kepatuhan hukum atau audit independen. Baca [halaman keamanan](https://polkesrayapress.github.io/hunidaya/#keamanan).
+
+## 9. Instalasi dan penggunaan offline
+
+### GitHub Pages
+
+1. Cadangkan versi yang sedang terpasang; uji kandidat di origin staging HTTPS yang terisolasi menggunakan data sintetis. Jangan memakai origin produksi bersama untuk data percobaan.
+2. Ekstrak ZIP. Unggah seluruh isi paket ke root repositori staging, termasuk `assets/` dan `icons/`. Jangan hanya mengganti `index.html`.
+3. Pilih **Settings > Pages > Deploy from a branch**, cabang yang disetujui dan folder `/ (root)`. Periksa hasil deployment melalui GitHub Pages.
+4. Buka alamat staging, cek versi, foto, footer, panduan, keamanan, kedua tema, kelima langkah simulasi serta fitur pendamping. Promosi produksi hanya atas keputusan pemilik dan setelah gate wajib dipenuhi.
+
+### Pasang di ponsel
+
+- Android (Chrome atau browser yang mendukung): buka URL HTTPS, pilih **Instal aplikasi** atau **Tambahkan ke layar utama** bila tersedia.
+- iPhone (Safari): buka URL HTTPS, **Bagikan > Tambahkan ke Layar Utama** bila tersedia.
+
+PWA membutuhkan HTTPS atau localhost, service worker aktif dan precache berhasil. Setelah membuka aplikasi online, uji mode pesawat dan buka kembali. Hero WebP, ilustrasi fallback, CSS, JS, manifest dan ikon masuk daftar cache. Font atau suara yang bergantung jaringan mungkin tidak tersedia. Membuka HTML dari folder lokal dapat menampilkan aplikasi tetapi tidak membuktikan instalasi PWA. Offline aktual kandidat belum diuji.
+
+## 10. Struktur repositori
+
+```text
+hunidaya/
+├── index.html
+├── sw.js
+├── manifest.webmanifest
+├── assets/
+│   ├── ux.css
+│   ├── ux.js
+│   ├── Housing.webp
+│   └── hero-fallback.svg
+├── icons/
+│   ├── icon-192.png
+│   ├── icon-512.png
+│   ├── maskable-512.png
+│   └── apple-touch-icon.png
+├── README.md
+├── PHOTO_LICENSE.md
+├── CHANGELOG.md
+├── TEST_REPORT.md
+├── RELEASE_MANIFEST.json
+└── ROLLBACK.md
+```
+
+Seluruh berkas runtime di atas harus diterbitkan bersamaan. Dokumentasi juga dapat berada di root repositori, tetapi tidak perlu masuk precache. Tidak ada database pengguna, kredensial, atau data penelitian mentah dalam paket ini. Badge README menggunakan layanan Shields.io jika GitHub merendernya; bukan dependensi runtime aplikasi.
+
+## 11. Pengujian dan status rilis
+
+Kandidat ini memakai POLKESRAYA AI ENGINEERING v2.0-alpha3 dengan scope terfokus: dokumentasi, foto dan kredit pengembang. Mesin hitung, parameter regulasi, fitur, kunci penyimpanan dan ikon dipertahankan. [TEST_REPORT.md](TEST_REPORT.md) memuat bukti aktual kandidat ini. [RELEASE_MANIFEST.json](RELEASE_MANIFEST.json) memuat hash file runtime. PASS dari versi lama adalah bukti historis, bukan kelulusan kandidat ini.
+
+| Uji penerimaan staging | Kriteria |
+|---|---|
+| Beranda dan foto | Foto lokal tampil, atribusi terbaca, tidak ada request gambar Wikimedia |
+| Footer | Ketiga nama benar, kiri bawah, tidak menutupi konten pada mobile |
+| Tema | Foto dan footer terbaca pada terang dan gelap; pilihan bertahan setelah reload |
+| Navigasi | Panduan, keamanan, simulasi dan demo tetap berfungsi |
+| Regresi | Profil Bu Rina, FLPP/KPP, harga aman, ekspor dan pendamping tidak berubah |
+| Instalasi PWA | Cache baru, mode pesawat, pembaruan dari v1.6.4, rollback dan preservasi data |
+| Keamanan | Persetujuan ekspor, data sintetis, pengujian akses perangkat dan penyimpanan |
+
+Domain pembiayaan, pengujian browser penuh, aksesibilitas, offline, multi-tab, upgrade dan rollback nyata masih harus dituntaskan sebelum STABLE. Status kandidat bukan izin deployment.
+
+### Bukti historis dari pitch deck
+
+Slide 4 melaporkan uji awal enam pengguna dengan data sendiri, skor pemahaman penilaian diri 1,8 menjadi 4,1 pada skala lima. Slide 2 melaporkan uji sensitivitas 1.000 profil sintetis. Dokumen persiapan juri menyebut 88 tes otomatis. Data mentah dan suite historis tidak terdapat dalam paket ini; hasil tersebut tidak diverifikasi ulang dan tidak membuktikan dampak pada populasi, persetujuan KPR atau penurunan kredit macet.
+
+## 12. Pembaruan dan rollback
+
+Untuk pembaruan, pertahankan salinan rilis lama, unggah aset secara konsisten, dan naikkan versi cache saat runtime berubah. Tutup semua tab/jendela PWA lama agar worker baru dapat aktif sesuai siklus browser. Jangan menghapus seluruh Cache Storage atau localStorage origin bersama. Data pendamping dan uji perlu dicadangkan hanya dengan izin yang sah dan perlindungan file.
+
+Bila kandidat gagal, kembalikan runtime v1.6.4 yang tepat, tutup tab lama dan verifikasi pembaruan serta data dengan fixture sintetis. Jangan kembali ke worker v1.6.2 yang memiliki risiko penghapusan cache lintas aplikasi. Lihat [ROLLBACK.md](ROLLBACK.md).
+
+## 13. FAQ dan bantuan
+
+| Pertanyaan | Jawaban |
+|---|---|
+| Apakah status Aman berarti KPR pasti diterima? | Tidak. Status mengikuti model dan asumsi simulasi; keputusan bank terpisah. |
+| Apakah harus memiliki akun? | Tidak. Aplikasi berjalan di browser tanpa akun aplikasi. |
+| Apakah rumah pada foto merupakan rumah subsidi? | Tidak ada klaim demikian. Foto hanya ilustrasi. |
+| Apakah bisa dipakai tanpa internet? | Dirancang bisa setelah cache berhasil dipasang; uji mode pesawat terlebih dahulu. |
+| Mengapa versi lama masih muncul? | Worker lama mungkin masih aktif; tutup seluruh tab/jendela lama, buka lagi dan cek versi. Jangan hapus semua data origin. |
+| Apakah data otomatis tersimpan? | Isian simulasi utama tidak dijanjikan bertahan setelah reload. Profil pendamping, hasil uji dan tema menggunakan penyimpanan lokal sesuai fungsi. |
+| Apakah data aman jika perangkat dipinjam? | Tidak dijamin. Gunakan perangkat pribadi, minimisasi data dan hapus saat selesai. |
+| Bagaimana melaporkan bug? | Gunakan kanal pengelola proyek atau Issues repositori jika tersedia. Sertakan versi, browser, langkah, hasil aktual/harapan, dan screenshot yang telah disamarkan. Jangan sertakan data keuangan nyata. |
+
+## 14. Roadmap dan tata kelola
+
+| Versi | Ruang lingkup | Status |
+|---|---|---|
+| 1.6.2 | Baseline PWA | Historis |
+| 1.6.3 | Engineering Hardening | Kandidat historis |
+| 1.6.4 | User Experience: beranda, panduan, keamanan, tema | Kandidat historis |
+| 1.6.5 | README lengkap, foto lokal, kredit tim | CANDIDATE |
+| 1.7 | Financial Intelligence: definisi skenario, cadangan, validasi parameter | Usulan |
+| 1.8 | Pilot Edition: pendamping, privasi, evaluasi | Usulan |
+| 2.0 | Institutional Edition setelah pilot | Usulan |
+
+Perubahan formula, data sensitif, arsitektur, atau deployment membutuhkan keputusan pemilik sesuai risiko. Pertahankan prinsip tanpa backend wajib, desain existing, validasi domain dan bukti aktual per versi. Rilis STABLE menunggu pengujian wajib dan penyelesaian temuan Critical/High; tidak ada klaim kelulusan karena sekadar sintaks valid.
+
+## 15. Sumber dan lisensi
+
+### Referensi domain
+
+- [BP Tapera: KPR FLPP](https://www.tapera.go.id/kpr-flpp/).
+- [BTN: KPP sisi permintaan](https://www.btn.co.id/id/business/produk-komersial/kredit-usaha-mikro-kecil-menengah/kredit-program-perumahan-btn-sisi-permintaan).
+- Permenko Perekonomian 13/2025 dan Permen PKP 13/2025, sebagaimana dicantumkan pada bagian Cara hitung dan sumber existing.
+- Pitch deck HUNIDAYA BTN Housingpreneur Batch 3 dan dokumen pertanyaan tajam juri, sebagai dokumentasi konsep dan bukti historis internal.
+
+Rujukan ini bukan pernyataan bahwa semua ketentuan masih berlaku pada tanggal rilis. Rekonsiliasi parameter dengan sumber resmi merupakan pekerjaan tersendiri.
+
+### Aset dan hak penggunaan
+
+| Aset | Ketentuan |
+|---|---|
+| Foto hero | Housing.jpg oleh Awtux, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); [sumber](https://commons.wikimedia.org/wiki/File:Housing.jpg) dan [catatan lisensi](PHOTO_LICENSE.md) |
+| QR Code Generator for JavaScript | Kazuhiko Arase, MIT; pemberitahuan lisensi di source existing |
+| IBM Plex Sans | Font eksternal Google Fonts; penggunaan dan lisensi font mengikuti penyedia dan proyek font masing-masing |
+| Kode, identitas dan materi HUNIDAYA | Tidak ada lisensi open-source keseluruhan yang ditetapkan dalam paket baseline; jangan menganggap lisensi foto berlaku bagi seluruh aplikasi |
+
+## 16. Tim pengembang
+
+**Tim Polkesraya** (sesuai pitch deck HUNIDAYA, slide 1)
+
+| Nama | Peran dalam tim |
+|---|---|
+| Deddy Eko Heryanto, S.T. | Ketua |
+| Yetti Wira Citerawati SY, S.Gz, M.Pd. | Anggota |
+| Rizky Kusuma Wardani, S.Si, M.BioMed. | Anggota |
+
+Identitas tim dicantumkan pada footer website. HUNIDAYA merupakan prototipe independen; penyebutan Tim Polkesraya tidak menyatakan pengesahan institusi atau kemitraan bank.
+
+<p align="center"><strong>HUNIDAYA</strong><br>Pahami kemampuanmu, rencanakan rumahmu.</p>
