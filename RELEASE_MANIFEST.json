@@ -1,7 +1,7 @@
 {
   "project_id": "HUNIDAYA",
-  "candidate": "1.6.5 Documentation & Attribution CANDIDATE",
-  "baseline_sha256": "d1905dfcf64c07f5e2eb813147409fbc05b066a228cc12f69cb5027caf014de3",
+  "candidate": "1.6.7 Red Accent Edition CANDIDATE",
+  "baseline_sha256": "fe556bf641c56556891c1afa8ebb1d0e8d484cde00fa5ee255c05a835a7473e1",
   "runtime_files": {
     "assets/Housing.webp": {
       "sha256": "ab7d8a93dbde43b359ba313ec53c425a3497567f739efdb10b5077d2f6cfc6f0",
@@ -12,8 +12,8 @@
       "bytes": 940
     },
     "assets/ux.css": {
-      "sha256": "496ab4a6f40d7e5081ee4a4c4a85895fa6ded3262f6dcfd87bd384740ecd65a4",
-      "bytes": 14643
+      "sha256": "25fb4de1f55dae6b6f0919601d4ce178edcba2e82d518c0bed7c1adb89853771",
+      "bytes": 19151
     },
     "assets/ux.js": {
       "sha256": "1d679dfa89bd6ca4f7b46e568453baf59ca7b0cf7b9897744b0ff71a0654d485",
@@ -36,7 +36,7 @@
       "bytes": 3412
     },
     "index.html": {
-      "sha256": "05ef7206ad78d253a51cb2c76b01ff83b79e3482d2b865442c9974f8cc38d814",
+      "sha256": "f719b6fe4d919aabdc29b06b6ae81b9a0f5bc0381a68a140b4ce2847ec024a46",
       "bytes": 222704
     },
     "manifest.webmanifest": {
@@ -44,7 +44,7 @@
       "bytes": 875
     },
     "sw.js": {
-      "sha256": "e4617d97ed3335e9ddc54bd1e5627f5120e345fb48f5d9c45bb7c043c7cb6b80",
+      "sha256": "b6e2dfb1acffefb61bad503b73029be0f1305e28d1a7073405b6aef1950caeed",
       "bytes": 1545
     }
   },

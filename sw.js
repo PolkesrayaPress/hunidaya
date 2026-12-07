@@ -1,7 +1,7 @@
-/* HUNIDAYA v1.6.5: cache hanya untuk scope pemasangan ini. */
+/* HUNIDAYA v1.6.7: cache hanya untuk scope pemasangan ini. */
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = 'hunidaya-shell:' + SCOPE.href + ':';
-const CACHE = PREFIX + '1.6.5';
+const CACHE = PREFIX + '1.6.7';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './assets/ux.css', './assets/ux.js', './assets/hero-fallback.svg', './assets/Housing.webp'].map(p => new URL(p,SCOPE).href);
 const INDEX = new URL('index.html',SCOPE).href;
 self.addEventListener('install', e => {

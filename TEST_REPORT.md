@@ -1,35 +1,33 @@
-# TEST REPORT | HUNIDAYA v1.6.5 CANDIDATE
+# TEST REPORT | HUNIDAYA v1.6.7 CANDIDATE
 
-Baseline SHA-256: `d1905dfcf64c07f5e2eb813147409fbc05b066a228cc12f69cb5027caf014de3`
+Batch HUN-UI-03; framework POLKESRAYA AI ENGINEERING v2.0-alpha3; baseline SHA-256 `fe556bf641c56556891c1afa8ebb1d0e8d484cde00fa5ee255c05a835a7473e1`; candidate CSS SHA-256 `25fb4de1f55dae6b6f0919601d4ce178edcba2e82d518c0bed7c1adb89853771`. Environment Python, tinycss2, BeautifulSoup and Node --check. No application scripts executed.
 
-Candidate runtime identity: `index.html` SHA-256 `05ef7206ad78d253a51cb2c76b01ff83b79e3482d2b865442c9974f8cc38d814`; exact runtime hashes in RELEASE_MANIFEST.json. Environment: Python, BeautifulSoup, Pillow, Node.js syntax check. No application script executed. Scope: README, local hero, attribution, footer and version/cache update.
+AC01 baseline lock; AC02 approved red expansion only; AC03 selected contrast/print guard; AC04 preserve behavior and assets; AC05 candidate package and rollback.
 
-| ID | Status | Actual / criteria |
-|---|---|---|
-| S01 | PASS | Baseline SHA-256 and CRC verified; no unsafe paths or symlinks. |
-| S02 | PASS | WebP decodes at 2048 × 945; bytes identical to uploaded photo. |
-| S03 | PASS | Hero source relative, width/height correct, attribution source and license links present; remote image URL removed. |
-| S04 | PASS | Photo in service worker precache and version 1.6.5; previous worker logic otherwise unchanged. |
-| S05 | PASS | Both public and app footers have all three exact names in order. |
-| S06 | PASS | Existing inline JS identical after version-only normalization. |
-| S07 | PASS | Original inline style and external CSS prefix unchanged; UX JS identical. |
-| S08 | PASS | All static IDs preserved in exact order, no duplicates. |
-| S09 | PASS | Manifest and icons byte-identical. |
-| S10 | PASS | Security text correctly distinguishes local hero and external font. |
-| S11 | PASS | README root includes 16 sections, photo and license, developer names and candidate version; local file references exist. |
-| JS01 | PASS | node --check inline-1: exit 0. |
-| JS02 | PASS | node --check inline-2: exit 0. |
-| JS03 | PASS | node --check inline-3: exit 0. |
-| JS04 | PASS | node --check inline-4: exit 0. |
-| JS05 | PASS | node --check inline-5: exit 0. |
-| JS06 | PASS | node --check inline-6: exit 0. |
-| JS07 | PASS | node --check inline-7: exit 0. |
-| JS08 | PASS | node --check inline-8: exit 0. |
-| JS09 | PASS | node --check ux.js: exit 0. |
-| JS10 | PASS | node --check sw.js: exit 0. |
-| R01 | NOT_RUN | Actual image rendering / footer layout / light-dark / device accessibility in browser |
-| R02 | NOT_RUN | HTTPS installation, cache upgrade, offline and rollback |
-| R03 | NOT_RUN | Full functional regression, localStorage persistence and domain validation |
-| R04 | BLOCKED | Historical 88-test suite absent from baseline |
+| ID | AC | Status | Criterion | Actual |
+|---|---|---|---|---|
+| T01 | AC01 | PASS | Baseline matches checkpoint; CRC and safe paths | SHA fe556bf641c56556891c1afa8ebb1d0e8d484cde00fa5ee255c05a835a7473e1; CRC None |
+| T02 | AC02 | PASS | CSS append-only, screen-only | Baseline CSS prefix unchanged; one screen media rule appended |
+| T03 | AC03 | PASS | No CSS syntax/declaration parser errors | Parsed 18 rules; errors [] |
+| T04 | AC04 | PASS | HTML and inline scripts identical except version | Reverse version normalization byte-identical |
+| T05 | AC04 | PASS | Service worker unchanged except version/cache | Reverse version normalization byte-identical |
+| T06 | AC04 | PASS | All other files preserved including image/manifest/JS | Identical: PHOTO_LICENSE.md, assets/Housing.webp, assets/hero-fallback.svg, assets/ux.js, icons/apple-touch-icon.png, icons/icon-192.png, icons/icon-512.png, icons/maskable-512.png, manifest.webmanifest |
+| T07 | AC02 | PASS | Static target selectors exist; KPI generated from existing JS template | {'.huni-header nav a': 4, '.huni-public .btn-primary': 3, '.content .btn-primary:not(#btnDemo)': 6, '.huni-intro .huni-kicker': 1, '.huni-public section:not(.huni-note) > h2': 7, '.huni-subhead h1': 2, '.content .sec-head h2': 8, '.huni-feature': 12, '.huni-steps li': 9, '.huni-symbol': 12, '.nav button.active .numb': 1, '.content #overviewKpis': 1, '.huni-footer': 1, '.huni-app-footer': 1, '.huni-developers strong': 2}; KPI template found in render code |
+| T08 | AC03 | PASS | Selected normal text pairs >= 4.5:1 | Red action/nav (navy text): 5.78; Red hover (navy text): 4.94; Light heading on white: 5.58; Light heading on paper: 4.77; Light red badge: 4.92; Dark heading on navy: 10.78; Dark heading on dark paper: 9.97; Dark footer/heading on panel: 8.34; Dark red badge: 6.78 |
+| JS01 | AC04 | PASS | Node --check (syntax only) | exit 0; 30016 chars |
+| JS02 | AC04 | PASS | Node --check (syntax only) | exit 0; 56660 chars |
+| JS03 | AC04 | PASS | Node --check (syntax only) | exit 0; 18163 chars |
+| JS04 | AC04 | PASS | Node --check (syntax only) | exit 0; 12522 chars |
+| JS05 | AC04 | PASS | Node --check (syntax only) | exit 0; 22455 chars |
+| JS06 | AC04 | PASS | Node --check (syntax only) | exit 0; 3020 chars |
+| JS07 | AC04 | PASS | Node --check (syntax only) | exit 0; 2164 chars |
+| JS08 | AC04 | PASS | Node --check (syntax only) | exit 0; 240 chars |
+| JS09 | AC04 | PASS | Node --check (syntax only) | exit 0; 3484 chars |
+| JS10 | AC04 | PASS | Node --check (syntax only) | exit 0; 1545 chars |
+| T09 | AC05 | PASS | Runtime manifest matches all 11 runtime files; no changes outside scope | All hashes and byte sizes recomputed |
+| R01 | AC02/03 | NOT_RUN | Visual review all four views, desktop/mobile, light/dark, focus/hover | No browser render in this batch |
+| R02 | AC04/05 | NOT_RUN | HTTPS PWA upgrade/offline/rollback, theme and data persistence | No runtime |
+| R03 | AC04 | NOT_RUN | Full functional and financial regression/domain validation | No runtime or domain approval |
+| R04 | AC04 | BLOCKED | Historical 88-test suite | Not available |
 
-21 scoped static/syntax PASS checks. No browser/runtime claims. Prior v1.6.4 results historical only. Final ZIP CRC, path checks and manifest verification reported externally in project checkpoint.
+Prior PASS results are historical only. Static tests do not establish rendered contrast across all components or user acceptance. No deployment.

@@ -1,5 +1,5 @@
-# Rollback v1.6.5 to v1.6.4
-1. Keep the original v1.6.4 ZIP (SHA-256 `d1905dfcf64c07f5e2eb813147409fbc05b066a228cc12f69cb5027caf014de3`) and back up actual deployed runtime. Test only in isolated staging with synthetic data; obtain authorization before production actions.
-2. Replace runtime with exact v1.6.4 files (index.html, sw.js, manifest, icons and assets). The new Housing.webp may remain unused. Note that v1.6.4 uses an external photo reference and SVG fallback.
-3. Close all HUNIDAYA tabs/windows; reopen, verify version, worker activation, five steps, themes, and mentor/research data. Do not clear entire origin caches or localStorage. Export sensitive data only with permission and protect any exported file.
-4. If rollback fails, stop and document the issue. Avoid v1.6.2's broad cache-deletion worker. Actual rollback not yet verified.
+# Rollback v1.6.7 to v1.6.6
+1. Keep baseline ZIP SHA-256 `fe556bf641c56556891c1afa8ebb1d0e8d484cde00fa5ee255c05a835a7473e1`; back up the deployed runtime. Use isolated HTTPS staging and synthetic data.
+2. Restore exact v1.6.6 runtime files, in particular index.html, assets/ux.css and sw.js. Do not clear origin-wide caches or localStorage.
+3. Close old tabs and installed windows; reopen after worker update and verify version, light/dark, photo, footer, routes and stored test profiles.
+4. Runtime rollback not tested. No production action authorized or performed.

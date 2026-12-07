@@ -2,14 +2,14 @@
 
 <h1 align="center">HUNIDAYA</h1>
 <p align="center"><strong>Pahami kemampuanmu, rencanakan rumahmu.</strong><br>Asisten kesiapan pembiayaan rumah bagi pekerja berpenghasilan tidak tetap</p>
-<p align="center"><img alt="Versi" src="https://img.shields.io/badge/versi-1.6.5-329DD2"> <img alt="Status" src="https://img.shields.io/badge/status-CANDIDATE-orange"> <img alt="Platform" src="https://img.shields.io/badge/platform-PWA-080F1B"> <img alt="Bahasa" src="https://img.shields.io/badge/bahasa-Indonesia-329DD2"></p>
+<p align="center"><img alt="Versi" src="https://img.shields.io/badge/versi-1.6.7-FF4C2B"> <img alt="Status" src="https://img.shields.io/badge/status-CANDIDATE-orange"> <img alt="Platform" src="https://img.shields.io/badge/platform-PWA-080F1B"> <img alt="Bahasa" src="https://img.shields.io/badge/bahasa-Indonesia-329DD2"></p>
 <p align="center"><a href="https://polkesrayapress.github.io/hunidaya/">Buka HUNIDAYA</a> · <a href="https://polkesrayapress.github.io/hunidaya/#panduan">Panduan</a> · <a href="https://polkesrayapress.github.io/hunidaya/#keamanan">Keamanan</a> · <a href="CHANGELOG.md">Riwayat versi</a></p>
 
 ![Lingkungan perumahan dengan pepohonan](assets/Housing.webp)
 
 *Foto ilustrasi: [Housing.jpg](https://commons.wikimedia.org/wiki/File:Housing.jpg) oleh Awtux, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Versi WebP dari unggahan (ukuran dan format berbeda dari JPEG asli), tanpa pengeditan tambahan pada batch ini. Hero aplikasi menggunakan pemotongan visual. Bukan foto penawaran rumah subsidi. Lihat [PHOTO_LICENSE.md](PHOTO_LICENSE.md).*
 
-> **Status:** v1.6.5 Documentation & Attribution CANDIDATE, 7 Desember 2026. Prototipe independen, bukan layanan resmi BTN, BP Tapera atau lembaga pemberi kredit. Hasil simulasi bukan persetujuan kredit maupun nasihat keuangan personal. URL di atas merupakan alamat proyek existing; versi terpasang belum diverifikasi. Gunakan data sintetis untuk evaluasi kandidat.
+> **Status:** v1.6.7 Red Accent Edition CANDIDATE, 7 Desember 2026. Prototipe independen, bukan layanan resmi BTN, BP Tapera atau lembaga pemberi kredit. Hasil simulasi bukan persetujuan kredit maupun nasihat keuangan personal. URL di atas merupakan alamat proyek existing; versi terpasang belum diverifikasi. Gunakan data sintetis untuk evaluasi kandidat.
 
 ## Daftar isi
 
@@ -100,11 +100,11 @@ Untuk cicilan anuitas, bentuk dasar perhitungan adalah `P × r / (1 - (1 + r)^(-
 
 ### Contoh pembelajaran
 
-Profil Bu Rina adalah data simulasi, bukan pengguna nyata. Pitch deck mencatat contoh rumah Rp182 juta, estimasi cicilan FLPP sekitar Rp1.189.108, sisa kas normal sekitar Rp160.892, dan skenario ekstrem gabungan sekitar minus Rp1.439.108. Angka ini adalah ilustrasi dari baseline, bukan hasil uji domain baru atau jaminan. Parameter dan hasil finansial tidak diubah pada v1.6.5.
+Profil Bu Rina adalah data simulasi, bukan pengguna nyata. Pitch deck mencatat contoh rumah Rp182 juta, estimasi cicilan FLPP sekitar Rp1.189.108, sisa kas normal sekitar Rp160.892, dan skenario ekstrem gabungan sekitar minus Rp1.439.108. Angka ini adalah ilustrasi dari baseline, bukan hasil uji domain baru atau jaminan. Parameter dan hasil finansial tidak diubah pada v1.6.7.
 
 ## 6. Desain dan aksesibilitas
 
-Antarmuka mengutamakan pengguna awam: halaman pengenalan terpisah, label langkah pada navigasi mobile, bahasa sehari-hari, bantuan istilah, serta isian per bulan pada layar kecil. Palet existing: navy `#080F1B`, azure `#329DD2`, vermilion `#FF4C2B`, permukaan terang dan mode gelap `#101828`. Preferensi tema disimpan lokal jika penyimpanan tersedia. Google Fonts memakai fallback sistem bila font jaringan tidak tersedia. Foto hero lokal dan atribusi ditampilkan bersama. Footer memuat tiga pengembang di kiri pada halaman publik serta simulasi, mengikuti alur dokumen agar tidak menutup formulir. Pengujian aksesibilitas menyeluruh dan lintas perangkat belum selesai.
+Antarmuka mengutamakan pengguna awam: halaman pengenalan terpisah, label langkah pada navigasi mobile, bahasa sehari-hari, bantuan istilah, serta isian per bulan pada layar kecil. Palet existing: navy `#080F1B`, azure `#329DD2`, vermilion `#FF4C2B`, permukaan terang dan mode gelap `#101828`. Header dan hero tetap navy; merah existing diperluas pada tombol aksi utama, menu aktif, judul, nomor langkah, kartu dan footer. Biru dipertahankan sebagai aksen sekunder, warna informasi dan identitas. Status finansial dan chart tidak diubah; mode gelap tetap menggunakan #101828. Warna ini merupakan palet HUNIDAYA dari source awal dan pitch deck, bukan klaim standar merek BTN resmi. Preferensi tema disimpan lokal jika penyimpanan tersedia. Google Fonts memakai fallback sistem bila font jaringan tidak tersedia. Foto hero lokal dan atribusi ditampilkan bersama. Footer memuat tiga pengembang di kiri pada halaman publik serta simulasi, mengikuti alur dokumen agar tidak menutup formulir. Pengujian aksesibilitas menyeluruh dan lintas perangkat belum selesai.
 
 ## 7. Arsitektur teknis
 
@@ -190,7 +190,7 @@ Seluruh berkas runtime di atas harus diterbitkan bersamaan. Dokumentasi juga dap
 
 ## 11. Pengujian dan status rilis
 
-Kandidat ini memakai POLKESRAYA AI ENGINEERING v2.0-alpha3 dengan scope terfokus: dokumentasi, foto dan kredit pengembang. Mesin hitung, parameter regulasi, fitur, kunci penyimpanan dan ikon dipertahankan. [TEST_REPORT.md](TEST_REPORT.md) memuat bukti aktual kandidat ini. [RELEASE_MANIFEST.json](RELEASE_MANIFEST.json) memuat hash file runtime. PASS dari versi lama adalah bukti historis, bukan kelulusan kandidat ini.
+Kandidat ini memakai POLKESRAYA AI ENGINEERING v2.0-alpha3 dengan scope terfokus: perluasan penggunaan merah existing atas permintaan pemilik, tanpa perubahan fungsi, layout atau palet dasar. Mesin hitung, parameter regulasi, fitur, kunci penyimpanan dan ikon dipertahankan. [TEST_REPORT.md](TEST_REPORT.md) memuat bukti aktual kandidat ini. [RELEASE_MANIFEST.json](RELEASE_MANIFEST.json) memuat hash file runtime. PASS dari versi lama adalah bukti historis, bukan kelulusan kandidat ini.
 
 | Uji penerimaan staging | Kriteria |
 |---|---|
@@ -199,7 +199,7 @@ Kandidat ini memakai POLKESRAYA AI ENGINEERING v2.0-alpha3 dengan scope terfokus
 | Tema | Foto dan footer terbaca pada terang dan gelap; pilihan bertahan setelah reload |
 | Navigasi | Panduan, keamanan, simulasi dan demo tetap berfungsi |
 | Regresi | Profil Bu Rina, FLPP/KPP, harga aman, ekspor dan pendamping tidak berubah |
-| Instalasi PWA | Cache baru, mode pesawat, pembaruan dari v1.6.4, rollback dan preservasi data |
+| Instalasi PWA | Cache baru, mode pesawat, pembaruan dari v1.6.6, rollback dan preservasi data |
 | Keamanan | Persetujuan ekspor, data sintetis, pengujian akses perangkat dan penyimpanan |
 
 Domain pembiayaan, pengujian browser penuh, aksesibilitas, offline, multi-tab, upgrade dan rollback nyata masih harus dituntaskan sebelum STABLE. Status kandidat bukan izin deployment.
@@ -212,7 +212,7 @@ Slide 4 melaporkan uji awal enam pengguna dengan data sendiri, skor pemahaman pe
 
 Untuk pembaruan, pertahankan salinan rilis lama, unggah aset secara konsisten, dan naikkan versi cache saat runtime berubah. Tutup semua tab/jendela PWA lama agar worker baru dapat aktif sesuai siklus browser. Jangan menghapus seluruh Cache Storage atau localStorage origin bersama. Data pendamping dan uji perlu dicadangkan hanya dengan izin yang sah dan perlindungan file.
 
-Bila kandidat gagal, kembalikan runtime v1.6.4 yang tepat, tutup tab lama dan verifikasi pembaruan serta data dengan fixture sintetis. Jangan kembali ke worker v1.6.2 yang memiliki risiko penghapusan cache lintas aplikasi. Lihat [ROLLBACK.md](ROLLBACK.md).
+Bila kandidat gagal, kembalikan runtime v1.6.6 yang tepat, tutup tab lama dan verifikasi pembaruan serta data dengan fixture sintetis. Jangan kembali ke worker v1.6.2 yang memiliki risiko penghapusan cache lintas aplikasi. Lihat [ROLLBACK.md](ROLLBACK.md).
 
 ## 13. FAQ dan bantuan
 
@@ -235,6 +235,8 @@ Bila kandidat gagal, kembalikan runtime v1.6.4 yang tepat, tutup tab lama dan ve
 | 1.6.3 | Engineering Hardening | Kandidat historis |
 | 1.6.4 | User Experience: beranda, panduan, keamanan, tema | Kandidat historis |
 | 1.6.5 | README lengkap, foto lokal, kredit tim | CANDIDATE |
+| 1.6.6 | Pemulihan palet navy, biru dan merah | CANDIDATE |
+| 1.6.7 | Perluasan aksen merah existing pada antarmuka terang dan gelap | CANDIDATE |
 | 1.7 | Financial Intelligence: definisi skenario, cadangan, validasi parameter | Usulan |
 | 1.8 | Pilot Edition: pendamping, privasi, evaluasi | Usulan |
 | 2.0 | Institutional Edition setelah pilot | Usulan |

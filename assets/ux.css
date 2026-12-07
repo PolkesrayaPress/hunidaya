@@ -20,3 +20,80 @@ body:not(.huni-in-app) #testBar,body:not(.huni-in-app) #demoBar{display:none!imp
 .huni-developers{flex:0 1 360px;min-width:0;text-align:left;overflow-wrap:anywhere}.huni-developers strong{display:block;color:var(--text);margin-bottom:4px}.huni-developers p{margin:0;color:var(--muted)}.huni-developers ul{list-style:none;margin:6px 0 0;padding:0;color:var(--body);line-height:1.65}.huni-footer>div:last-child,.huni-app-footer>div:last-child{flex:1 1 260px;min-width:0}.huni-app-footer{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;text-align:left}.huni-app-footer p{margin:0 0 4px}.huni-photo-frame img[hidden]{display:none!important}
 @media(max-width:540px){.huni-app-footer{display:block}.huni-app-footer>div+div{margin-top:16px}}
 @media print{.huni-app-footer{display:none!important}}
+
+/* v1.6.6 | Brand palette lock: source v1.6.2 + pitch deck.
+   Presentation colors only; keep routes, layout, print and storage intact. */
+@media screen {
+  :root:not([data-huni-theme=dark]) {
+    --paper:#E9EEF2; --rule:#BFDDEE; --rule2:#E1EEF6;
+  }
+  :root { --header:var(--ink); }
+  :root[data-huni-theme=dark] { --header:var(--ink); }
+  .huni-header { background:var(--header); border-bottom-color:var(--azure); }
+  .huni-header .huni-brand { color:#FFFFFF; }
+  .huni-header nav a { color:#DCE6F2; }
+  .huni-header nav a:hover { background:var(--ink3); color:#FFFFFF; }
+  .huni-header nav a[aria-current=page] { background:var(--azure); color:var(--ink); box-shadow:inset 0 -3px 0 var(--verm); }
+  .huni-header nav a.huni-app-link { background:var(--azure); color:var(--ink); }
+  .huni-header nav a.huni-app-link:hover { background:#8FD0F0; color:var(--ink); }
+  .huni-header .theme-btn { background:var(--ink2); color:#FFFFFF; border-color:#8FA3BC; }
+  .huni-header .theme-btn:hover { background:var(--ink3); border-color:var(--azure); }
+  .huni-intro { background:var(--ink); color:#FFFFFF; border-color:var(--ink3); box-shadow:inset 0 3px 0 var(--verm); }
+  .huni-intro h1 { color:#FFFFFF; }
+  .huni-intro .huni-kicker { color:#8FD0F0; }
+  .huni-intro p,.huni-intro .huni-photo figcaption { color:#C3D0DF; }
+  .huni-intro .huni-photo figcaption a { color:#8FD0F0; }
+  .huni-intro .huni-cta .btn:not(.btn-primary) { background:var(--ink2); color:#FFFFFF; border-color:#8FA3BC; }
+  .huni-intro .huni-cta .btn:not(.btn-primary):hover { background:var(--ink3); border-color:var(--azure); }
+  .huni-header :focus-visible,.huni-intro :focus-visible { outline-color:#FFFFFF; }
+  .huni-feature,.huni-steps li,.huni-public details { border-top-color:var(--azure); }
+  .huni-footer,.huni-app-footer { border-top-color:var(--azure); }
+  .huni-note { border-left-color:var(--verm); }
+  :root:not([data-huni-theme=dark]) .content { background:var(--surface); }
+  .content .card,.content .kpi,.content .prog-card { border-top-color:var(--azure); }
+  .content .btn-primary:hover,.huni-cta .btn-primary:hover { background:#2689BB; color:var(--ink); }
+  .nav button.active { box-shadow:inset 0 -2px 0 var(--verm); }
+}
+
+/* v1.6.7 | Red Accent Edition: approved expansion of existing vermilion.
+   Brand actions and emphasis only. Keep semantic statuses, charts, print and layout. */
+@media screen {
+  /* Brand frame and navigation */
+  .huni-header { box-shadow:inset 0 -3px 0 var(--verm); border-bottom-color:var(--verm); }
+  .huni-header nav a[aria-current=page],
+  .huni-header nav a.huni-app-link[aria-current=page] {
+    background:var(--verm); color:var(--ink); font-weight:700;
+    box-shadow:inset 0 -3px 0 var(--azure);
+  }
+  .huni-header nav a[aria-current=page]:hover,
+  .huni-header nav a.huni-app-link[aria-current=page]:hover {
+    background:#F03E1D; color:var(--ink);
+  }
+  /* Main tasks red; example/help and the non-active simulation link retain blue/neutral. */
+  .huni-public .btn-primary, .content .btn-primary:not(#btnDemo) {
+    background:var(--verm); border-color:var(--verm); color:var(--ink);
+  }
+  .huni-public .huni-cta .btn-primary:hover,
+  .content .btn-primary:not(#btnDemo):hover {
+    background:#F03E1D; border-color:#F03E1D; color:var(--ink);
+  }
+  /* Red hierarchy for public content, not financial indicators. */
+  .huni-intro { box-shadow:inset 0 6px 0 var(--verm); }
+  .huni-intro .huni-kicker, .hero .eyebrow { color:#FFAE9D; }
+  .huni-public .huni-kicker:not(.huni-intro .huni-kicker),
+  .huni-public section:not(.huni-note) > h2,
+  .huni-subhead h1, .content .sec-head h2 { color:var(--verm-d); }
+  .huni-feature, .huni-steps li, .huni-public details {
+    border-top-color:var(--verm); box-shadow:inset 0 2px 0 var(--verm);
+  }
+  .huni-symbol { background:var(--verm-l); color:var(--verm-d); }
+  .huni-public details summary::marker { color:var(--verm-d); }
+  /* Simulation: preserve status pills, scenario cards and chart meaning. */
+  .nav button.active .numb { background:var(--verm); border-color:var(--verm); color:var(--ink); }
+  .nav button.active { box-shadow:inset 0 -3px 0 var(--verm); }
+  .content .stepcount { background:var(--verm-l); color:var(--verm-d); }
+  .content .card, .content .kpi, .content .prog-card { border-top-color:var(--verm); }
+  .content .kpi { box-shadow:inset 0 2px 0 var(--verm); }
+  .huni-footer, .huni-app-footer { border-top-color:var(--verm); box-shadow:inset 0 2px 0 var(--verm); }
+  .huni-developers strong { color:var(--verm-d); }
+}
