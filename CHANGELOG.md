@@ -1,3 +1,9 @@
+# v1.9.0-beta2 | UI & Pedia Regression | CANDIDATE
+- Seluruh tombol HTML dan tautan aksi mendapat ikon lokal (ikon existing dipertahankan), termasuk kontrol dinamis. Hover terang/gelap memakai palet existing; garis bawah dihapus, focus tetap terlihat.
+- 114 definisi Pedia diperluas; ID, kategori dan alias dipertahankan.
+- Cache versi dan dua aset baru; tidak ada perubahan rumus atau penyimpanan.
+- Pengujian terfokus lulus; integrasi penuh, domain dan PWA belum diuji.
+
 # 1.9.0-beta1 | 2026-12-09 | CANDIDATE
 - Fix: shell cache version coherence for index, backup and assets; 503 when installed shell is missing; no eager activation.
 - Fix: user-study persistence before UI transition, stale/unreadable storage guard, escaped participant code and numeric score validation, shared post transition. No auto-deletion of legacy key. Existing active data format retained. Neutral wording for changes in mean.

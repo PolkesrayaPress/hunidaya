@@ -1,3 +1,6 @@
+# Review beta2 (scope presentation)
+No new storage, network, data collection or access controls. SVG paths constant; DOM API, not innerHTML; existing handlers untouched. Backup CSP unchanged. Static review only; independent security, actual app, PWA and multi-tab remain open. Prior findings below remain relevant and not revalidated.
+
 # HUN-INTEG-01 | Defensive review (single model)
 Scope: inspected source paths in GRAPH.json. No penetration test, no real data, no actual browser execution. Findings are STATIC unless linked to executed synthetic assertions.
 

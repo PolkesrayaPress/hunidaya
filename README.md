@@ -2,14 +2,14 @@
 
 <h1 align="center">HUNIDAYA</h1>
 <p align="center"><strong>Pahami kemampuanmu, rencanakan rumahmu.</strong><br>Asisten kesiapan pembiayaan rumah bagi pekerja berpenghasilan tidak tetap</p>
-<p align="center"><img alt="Versi" src="https://img.shields.io/badge/versi-1.9.0--beta1-FF4C2B"> <img alt="Status" src="https://img.shields.io/badge/status-CANDIDATE-orange"> <img alt="Platform" src="https://img.shields.io/badge/platform-PWA-080F1B"> <img alt="Bahasa" src="https://img.shields.io/badge/bahasa-Indonesia-329DD2"></p>
+<p align="center"><img alt="Versi" src="https://img.shields.io/badge/versi-1.9.0--beta2-FF4C2B"> <img alt="Status" src="https://img.shields.io/badge/status-CANDIDATE-orange"> <img alt="Platform" src="https://img.shields.io/badge/platform-PWA-080F1B"> <img alt="Bahasa" src="https://img.shields.io/badge/bahasa-Indonesia-329DD2"></p>
 <p align="center"><a href="https://polkesrayapress.github.io/hunidaya/">Buka HUNIDAYA</a> · <a href="https://polkesrayapress.github.io/hunidaya/#panduan">Panduan</a> · <a href="https://polkesrayapress.github.io/hunidaya/#keamanan">Keamanan</a> · <a href="CHANGELOG.md">Riwayat versi</a></p>
 
 ![Lingkungan perumahan dengan pepohonan](assets/Housing.webp)
 
 *Foto ilustrasi: [Housing.jpg](https://commons.wikimedia.org/wiki/File:Housing.jpg) oleh Awtux, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Versi WebP dari unggahan (ukuran dan format berbeda dari JPEG asli), tanpa pengeditan tambahan pada batch ini. Hero aplikasi menggunakan pemotongan visual. Bukan foto penawaran rumah subsidi. Lihat [PHOTO_LICENSE.md](PHOTO_LICENSE.md).*
 
-> **Status:** v1.9.0-beta1 Integration & Security Validation CANDIDATE, 9 Desember 2026. Prototipe independen, bukan layanan resmi BTN, BP Tapera atau lembaga pemberi kredit. Hasil simulasi bukan persetujuan kredit maupun nasihat keuangan personal. URL di atas merupakan alamat proyek existing; versi terpasang belum diverifikasi. Gunakan data sintetis untuk evaluasi kandidat.
+> **Status:** v1.9.0-beta2 UI & Pedia Regression CANDIDATE, 9 Desember 2026. Prototipe independen, bukan layanan resmi BTN, BP Tapera atau lembaga pemberi kredit. Hasil simulasi bukan persetujuan kredit maupun nasihat keuangan personal. URL di atas merupakan alamat proyek existing; versi terpasang belum diverifikasi. Gunakan data sintetis untuk evaluasi kandidat.
 
 ## Daftar isi
 
@@ -207,6 +207,8 @@ hunidaya/
 │   ├── ux.js
 │   ├── reserve.js
 │   ├── test-store.js
+│   ├── action-icons.js
+│   ├── action-ui.css
 │   ├── mentor-guard.js
 │   ├── mentor-dashboard.js
 │   ├── mentor-dashboard.css
@@ -235,6 +237,7 @@ hunidaya/
 ├── SPEC_v1.9.0-alpha3.md
 ├── SPEC_v1.9.0-beta1.md
 ├── SECURITY_REVIEW.md
+├── PEDIA_114.md
 ├── UAT_INTEGRATION.md
 ├── THREAT_MODEL_BACKUP.md
 ├── SPEC_v1.8.0-alpha2.md
@@ -249,7 +252,13 @@ Seluruh berkas runtime di atas harus diterbitkan bersamaan. Dokumentasi juga dap
 
 ## 11. Pengujian dan status rilis
 
-### Perbaikan integrasi beta1
+### Perbaikan UI dan Pedia beta2
+
+- Ikon lokal pada tombol dan tautan aksi statis/dinamis, perubahan warna saat hover, tanpa garis bawah. Fokus keyboard tetap terlihat.
+- 114 istilah ditulis ulang dalam paragraf 50–59 kata, dengan contoh dan kaitan. Lihat [PEDIA_114.md](PEDIA_114.md).
+- Palet dan mesin finansial lama tetap dipertahankan. Pengujian browser terisolasi, bukan aplikasi penuh.
+
+### Perbaikan integrasi beta1 (historis)
 
 - Worker melayani HTML, halaman cadangan dan aset shell dari cache versi yang sama. Pembaruan tidak memaksa aktivasi saat tab lama masih terbuka. Jika cache hilang, pesan 503 tampil alih-alih mencampur versi. Tutup semua jendela aplikasi, buka kembali saat online; jika masih gagal, minta pengelola melakukan unregister worker khusus scope aplikasi dan reload. Jangan hapus seluruh data situs. Pemasangan saat berkas di server belum konsisten tetap berisiko; publikasi harus satu paket.
 - Uji pengguna menyimpan setiap perubahan tahap sebelum memperbarui state atau menyatakan sukses. Jika penyimpanan gagal atau snapshot sudah berubah, tidak ada penulisan yang disengaja ke data lama. Gunakan satu tab; pemeriksaan snapshot bukan penguncian atomik. Kode peserta di-escape, skor lama divalidasi. Data tidak terbaca tidak otomatis dihapus.
@@ -259,7 +268,7 @@ Seluruh berkas runtime di atas harus diterbitkan bersamaan. Dokumentasi juga dap
 Lihat [UAT_INTEGRATION.md](UAT_INTEGRATION.md) untuk langkah pengujian end-to-end dan [SECURITY_REVIEW.md](SECURITY_REVIEW.md) untuk risiko tersisa.
 
 
-**Untuk hasil kandidat 1.9.0-beta1, baca [TEST_REPORT.md](TEST_REPORT.md).** Angka dan catatan versi sebelumnya adalah historis, bukan kelulusan kandidat ini.
+**Untuk hasil kandidat 1.9.0-beta2, baca [TEST_REPORT.md](TEST_REPORT.md).** Angka dan catatan versi sebelumnya adalah historis, bukan kelulusan kandidat ini.
 
 Kandidat ini memakai POLKESRAYA AI ENGINEERING v2.1-alpha1 dengan scope terfokus: konsistensi cache PWA dan integritas penyimpanan Uji pengguna, tanpa penambahan fitur bisnis, perubahan skema data, kuis, mesin klasifikasi finansial atau palet dasar. Mesin hitung, parameter regulasi, fitur, kunci penyimpanan dan ikon dipertahankan. [TEST_REPORT.md](TEST_REPORT.md) memuat bukti aktual kandidat ini. [RELEASE_MANIFEST.json](RELEASE_MANIFEST.json) memuat hash file runtime. PASS dari versi lama adalah bukti historis, bukan kelulusan kandidat ini.
 
@@ -318,6 +327,7 @@ Bila kandidat gagal, kembalikan seluruh runtime v1.9.0-alpha3 yang tepat, tutup 
 | 1.9.0-alpha2 | Privacy Hardening: salinan file ekspor terenkripsi | CANDIDATE |
 | 1.9.0-alpha3 | Mentoring Dashboard: ringkasan terpisah, kebutuhan tindak lanjut dan filter | CANDIDATE (historis) |
 | 1.9.0-beta1 | Integration & Security Validation: cache konsisten, simpan sesi tervalidasi | CANDIDATE |
+| 1.9.0-beta2 | UI & Pedia Regression: ikon, hover, tanpa garis bawah, 114 definisi diperluas | CANDIDATE |
 | 1.9.0-alpha1 | Community & Mentoring: pemeriksaan konflik tab | CANDIDATE (historis) |
 | 1.8.0-alpha2 | Quiz & Literacy Expansion: 48 soal, 6 kategori | CANDIDATE (historis) |
 | 1.9 | Pendamping, privasi, evaluasi | Usulan |

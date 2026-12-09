@@ -1,8 +1,8 @@
-/* HUNIDAYA v1.9.0-beta1: cache hanya untuk scope pemasangan ini. */
+/* HUNIDAYA v1.9.0-beta2: cache hanya untuk scope pemasangan ini. */
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = 'hunidaya-shell:' + SCOPE.href + ':';
-const CACHE = PREFIX + '1.9.0-beta1';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './assets/ux.css', './assets/ux.js', './assets/planning.js', './assets/reserve.js', './assets/mentor-guard.js', './assets/mentor-dashboard.js', './assets/test-store.js', './assets/mentor-dashboard.css', './backup.html', './assets/backup.css', './assets/backup-crypto.js', './assets/backup-ui.js', './assets/readiness.js', './assets/quiz.js', './assets/readiness.css', './assets/hero-fallback.svg', './assets/Housing.webp'].map(p => new URL(p,SCOPE).href);
+const CACHE = PREFIX + '1.9.0-beta2';
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './assets/ux.css', './assets/action-ui.css', './assets/action-icons.js', './assets/ux.js', './assets/planning.js', './assets/reserve.js', './assets/mentor-guard.js', './assets/mentor-dashboard.js', './assets/test-store.js', './assets/mentor-dashboard.css', './backup.html', './assets/backup.css', './assets/backup-crypto.js', './assets/backup-ui.js', './assets/readiness.js', './assets/quiz.js', './assets/readiness.css', './assets/hero-fallback.svg', './assets/Housing.webp'].map(p => new URL(p,SCOPE).href);
 const INDEX = new URL('index.html',SCOPE).href;
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(url => new Request(url,{cache:'reload'})))));

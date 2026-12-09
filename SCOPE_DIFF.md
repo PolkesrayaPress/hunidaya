@@ -1,2 +1,7 @@
-# HUN-INTEG-01 scope diff
-Runtime: 3 existing files changed (index.html: study and study bar, script import, version; sw.js: versioned shell coherence; backup.html: version only), 1 new assets/test-store.js; 20 existing runtime files byte-identical. Full HTML comparison outside permitted spans identical after version/import normalization. No domain, CSS, image, manifest, quiz, mentor, storage key/schema changes. Existing study record values not modified on load. No automatic legacy delete, old key retained. Tests and documentation updated; old reports preserved as historical, not re-run. No unauthorized data access or deployment. Design freeze preserved structurally; visual/runtime NOT_RUN.
+# Scope diff | beta2
+- index.html: glossary 114 definitions and selected contextual examples, modal title, version literals and link/script references only.
+- backup.html: version and self-hosted stylesheet/script references; CSP unchanged.
+- sw.js: cache version and two new precache entries only.
+- assets/action-icons.js, assets/action-ui.css: new presentation layer. DOM observation covers regenerated buttons/links and relabeled controls; local SVG with hidden decorative semantics; no action handlers, network or storage. Existing SVG/image retained. Generic arrow if action cannot be inferred. No icons on native browser selectors.
+- 21 existing runtime files byte-identical; all existing financial code, storage contracts and styles outside authorized edits exact. New UI CSS loaded last, brand tokens unchanged; focus remains visible; disabled state unchanged. User requested no underlining, inline links differentiated with weight and icons where appropriate.
+- Pedia content draft educational, references checked selectively; no changes to regulatory parameters. Domain expert review pending. All old version evidence historical.

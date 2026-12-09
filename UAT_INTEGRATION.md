@@ -1,4 +1,4 @@
-# HUNIDAYA beta1 | Staging UAT (all NOT_RUN)
+# HUNIDAYA beta2 | Staging UAT (all NOT_RUN)
 Run on isolated HTTPS origin/scope using synthetic profiles only. Record version, browser/device, steps, actual/expected, evidence and PASS/FAIL. No data from real members, no production action. Use initial baseline and upgraded candidate, not just screenshots.
 
 | ID | Steps | Acceptance criteria |
@@ -12,8 +12,11 @@ Run on isolated HTTPS origin/scope using synthetic profiles only. Record version
 | UAT07 | Two tabs study and mentor, change snapshot and attempt save; Web Locks enabled/disabled | stale writes rejected when detected; test atomicity and document unsupported races; no false success |
 | UAT08 | Mentor synthetic profiles: save/open/filter/delete/consent exports; cancel and reload | action targets correct profile, filter not data scope, old data protected; no silent deletion |
 | UAT09 | Encrypt/decrypt synthetic JSON; wrong passphrase, tampered HUNIBAK, size limit | original bytes restored only on valid file/password; no network payload; download flow works |
-| UAT10 | Install alpha3, activate beta1 after all old tabs close, offline root/index?demo=1 and backup; inspect same-scope cache and unrelated cache | same version shell, assets and exports; no unrelated cache deletion; no worker mixing |
-| UAT11 | Simulate failed deployment/missing asset in separate staging; recover and rollback | explicit error, restore full alpha3, no user-data removal; verify after reopening all clients |
+| UAT10 | Install beta1, activate beta2 from beta1 after all old tabs close, offline root/index?demo=1 and backup; inspect same-scope cache and unrelated cache | same version shell, assets and exports; no unrelated cache deletion; no worker mixing |
+| UAT11 | Simulate failed deployment/missing asset in separate staging; recover and rollback | explicit error, restore full beta1, no user-data removal; verify after reopening all clients |
 | UAT12 | Domain and privacy review by authorized qualified reviewer | authoritative program terms, formulas and classifications validated; sensitive storage/export policy approved |
 
 Required test coverage includes negative cases, browser developer console and actual offline/online transitions. User-reported results should retain USER_REPORTED provenance; do not mark them as automated PASS. No STABLE unless all required gates met.
+
+## UI tambahan beta2 (NOT_RUN pada integrasi penuh)
+UAT13: semua halaman termasuk dialog Pedia, tombol yang dibuat ulang, demo, Uji pengguna, pendamping, cadangan, menu dan link; verifikasi ikon sesuai, hover berubah, tidak ada garis bawah, fokus jelas, label tidak terpotong, tindakan dan keyboard tetap bekerja, disabled tetap tidak aktif. UAT14: periksa 114 istilah, pencarian singkatan/kata majemuk, kategori dan tombol bantuan, isi dan contoh, 360/390/768/1440 kedua tema; review ahli.

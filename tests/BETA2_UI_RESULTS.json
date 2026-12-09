@@ -1,0 +1,272 @@
+[
+  {
+    "test": "UI01 all static controls have icon",
+    "status": "PASS",
+    "actual": {
+      "total": 110,
+      "missing": [],
+      "dupes": 0
+    }
+  },
+  {
+    "test": "UI02 decorative aria and focus",
+    "status": "PASS",
+    "actual": null
+  },
+  {
+    "test": "UI03 all links/buttons no underline",
+    "status": "PASS",
+    "actual": null
+  },
+  {
+    "test": "UI04 dynamic button icon and handler preserved",
+    "status": "PASS",
+    "actual": null
+  },
+  {
+    "test": "UI05 relabel restores icon and text",
+    "status": "PASS",
+    "actual": null
+  },
+  {
+    "test": "UI06 theme icon updates",
+    "status": "PASS",
+    "actual": null
+  },
+  {
+    "test": "UI07 regenerated glossary chips",
+    "status": "PASS",
+    "actual": null
+  },
+  {
+    "test": "UI08 light 360 header no horizontal overflow",
+    "status": "PASS",
+    "actual": {
+      "width": 360,
+      "scroll": 360,
+      "nav": 332,
+      "navClient": 332
+    }
+  },
+  {
+    "test": "UI08 light 390 header no horizontal overflow",
+    "status": "PASS",
+    "actual": {
+      "width": 390,
+      "scroll": 390,
+      "nav": 362,
+      "navClient": 362
+    }
+  },
+  {
+    "test": "UI08 light 1440 header no horizontal overflow",
+    "status": "PASS",
+    "actual": {
+      "width": 1440,
+      "scroll": 1440,
+      "nav": 536,
+      "navClient": 536
+    }
+  },
+  {
+    "test": "UI09 light .huni-header nav a:first-child hover",
+    "status": "PASS",
+    "actual": {
+      "before": [
+        "rgba(0, 0, 0, 0)",
+        "rgb(220, 230, 242)",
+        "none"
+      ],
+      "after": [
+        "rgb(50, 157, 210)",
+        "rgb(8, 15, 27)",
+        "none"
+      ]
+    }
+  },
+  {
+    "test": "UI09 light .huni-header nav a.huni-app-link hover",
+    "status": "PASS",
+    "actual": {
+      "before": [
+        "rgb(50, 157, 210)",
+        "rgb(8, 15, 27)",
+        "none"
+      ],
+      "after": [
+        "rgb(255, 76, 43)",
+        "rgb(8, 15, 27)",
+        "none"
+      ]
+    }
+  },
+  {
+    "test": "UI09 light #huniTheme hover",
+    "status": "PASS",
+    "actual": {
+      "before": [
+        "rgb(15, 27, 46)",
+        "rgb(255, 255, 255)",
+        "none"
+      ],
+      "after": [
+        "rgb(50, 157, 210)",
+        "rgb(8, 15, 27)",
+        "none"
+      ]
+    }
+  },
+  {
+    "test": "UI09 light .huni-cta .btn-primary hover",
+    "status": "PASS",
+    "actual": {
+      "before": [
+        "rgb(255, 76, 43)",
+        "rgb(8, 15, 27)",
+        "none"
+      ],
+      "after": [
+        "rgb(50, 157, 210)",
+        "rgb(8, 15, 27)",
+        "none"
+      ]
+    }
+  },
+  {
+    "test": "UI08 dark 360 header no horizontal overflow",
+    "status": "PASS",
+    "actual": {
+      "width": 360,
+      "scroll": 360,
+      "nav": 332,
+      "navClient": 332
+    }
+  },
+  {
+    "test": "UI08 dark 390 header no horizontal overflow",
+    "status": "PASS",
+    "actual": {
+      "width": 390,
+      "scroll": 390,
+      "nav": 362,
+      "navClient": 362
+    }
+  },
+  {
+    "test": "UI08 dark 1440 header no horizontal overflow",
+    "status": "PASS",
+    "actual": {
+      "width": 1440,
+      "scroll": 1440,
+      "nav": 536,
+      "navClient": 536
+    }
+  },
+  {
+    "test": "UI09 dark .huni-header nav a:first-child hover",
+    "status": "PASS",
+    "actual": {
+      "before": [
+        "rgba(0, 0, 0, 0)",
+        "rgb(220, 230, 242)",
+        "none"
+      ],
+      "after": [
+        "rgb(50, 157, 210)",
+        "rgb(8, 15, 27)",
+        "none"
+      ]
+    }
+  },
+  {
+    "test": "UI09 dark .huni-header nav a.huni-app-link hover",
+    "status": "PASS",
+    "actual": {
+      "before": [
+        "rgb(50, 157, 210)",
+        "rgb(8, 15, 27)",
+        "none"
+      ],
+      "after": [
+        "rgb(255, 76, 43)",
+        "rgb(8, 15, 27)",
+        "none"
+      ]
+    }
+  },
+  {
+    "test": "UI09 dark #huniTheme hover",
+    "status": "PASS",
+    "actual": {
+      "before": [
+        "rgb(15, 27, 46)",
+        "rgb(255, 255, 255)",
+        "none"
+      ],
+      "after": [
+        "rgb(50, 157, 210)",
+        "rgb(8, 15, 27)",
+        "none"
+      ]
+    }
+  },
+  {
+    "test": "UI09 dark .huni-cta .btn-primary hover",
+    "status": "PASS",
+    "actual": {
+      "before": [
+        "rgb(255, 76, 43)",
+        "rgb(8, 15, 27)",
+        "none"
+      ],
+      "after": [
+        "rgb(50, 157, 210)",
+        "rgb(8, 15, 27)",
+        "none"
+      ]
+    }
+  },
+  {
+    "test": "UI13 expanded Pedia mobile dark",
+    "status": "PASS",
+    "actual": {
+      "scroll": 390,
+      "width": 390,
+      "bg": "rgb(24, 40, 63)",
+      "fg": "rgb(211, 223, 237)",
+      "font": "16px"
+    }
+  },
+  {
+    "test": "UI14 Pedia dark paragraph contrast",
+    "status": "PASS",
+    "actual": 10.99
+  },
+  {
+    "test": "UI15 close button text fits",
+    "status": "PASS",
+    "actual": {
+      "w": 92,
+      "scroll": 92,
+      "h": 44
+    }
+  },
+  {
+    "test": "UI10 backup all controls icon",
+    "status": "PASS",
+    "actual": null
+  },
+  {
+    "test": "UI11 disabled action remains disabled",
+    "status": "PASS",
+    "actual": null
+  },
+  {
+    "test": "UI12 backup hover changes",
+    "status": "PASS",
+    "actual": {
+      "before": "rgb(255, 76, 43)",
+      "after": "rgb(50, 157, 210)"
+    }
+  }
+]
