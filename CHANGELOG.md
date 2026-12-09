@@ -1,3 +1,9 @@
+# v2.0.0-RC1 | Institutional Edition Candidate
+- Panduan komunitas/lembaga dan delapan butir checklist native di Panduan.
+- SOP pilot dan template evaluasi agregat tanpa identitas.
+- Versi runtime dan 25 hash SW diperbarui; desain, mesin finansial, data dan URL tetap.
+- RC2 dilaporkan berjalan oleh owner; tidak ada deployment. Browser/PWA/domain/security belum lulus.
+
 # v1.9.0-RC2 (2026-12-09)
 - Verifikasi SHA-256 25 aset sebelum install PWA; penolakan file hilang atau salah versi.
 - Cache-first untuk aset runtime yang memiliki query string.

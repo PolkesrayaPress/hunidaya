@@ -1,3 +1,11 @@
+# v2.0.0-RC1 | UAT wajib (NOT_RUN)
+- UAT21: Buka Panduan, buka/tutup empat panel komunitas melalui keyboard/touch, centang delapan item, periksa label, kedua tema, mobile dan fokus; pastikan tidak terjadi submit atau perubahan penyimpanan aplikasi.
+- UAT22: Latihan sintetis menggunakan SOP, cek rekap template tanpa identitas dan rujukan keamanan; jangan gunakan data nyata sebelum gate.
+- UAT23: Upgrade RC2 ke v2.0, verifikasi worker baru, cache 25 hash, offline, rollback RC2; ulangi UAT01–20 untuk kandidat ini.
+- UAT24: Validasi ahli pembiayaan, keamanan dan persetujuan institusional.
+
+Bagian berikut merupakan prosedur historis, bukan hasil lulus versi baru. Gunakan RC2 sebagai baseline dan v2.0.0-RC1 sebagai kandidat. Owner RC2 USER_REPORTED_PASS.
+
 # RC2 | UAT tambahan wajib (NOT_RUN)
 - UAT17: pasang RC1 pada staging HTTPS, unggah RC2 utuh; tutup semua tab; periksa worker RC2 aktif, 25 aset benar, root, demo, backup dan offline.
 - UAT18: ubah satu aset pada staging terisolasi atau sajikan file lama; pastikan install RC2 gagal, worker RC1 tetap aktif, data tidak terhapus. Pulihkan byte aset, ulangi pembaruan.

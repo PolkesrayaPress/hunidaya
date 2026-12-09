@@ -1,3 +1,6 @@
+# v2.0.0-RC1 | STATIC scope review
+Penambahan hanya HTML edukasi dan checkbox tanpa form, name, handler atau penyimpanan. Tidak ada pengumpulan data atau izin tambahan. Risiko RC2 tetap berlaku: localStorage belum dienkripsi, ekspor uji, TTS, konkurensi dan validasi domain. Jangan gunakan data nyata untuk pilot sebelum gate terpenuhi. Tidak ada audit independen.
+
 # RC2 | Review terbatas (STATIC)
 Hash aset yang dibundel pada worker menahan publikasi campuran/korupsi saat install, bukan signature digital atau pertahanan terhadap host yang telah dikompromikan. Tidak ada verifikasi ulang setiap fetch; cache eviction/tampering setelah install tetap mungkin. Kegagalan tulis dapat meninggalkan cache kandidat parsial, namun worker install ditolak; cache lama tidak dihapus hingga aktivasi worker baru. Instalasi pertama tanpa worker belum terlindungi. Tidak ada perubahan penyimpanan internal, izin ekspor atau TTS; risiko High sebelumnya tetap terbuka.
 
