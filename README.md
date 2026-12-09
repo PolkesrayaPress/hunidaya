@@ -2,14 +2,17 @@
 
 <h1 align="center">HUNIDAYA</h1>
 <p align="center"><strong>Pahami kemampuanmu, rencanakan rumahmu.</strong><br>Asisten kesiapan pembiayaan rumah bagi pekerja berpenghasilan tidak tetap</p>
-<p align="center"><img alt="Versi" src="https://img.shields.io/badge/versi-1.9.0--RC1-FF4C2B"> <img alt="Status" src="https://img.shields.io/badge/status-CANDIDATE-orange"> <img alt="Platform" src="https://img.shields.io/badge/platform-PWA-080F1B"> <img alt="Bahasa" src="https://img.shields.io/badge/bahasa-Indonesia-329DD2"></p>
+<p align="center"><img alt="Versi" src="https://img.shields.io/badge/versi-1.9.0--RC2-FF4C2B"> <img alt="Status" src="https://img.shields.io/badge/status-CANDIDATE-orange"> <img alt="Platform" src="https://img.shields.io/badge/platform-PWA-080F1B"> <img alt="Bahasa" src="https://img.shields.io/badge/bahasa-Indonesia-329DD2"></p>
 <p align="center"><a href="https://polkesrayapress.github.io/hunidaya/">Buka HUNIDAYA</a> · <a href="https://polkesrayapress.github.io/hunidaya/#panduan">Panduan</a> · <a href="https://polkesrayapress.github.io/hunidaya/#keamanan">Keamanan</a> · <a href="CHANGELOG.md">Riwayat versi</a></p>
 
 ![Lingkungan perumahan dengan pepohonan](assets/Housing.webp)
 
 *Foto ilustrasi: [Housing.jpg](https://commons.wikimedia.org/wiki/File:Housing.jpg) oleh Awtux, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Versi WebP dari unggahan (ukuran dan format berbeda dari JPEG asli), tanpa pengeditan tambahan pada batch ini. Hero aplikasi menggunakan pemotongan visual. Bukan foto penawaran rumah subsidi. Lihat [PHOTO_LICENSE.md](PHOTO_LICENSE.md).*
 
-> **Status:** v1.9.0-RC1 UI Polish CANDIDATE, 9 Desember 2026. Prototipe independen, bukan layanan resmi BTN, BP Tapera atau lembaga pemberi kredit. Hasil simulasi bukan persetujuan kredit maupun nasihat keuangan personal. URL di atas merupakan alamat proyek existing; versi terpasang belum diverifikasi. Gunakan data sintetis untuk evaluasi kandidat.
+> **Status:** v1.9.0-RC2 Release Integrity CANDIDATE, 9 Desember 2026. Prototipe independen, bukan layanan resmi BTN, BP Tapera atau lembaga pemberi kredit. Hasil simulasi bukan persetujuan kredit maupun nasihat keuangan personal. URL di atas merupakan alamat proyek existing; source index.html dan sw.js pada branch main cocok dengan RC1 saat pemeriksaan; runtime Pages belum diverifikasi. Gunakan data sintetis untuk evaluasi kandidat.
+
+**Pembaruan RC2:** Service worker memeriksa SHA-256 25 berkas runtime sebelum pemasangan. FULL WebUpload 40 file dalam tiga bagian; UPDATE WebUpload 11 file root hanya dari RC1 lengkap. Panduan terkini: [PANDUAN-UPLOAD.md](PANDUAN-UPLOAD.md). Pengujian pengguna RC1 dilaporkan lancar; belum merupakan bukti runtime RC2. Tidak ada perubahan mesin finansial, desain, penyimpanan atau konten edukasi.
+
 
 ## Daftar isi
 
@@ -272,9 +275,9 @@ Seluruh berkas runtime di atas harus diterbitkan bersamaan. WebUpload hanya memu
 Lihat [UAT_INTEGRATION.md](UAT_INTEGRATION.md) untuk langkah pengujian end-to-end dan [SECURITY_REVIEW.md](SECURITY_REVIEW.md) untuk risiko tersisa.
 
 
-**Untuk hasil kandidat 1.9.0-RC1, baca [TEST_REPORT.md](TEST_REPORT.md).** Angka dan catatan versi sebelumnya adalah historis, bukan kelulusan kandidat ini.
+**Untuk hasil kandidat 1.9.0-RC2, baca [TEST_REPORT.md](TEST_REPORT.md).** Angka dan catatan versi sebelumnya adalah historis, bukan kelulusan kandidat ini.
 
-Kandidat RC1 memakai POLKESRAYA AI ENGINEERING v2.1-alpha1 dengan scope koreksi jarak ikon dan teks, penghapusan kalimat teknis pada hero, serta distribusi per folder. Pengujian integrasi penuh belum dijalankan. Tidak ada penambahan fitur bisnis, perubahan skema data, kuis, mesin klasifikasi finansial atau palet dasar. Mesin hitung, parameter regulasi, fitur, kunci penyimpanan dan ikon dipertahankan. [TEST_REPORT.md](TEST_REPORT.md) memuat bukti aktual kandidat ini. [RELEASE_MANIFEST.json](RELEASE_MANIFEST.json) memuat hash file runtime. PASS dari versi lama adalah bukti historis, bukan kelulusan kandidat ini.
+Kandidat RC1 sebelumnya memakai POLKESRAYA AI ENGINEERING v2.1-alpha1 dengan scope koreksi jarak ikon dan teks, penghapusan kalimat teknis pada hero, serta distribusi per folder. Pengujian integrasi penuh belum dijalankan. Tidak ada penambahan fitur bisnis, perubahan skema data, kuis, mesin klasifikasi finansial atau palet dasar. Mesin hitung, parameter regulasi, fitur, kunci penyimpanan dan ikon dipertahankan. [TEST_REPORT.md](TEST_REPORT.md) memuat bukti aktual kandidat ini. [RELEASE_MANIFEST.json](RELEASE_MANIFEST.json) memuat hash file runtime. PASS dari versi lama adalah bukti historis, bukan kelulusan kandidat ini.
 
 | Uji penerimaan staging | Kriteria |
 |---|---|
@@ -334,6 +337,7 @@ Bila kandidat gagal, kembalikan seluruh runtime v1.9.0-beta3 yang tepat (atau ba
 | 1.9.0-beta2 | UI & Pedia Regression: ikon, hover, tanpa garis bawah, 114 definisi diperluas | CANDIDATE (historis) |
 | 1.9.0-beta3 | GitHub WebUpload: paket per folder, manifest distribusi, pemeriksaan reassembly | CANDIDATE (historis) |
 | 1.9.0-RC1 | UI Polish: jarak ikon, kalimat hero, verifikasi navigasi terisolasi | CANDIDATE |
+| 1.9.0-RC2 | Verifikasi hash aset saat instalasi PWA, distribusi per folder | CANDIDATE |
 | 1.9.0-alpha1 | Community & Mentoring: pemeriksaan konflik tab | CANDIDATE (historis) |
 | 1.8.0-alpha2 | Quiz & Literacy Expansion: 48 soal, 6 kategori | CANDIDATE (historis) |
 | 1.9 | Pendamping, privasi, evaluasi | Usulan |

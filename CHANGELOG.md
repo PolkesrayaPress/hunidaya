@@ -1,3 +1,9 @@
+# v1.9.0-RC2 (2026-12-09)
+- Verifikasi SHA-256 25 aset sebelum install PWA; penolakan file hilang atau salah versi.
+- Cache-first untuk aset runtime yang memiliki query string.
+- Identitas versi HTML; fitur dan palet tetap.
+- FULL 40 / UPDATE 11 file. CANDIDATE; browser belum diuji.
+
 # v1.9.0-RC1 | UI Polish | CANDIDATE
 
 - Hapus kalimat teknis pada caption hero; foto, lisensi dan fallback tetap.

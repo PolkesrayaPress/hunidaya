@@ -1,3 +1,11 @@
+# RC2 | UAT tambahan wajib (NOT_RUN)
+- UAT17: pasang RC1 pada staging HTTPS, unggah RC2 utuh; tutup semua tab; periksa worker RC2 aktif, 25 aset benar, root, demo, backup dan offline.
+- UAT18: ubah satu aset pada staging terisolasi atau sajikan file lama; pastikan install RC2 gagal, worker RC1 tetap aktif, data tidak terhapus. Pulihkan byte aset, ulangi pembaruan.
+- UAT19: uji instalasi baru, kegagalan jaringan/kuota, perangkat mobile, dan rollback. Periksa konsol serta lifecycle worker; periksa seluruh fungsi menggunakan data sintetis.
+- UAT20: catat review domain dan keamanan, jangan gunakan data nyata sebelum gate selesai.
+
+UAT historis di bawah tetap diperlukan, gunakan RC1 sebagai baseline dan RC2 sebagai kandidat, termasuk langkah upgrade dan rollback. Laporan owner RC1 berjalan lancar = USER_REPORTED_PASS, bukan PASS RC2.
+
 # HUNIDAYA RC1 | Staging UAT (all NOT_RUN)
 Run on isolated HTTPS origin/scope using synthetic profiles only. Record version, browser/device, steps, actual/expected, evidence and PASS/FAIL. No data from real members, no production action. Use initial baseline and upgraded candidate, not just screenshots.
 

@@ -1,19 +1,13 @@
-# HUNIDAYA v1.9.0-RC1 | Panduan upload GitHub tanpa CLI
+# HUNIDAYA v1.9.0-RC2 | Upload GitHub tanpa CLI
 
-- FULL: 40 file (18 assets, 4 icons, 18 root); untuk pemasangan lengkap atau versi terpasang tidak diketahui.
-- UPDATE: 18 file (1 assets, 17 root), hanya jika seluruh runtime beta3 telah terpasang lengkap. Jika ragu gunakan FULL.
-- Developer: arsip lokal, tidak wajib diunggah.
+- FULL: 40 file, tiga bagian (18 assets, 4 icons, 18 root). Untuk instalasi lengkap/versi tidak diketahui.
+- UPDATE: 11 file, satu bagian root. Hanya untuk RC1 lengkap. Tidak ada aset/ikon berubah.
+- Developer: arsip lokal, bukan target unggahan.
 
-## FULL (3 tahap)
-Ekstrak ZIP. Buat branch staging yang bukan sumber deployment produksi. Pada root repo branch tersebut, pilih Add file > Upload files.
-1. Dari 01-ASSETS, seret folder `assets` (18 file), commit ke branch staging.
-2. Dari 02-ICONS, seret folder `icons` (4 file), commit ke branch yang sama.
-3. Dari 03-ROOT, unggah isi folder (18 file, termasuk `.nojekyll`), bukan folder 03-ROOT. Pastikan `index.html`, `backup.html`, `sw.js`, `manifest.webmanifest` di root.
+## FULL
+Ekstrak ZIP. Buat branch staging yang bukan sumber publikasi produksi. Buka root branch itu dan pilih Add file > Upload files. Dari 01-ASSETS, seret folder `assets`; dari 02-ICONS, seret folder `icons`; dari 03-ROOT, unggah isi folder termasuk `.nojekyll` langsung ke root. Jangan unggah folder pembungkus atau ZIP. Semua commit pada branch staging yang sama.
 
-## UPDATE (2 tahap)
-1. Dari 01-ASSETS-UPDATE, seret folder `assets` yang hanya memuat `action-ui.css` ke root branch staging. Jangan hapus aset lain.
-2. Dari 02-ROOT-UPDATE, unggah isi folder langsung ke root branch yang sama (17 file). Jangan unggah pembungkus batch.
+## UPDATE
+Dari 01-ROOT-UPDATE, unggah 11 file di dalamnya langsung ke root branch staging. Jangan hapus aset, ikon atau file lain. Jika versi sebelumnya bukan RC1 lengkap, gunakan FULL.
 
-File `MANIFEST-DISTRIBUSI.json` dan panduan di luar batch bukan target upload. Jangan unggah ZIP, hasil ekspor pengguna atau kredensial. Batas internal 90 file per batch.
-
-Verifikasi struktur, jalankan UAT pada staging HTTPS (branch staging sendiri tidak otomatis membuat situs staging), kemudian promosikan hanya setelah persetujuan. Tutup semua tab PWA lama, buka online, periksa v1.9.0-RC1, foto/atribusi, menu, simulasi, Pedia, kuis, privasi, offline. Jika gagal pulihkan seluruh runtime dari versi aktual sebelumnya; jangan hapus localStorage atau cache seluruh origin. Baca ROLLBACK.md.
+MANIFEST-DISTRIBUSI.json dan PANDUAN-UPLOAD.md di luar batch merupakan referensi lokal. Periksa semua path, lakukan UAT di hosting HTTPS terisolasi (branch staging saja tidak menyediakan hosting), dan promosikan hanya dengan persetujuan. Tutup semua tab/jendela PWA lama dan buka kembali saat online. Jika versi RC1 tetap terlihat, periksa kelengkapan unggahan dan cache HTTP; jangan hapus localStorage atau seluruh cache origin. RC2 menolak file yang tidak identik dengan hash rilis. Jangan mengubah HTML/CSS/JS runtime di GitHub secara manual tanpa membuat paket dan hash baru. Lihat ROLLBACK.md. Gunakan data sintetis.

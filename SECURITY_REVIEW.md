@@ -1,3 +1,6 @@
+# RC2 | Review terbatas (STATIC)
+Hash aset yang dibundel pada worker menahan publikasi campuran/korupsi saat install, bukan signature digital atau pertahanan terhadap host yang telah dikompromikan. Tidak ada verifikasi ulang setiap fetch; cache eviction/tampering setelah install tetap mungkin. Kegagalan tulis dapat meninggalkan cache kandidat parsial, namun worker install ditolak; cache lama tidak dihapus hingga aktivasi worker baru. Instalasi pertama tanpa worker belum terlindungi. Tidak ada perubahan penyimpanan internal, izin ekspor atau TTS; risiko High sebelumnya tetap terbuka.
+
 # Review beta2 (scope presentation)
 No new storage, network, data collection or access controls. SVG paths constant; DOM API, not innerHTML; existing handlers untouched. Backup CSP unchanged. Static review only; independent security, actual app, PWA and multi-tab remain open. Prior findings below remain relevant and not revalidated.
 
