@@ -2,14 +2,14 @@
 
 <h1 align="center">HUNIDAYA</h1>
 <p align="center"><strong>Pahami kemampuanmu, rencanakan rumahmu.</strong><br>Asisten kesiapan pembiayaan rumah bagi pekerja berpenghasilan tidak tetap</p>
-<p align="center"><img alt="Versi" src="https://img.shields.io/badge/versi-1.9.0--beta2-FF4C2B"> <img alt="Status" src="https://img.shields.io/badge/status-CANDIDATE-orange"> <img alt="Platform" src="https://img.shields.io/badge/platform-PWA-080F1B"> <img alt="Bahasa" src="https://img.shields.io/badge/bahasa-Indonesia-329DD2"></p>
+<p align="center"><img alt="Versi" src="https://img.shields.io/badge/versi-1.9.0--RC1-FF4C2B"> <img alt="Status" src="https://img.shields.io/badge/status-CANDIDATE-orange"> <img alt="Platform" src="https://img.shields.io/badge/platform-PWA-080F1B"> <img alt="Bahasa" src="https://img.shields.io/badge/bahasa-Indonesia-329DD2"></p>
 <p align="center"><a href="https://polkesrayapress.github.io/hunidaya/">Buka HUNIDAYA</a> · <a href="https://polkesrayapress.github.io/hunidaya/#panduan">Panduan</a> · <a href="https://polkesrayapress.github.io/hunidaya/#keamanan">Keamanan</a> · <a href="CHANGELOG.md">Riwayat versi</a></p>
 
 ![Lingkungan perumahan dengan pepohonan](assets/Housing.webp)
 
 *Foto ilustrasi: [Housing.jpg](https://commons.wikimedia.org/wiki/File:Housing.jpg) oleh Awtux, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Versi WebP dari unggahan (ukuran dan format berbeda dari JPEG asli), tanpa pengeditan tambahan pada batch ini. Hero aplikasi menggunakan pemotongan visual. Bukan foto penawaran rumah subsidi. Lihat [PHOTO_LICENSE.md](PHOTO_LICENSE.md).*
 
-> **Status:** v1.9.0-beta2 UI & Pedia Regression CANDIDATE, 9 Desember 2026. Prototipe independen, bukan layanan resmi BTN, BP Tapera atau lembaga pemberi kredit. Hasil simulasi bukan persetujuan kredit maupun nasihat keuangan personal. URL di atas merupakan alamat proyek existing; versi terpasang belum diverifikasi. Gunakan data sintetis untuk evaluasi kandidat.
+> **Status:** v1.9.0-RC1 UI Polish CANDIDATE, 9 Desember 2026. Prototipe independen, bukan layanan resmi BTN, BP Tapera atau lembaga pemberi kredit. Hasil simulasi bukan persetujuan kredit maupun nasihat keuangan personal. URL di atas merupakan alamat proyek existing; versi terpasang belum diverifikasi. Gunakan data sintetis untuk evaluasi kandidat.
 
 ## Daftar isi
 
@@ -182,9 +182,11 @@ Pilih **Persiapan** di header. HomeCheck dan DocCheck mencatat status setiap but
 
 ### GitHub Pages
 
+Gunakan branch staging yang tidak menjadi sumber publikasi Pages. Selesaikan semua batch di branch tersebut, periksa struktur dan uji di lingkungan HTTPS terisolasi, lalu lakukan promosi ke branch Pages hanya setelah persetujuan pemilik. Mode upload ini tidak membutuhkan CLI, npm atau GitHub Desktop. Jika baseline repo tidak diketahui, gunakan FULL-WebUpload, bukan UPDATE.
+
 1. Cadangkan versi yang sedang terpasang; uji kandidat di origin staging HTTPS yang terisolasi menggunakan data sintetis. Jangan memakai origin produksi bersama untuk data percobaan.
-2. Ekstrak ZIP. Unggah seluruh isi paket ke root repositori staging, termasuk `assets/` dan `icons/`. Jangan hanya mengganti `index.html`.
-3. Pilih **Settings > Pages > Deploy from a branch**, cabang yang disetujui dan folder `/ (root)`. Periksa hasil deployment melalui GitHub Pages.
+2. Ekstrak paket **FULL-WebUpload** dan ikuti [PANDUAN-UPLOAD.md](PANDUAN-UPLOAD.md). Unggah tiga bagian secara berurutan ke root branch staging yang sama: `assets/`, `icons/`, kemudian file root. Jangan unggah ZIP atau folder pembungkus batch. Paket developer lengkap tidak wajib diunggah.
+3. Periksa semua path di branch staging. Jangan mengalihkan pengaturan Pages produksi ke branch staging. Untuk UAT gunakan origin HTTPS uji terpisah yang sudah diotorisasi. Setelah UAT dan persetujuan pemilik, gabungkan seluruh batch sekaligus ke branch sumber Pages existing.
 4. Buka alamat staging, cek versi, foto, footer, panduan, keamanan, kedua tema, kelima langkah simulasi serta fitur pendamping. Promosi produksi hanya atas keputusan pemilik dan setelah gate wajib dipenuhi.
 
 ### Pasang di ponsel
@@ -195,6 +197,8 @@ Pilih **Persiapan** di header. HomeCheck dan DocCheck mencatat status setiap but
 PWA membutuhkan HTTPS atau localhost, service worker aktif dan precache berhasil. Setelah membuka aplikasi online, uji mode pesawat dan buka kembali. Hero WebP, ilustrasi fallback, CSS, JS, manifest dan ikon masuk daftar cache. Font atau suara yang bergantung jaringan mungkin tidak tersedia. Membuka HTML dari folder lokal dapat menampilkan aplikasi tetapi tidak membuktikan instalasi PWA. Offline aktual kandidat belum diuji.
 
 ## 10. Struktur repositori
+
+Paket WebUpload berisi 26 file runtime dan 14 dokumen/marker. Struktur utama: root berisi `index.html`, `backup.html`, `sw.js`, `manifest.webmanifest`, `.nojekyll` dan dokumen publik; `assets/` berisi 18 file dan `icons/` berisi 4 file. Daftar lengkap path dan hash ada di `MANIFEST-DISTRIBUSI.json` (di luar batch upload). Pohon di bawah menggambarkan struktur paket developer, termasuk sebagian dokumen teknis yang tidak wajib diunggah.
 
 ```text
 hunidaya/
@@ -248,7 +252,7 @@ hunidaya/
 └── ROLLBACK.md
 ```
 
-Seluruh berkas runtime di atas harus diterbitkan bersamaan. Dokumentasi juga dapat berada di root repositori, tetapi tidak perlu masuk precache. Tidak ada database pengguna, kredensial, atau data penelitian mentah dalam paket ini. Badge README menggunakan layanan Shields.io jika GitHub merendernya; bukan dependensi runtime aplikasi.
+Seluruh berkas runtime di atas harus diterbitkan bersamaan. WebUpload hanya memuat runtime dan dokumen pendamping publik yang dipakai README; riwayat `history/`, skrip `tests/`, spesifikasi dan graph internal disimpan di paket developer. Rujukan bukti internal pada laporan teknis dapat diperiksa di paket developer. Dokumentasi tidak perlu masuk precache. Tidak ada database pengguna, kredensial, atau data penelitian mentah dalam paket ini. Badge README menggunakan layanan Shields.io jika GitHub merendernya; bukan dependensi runtime aplikasi.
 
 ## 11. Pengujian dan status rilis
 
@@ -268,9 +272,9 @@ Seluruh berkas runtime di atas harus diterbitkan bersamaan. Dokumentasi juga dap
 Lihat [UAT_INTEGRATION.md](UAT_INTEGRATION.md) untuk langkah pengujian end-to-end dan [SECURITY_REVIEW.md](SECURITY_REVIEW.md) untuk risiko tersisa.
 
 
-**Untuk hasil kandidat 1.9.0-beta2, baca [TEST_REPORT.md](TEST_REPORT.md).** Angka dan catatan versi sebelumnya adalah historis, bukan kelulusan kandidat ini.
+**Untuk hasil kandidat 1.9.0-RC1, baca [TEST_REPORT.md](TEST_REPORT.md).** Angka dan catatan versi sebelumnya adalah historis, bukan kelulusan kandidat ini.
 
-Kandidat ini memakai POLKESRAYA AI ENGINEERING v2.1-alpha1 dengan scope terfokus: konsistensi cache PWA dan integritas penyimpanan Uji pengguna, tanpa penambahan fitur bisnis, perubahan skema data, kuis, mesin klasifikasi finansial atau palet dasar. Mesin hitung, parameter regulasi, fitur, kunci penyimpanan dan ikon dipertahankan. [TEST_REPORT.md](TEST_REPORT.md) memuat bukti aktual kandidat ini. [RELEASE_MANIFEST.json](RELEASE_MANIFEST.json) memuat hash file runtime. PASS dari versi lama adalah bukti historis, bukan kelulusan kandidat ini.
+Kandidat RC1 memakai POLKESRAYA AI ENGINEERING v2.1-alpha1 dengan scope koreksi jarak ikon dan teks, penghapusan kalimat teknis pada hero, serta distribusi per folder. Pengujian integrasi penuh belum dijalankan. Tidak ada penambahan fitur bisnis, perubahan skema data, kuis, mesin klasifikasi finansial atau palet dasar. Mesin hitung, parameter regulasi, fitur, kunci penyimpanan dan ikon dipertahankan. [TEST_REPORT.md](TEST_REPORT.md) memuat bukti aktual kandidat ini. [RELEASE_MANIFEST.json](RELEASE_MANIFEST.json) memuat hash file runtime. PASS dari versi lama adalah bukti historis, bukan kelulusan kandidat ini.
 
 | Uji penerimaan staging | Kriteria |
 |---|---|
@@ -294,7 +298,7 @@ Slide 4 melaporkan uji awal enam pengguna dengan data sendiri, skor pemahaman pe
 
 Untuk pembaruan, pertahankan salinan rilis lama, unggah aset secara konsisten, dan naikkan versi cache saat runtime berubah. Tutup semua tab/jendela PWA lama agar worker baru dapat aktif sesuai siklus browser. Jangan menghapus seluruh Cache Storage atau localStorage origin bersama. Data pendamping dan uji perlu dicadangkan hanya dengan izin yang sah dan perlindungan file.
 
-Bila kandidat gagal, kembalikan seluruh runtime v1.9.0-alpha3 yang tepat, tutup tab lama dan verifikasi pembaruan serta data dengan fixture sintetis. Jangan kembali ke worker v1.6.2 yang memiliki risiko penghapusan cache lintas aplikasi. Lihat [ROLLBACK.md](ROLLBACK.md).
+Bila kandidat gagal, kembalikan seluruh runtime v1.9.0-beta3 yang tepat (atau baseline yang benar-benar terpasang sebelum upgrade), tutup tab lama dan verifikasi pembaruan serta data dengan fixture sintetis. Jangan kembali ke worker v1.6.2 yang memiliki risiko penghapusan cache lintas aplikasi. Lihat [ROLLBACK.md](ROLLBACK.md).
 
 ## 13. FAQ dan bantuan
 
@@ -327,7 +331,9 @@ Bila kandidat gagal, kembalikan seluruh runtime v1.9.0-alpha3 yang tepat, tutup 
 | 1.9.0-alpha2 | Privacy Hardening: salinan file ekspor terenkripsi | CANDIDATE |
 | 1.9.0-alpha3 | Mentoring Dashboard: ringkasan terpisah, kebutuhan tindak lanjut dan filter | CANDIDATE (historis) |
 | 1.9.0-beta1 | Integration & Security Validation: cache konsisten, simpan sesi tervalidasi | CANDIDATE |
-| 1.9.0-beta2 | UI & Pedia Regression: ikon, hover, tanpa garis bawah, 114 definisi diperluas | CANDIDATE |
+| 1.9.0-beta2 | UI & Pedia Regression: ikon, hover, tanpa garis bawah, 114 definisi diperluas | CANDIDATE (historis) |
+| 1.9.0-beta3 | GitHub WebUpload: paket per folder, manifest distribusi, pemeriksaan reassembly | CANDIDATE (historis) |
+| 1.9.0-RC1 | UI Polish: jarak ikon, kalimat hero, verifikasi navigasi terisolasi | CANDIDATE |
 | 1.9.0-alpha1 | Community & Mentoring: pemeriksaan konflik tab | CANDIDATE (historis) |
 | 1.8.0-alpha2 | Quiz & Literacy Expansion: 48 soal, 6 kategori | CANDIDATE (historis) |
 | 1.9 | Pendamping, privasi, evaluasi | Usulan |

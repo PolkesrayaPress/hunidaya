@@ -1,0 +1,217 @@
+[
+  {
+    "id": "B01",
+    "status": "PASS",
+    "actual": "ccd3bc347ebc48572da4e0fc66fcb00bbf5592607fa94d616d5c6cbc1d6f622b"
+  },
+  {
+    "id": "B02",
+    "status": "PASS",
+    "actual": "CRC baseline"
+  },
+  {
+    "id": "B03",
+    "status": "PASS",
+    "actual": "unique safe paths, no symlinks, size bound"
+  },
+  {
+    "id": "B04",
+    "status": "PASS",
+    "actual": "26 runtime hashes baseline"
+  },
+  {
+    "id": "B05",
+    "status": "PASS",
+    "actual": "16 evidence hashes baseline"
+  },
+  {
+    "id": "V-index.html",
+    "status": "PASS",
+    "actual": "8 replacement(s), version only"
+  },
+  {
+    "id": "V-backup.html",
+    "status": "PASS",
+    "actual": "1 replacement(s), version only"
+  },
+  {
+    "id": "V-sw.js",
+    "status": "PASS",
+    "actual": "2 replacement(s), version only"
+  },
+  {
+    "id": "P01",
+    "status": "PASS",
+    "actual": "23 runtime unchanged byte-for-byte"
+  },
+  {
+    "id": "L-assets/action-icons.js",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-assets/backup-crypto.js",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-assets/backup-ui.js",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-assets/mentor-dashboard.js",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-assets/mentor-guard.js",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-assets/planning.js",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-assets/quiz.js",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-assets/readiness.js",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-assets/reserve.js",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-assets/test-store.js",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-assets/ux.js",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-sw.js",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-index.html-1",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-index.html-2",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-index.html-3",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-index.html-4",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-index.html-5",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-index.html-6",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-index.html-7",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-index.html-8",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "L-index.html-9",
+    "status": "PASS",
+    "actual": "node --check"
+  },
+  {
+    "id": "REF-index.html",
+    "status": "PASS",
+    "actual": "19 local references resolved; []"
+  },
+  {
+    "id": "ID-index.html",
+    "status": "PASS",
+    "actual": "260 IDs same as baseline"
+  },
+  {
+    "id": "REF-backup.html",
+    "status": "PASS",
+    "actual": "7 local references resolved; []"
+  },
+  {
+    "id": "ID-backup.html",
+    "status": "PASS",
+    "actual": "13 IDs same as baseline"
+  },
+  {
+    "id": "SW01",
+    "status": "PASS",
+    "actual": "25 shell paths exactly runtime except worker; root alias included"
+  },
+  {
+    "id": "SW02",
+    "status": "PASS",
+    "actual": "manifest icons and start_url"
+  },
+  {
+    "id": "D-FULL-limit",
+    "status": "PASS",
+    "actual": "{'01-ASSETS': 18, '02-ICONS': 4, '03-ROOT': 18}"
+  },
+  {
+    "id": "D-FULL-unique",
+    "status": "PASS",
+    "actual": "no path overlap"
+  },
+  {
+    "id": "D-UPDATE-limit",
+    "status": "PASS",
+    "actual": "{'01-ROOT-UPDATE': 17}"
+  },
+  {
+    "id": "D-UPDATE-unique",
+    "status": "PASS",
+    "actual": "no path overlap"
+  },
+  {
+    "id": "D-full-runtime",
+    "status": "PASS",
+    "actual": "26 runtime paths included"
+  },
+  {
+    "id": "D-update-runtime",
+    "status": "PASS",
+    "actual": "only 3 updated runtime files"
+  },
+  {
+    "id": "D-readme",
+    "status": "PASS",
+    "actual": "14 local README links present"
+  }
+]

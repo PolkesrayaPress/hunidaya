@@ -1,0 +1,442 @@
+{
+  "project_id": "HUNIDAYA",
+  "candidate": "1.9.0-RC1",
+  "baseline_sha256": "512fb2484c0ce9c1276e6c07979d8a753df6df70185f563814b1f56c22d19c8d",
+  "runtime_digest": "c84437fe7aaf086973a0fb698cfb6083b3e79d9086f666d5542051d622be98f8",
+  "environment": "container Node.js syntax, Python structural, Chromium isolated HTML/CSS (no legacy scripts executed)",
+  "checks": [
+    {
+      "id": "B01",
+      "ac": "AC0",
+      "criterion": "Baseline hash matches checkpoint",
+      "actual": "512fb2484c0ce9c1276e6c07979d8a753df6df70185f563814b1f56c22d19c8d",
+      "status": "PASS"
+    },
+    {
+      "id": "B02",
+      "ac": "AC0",
+      "criterion": "Runtime hash manifest matches all 26 files",
+      "actual": 26,
+      "status": "PASS"
+    },
+    {
+      "id": "R01",
+      "ac": "AC3",
+      "criterion": "Only expected runtime paths changed",
+      "actual": [
+        "assets/action-ui.css",
+        "backup.html",
+        "index.html",
+        "sw.js"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "R02",
+      "ac": "AC1,AC3",
+      "criterion": "Exact HTML change only hero sentence and version",
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "R03",
+      "ac": "AC3",
+      "criterion": "Backup and worker only version",
+      "actual": [
+        "assets/action-ui.css",
+        "backup.html",
+        "index.html",
+        "sw.js"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "R04",
+      "ac": "AC2,AC3",
+      "criterion": "CSS appended without editing existing selectors or color tokens",
+      "actual": 675,
+      "status": "PASS"
+    },
+    {
+      "id": "R05",
+      "ac": "AC1",
+      "criterion": "Local hero photo, attribution and fallback intact",
+      "actual": "photo and ux.js byte-identical; CC BY link retained",
+      "status": "PASS"
+    },
+    {
+      "id": "R06",
+      "ac": "AC2",
+      "criterion": "New CSS parses without errors",
+      "actual": [],
+      "status": "PASS"
+    },
+    {
+      "id": "JS9",
+      "ac": "AC4",
+      "criterion": "node --check assets/action-icons.js",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS10",
+      "ac": "AC4",
+      "criterion": "node --check assets/backup-crypto.js",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS11",
+      "ac": "AC4",
+      "criterion": "node --check assets/backup-ui.js",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS12",
+      "ac": "AC4",
+      "criterion": "node --check assets/mentor-dashboard.js",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS13",
+      "ac": "AC4",
+      "criterion": "node --check assets/mentor-guard.js",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS14",
+      "ac": "AC4",
+      "criterion": "node --check assets/planning.js",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS15",
+      "ac": "AC4",
+      "criterion": "node --check assets/quiz.js",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS16",
+      "ac": "AC4",
+      "criterion": "node --check assets/readiness.js",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS17",
+      "ac": "AC4",
+      "criterion": "node --check assets/reserve.js",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS18",
+      "ac": "AC4",
+      "criterion": "node --check assets/test-store.js",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS19",
+      "ac": "AC4",
+      "criterion": "node --check assets/ux.js",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS20",
+      "ac": "AC4",
+      "criterion": "node --check sw.js",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS21",
+      "ac": "AC4",
+      "criterion": "node --check index.html script 6",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS22",
+      "ac": "AC4",
+      "criterion": "node --check index.html script 7",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS23",
+      "ac": "AC4",
+      "criterion": "node --check index.html script 8",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS24",
+      "ac": "AC4",
+      "criterion": "node --check index.html script 9",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS25",
+      "ac": "AC4",
+      "criterion": "node --check index.html script 10",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS26",
+      "ac": "AC4",
+      "criterion": "node --check index.html script 11",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS27",
+      "ac": "AC4",
+      "criterion": "node --check index.html script 12",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS28",
+      "ac": "AC4",
+      "criterion": "node --check index.html script 13",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "JS29",
+      "ac": "AC4",
+      "criterion": "node --check index.html script 17",
+      "actual": "exit 0",
+      "status": "PASS"
+    },
+    {
+      "id": "REFindex.html",
+      "ac": "AC4",
+      "criterion": "Local references in index.html",
+      "actual": [
+        "manifest.webmanifest",
+        "icons/icon-192.png",
+        "icons/apple-touch-icon.png",
+        "assets/ux.css",
+        "assets/mentor-dashboard.css",
+        "assets/readiness.css",
+        "assets/action-ui.css",
+        "icons/icon-192.png",
+        "assets/Housing.webp",
+        "assets/planning.js",
+        "assets/reserve.js",
+        "assets/mentor-guard.js",
+        "assets/mentor-dashboard.js",
+        "assets/test-store.js",
+        "assets/ux.js",
+        "assets/readiness.js",
+        "assets/quiz.js",
+        "assets/action-icons.js"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "REFbackup.html",
+      "ac": "AC4",
+      "criterion": "Local references in backup.html",
+      "actual": [
+        "icons/icon-192.png",
+        "assets/backup.css",
+        "assets/backup-crypto.js",
+        "assets/backup-ui.js",
+        "assets/action-ui.css",
+        "assets/action-icons.js",
+        "icons/icon-192.png"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "SW01",
+      "ac": "AC4",
+      "criterion": "Precache entries resolve and cover runtime",
+      "actual": [
+        "",
+        "index.html",
+        "manifest.webmanifest",
+        "icons/icon-192.png",
+        "icons/icon-512.png",
+        "icons/maskable-512.png",
+        "icons/apple-touch-icon.png",
+        "assets/ux.css",
+        "assets/action-ui.css",
+        "assets/action-icons.js",
+        "assets/ux.js",
+        "assets/planning.js",
+        "assets/reserve.js",
+        "assets/mentor-guard.js",
+        "assets/mentor-dashboard.js",
+        "assets/test-store.js",
+        "assets/mentor-dashboard.css",
+        "backup.html",
+        "assets/backup.css",
+        "assets/backup-crypto.js",
+        "assets/backup-ui.js",
+        "assets/readiness.js",
+        "assets/quiz.js",
+        "assets/readiness.css",
+        "assets/hero-fallback.svg",
+        "assets/Housing.webp"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "UI-360-light",
+      "ac": "AC2",
+      "criterion": "Five nav links: desktop gap >=8px; mobile row gap >=5px; no nav overflow/underline",
+      "actual": "column/row gaps 8/5px, header overflow False",
+      "status": "PASS"
+    },
+    {
+      "id": "UI-360-dark",
+      "ac": "AC2",
+      "criterion": "Five nav links: desktop gap >=8px; mobile row gap >=5px; no nav overflow/underline",
+      "actual": "column/row gaps 8/5px, header overflow False",
+      "status": "PASS"
+    },
+    {
+      "id": "UI-390-light",
+      "ac": "AC2",
+      "criterion": "Five nav links: desktop gap >=8px; mobile row gap >=5px; no nav overflow/underline",
+      "actual": "column/row gaps 8/5px, header overflow False",
+      "status": "PASS"
+    },
+    {
+      "id": "UI-390-dark",
+      "ac": "AC2",
+      "criterion": "Five nav links: desktop gap >=8px; mobile row gap >=5px; no nav overflow/underline",
+      "actual": "column/row gaps 8/5px, header overflow False",
+      "status": "PASS"
+    },
+    {
+      "id": "UI-768-light",
+      "ac": "AC2",
+      "criterion": "Five nav links: desktop gap >=8px; mobile row gap >=5px; no nav overflow/underline",
+      "actual": "column/row gaps 8/5px, header overflow False",
+      "status": "PASS"
+    },
+    {
+      "id": "UI-768-dark",
+      "ac": "AC2",
+      "criterion": "Five nav links: desktop gap >=8px; mobile row gap >=5px; no nav overflow/underline",
+      "actual": "column/row gaps 8/5px, header overflow False",
+      "status": "PASS"
+    },
+    {
+      "id": "UI-1440-light",
+      "ac": "AC2",
+      "criterion": "Five nav links: desktop gap >=8px; mobile row gap >=5px; no nav overflow/underline",
+      "actual": "column/row gaps 8/5px, header overflow False",
+      "status": "PASS"
+    },
+    {
+      "id": "UI-1440-dark",
+      "ac": "AC2",
+      "criterion": "Five nav links: desktop gap >=8px; mobile row gap >=5px; no nav overflow/underline",
+      "actual": "column/row gaps 8/5px, header overflow False",
+      "status": "PASS"
+    },
+    {
+      "id": "DIST01",
+      "ac": "AC5",
+      "criterion": "All planned upload paths exist, batches <=90",
+      "actual": "FULL 40, UPDATE 18",
+      "status": "PASS"
+    },
+    {
+      "id": "DIST02",
+      "ac": "AC5",
+      "criterion": "UPDATE overlay reconstructs developer runtime",
+      "actual": 26,
+      "status": "PASS"
+    }
+  ],
+  "red_baseline": {
+    "version": "baseline",
+    "width": 1440,
+    "theme": "dark",
+    "status": "FAIL",
+    "values": [
+      {
+        "gap": 0,
+        "row": 0,
+        "direction": "row",
+        "decoration": "none",
+        "width": 97.421875,
+        "scroll": 97,
+        "client": 97,
+        "icon": 14.6875,
+        "fg": "rgb(8, 15, 27)",
+        "bg": "rgb(255, 76, 43)"
+      },
+      {
+        "gap": 0,
+        "row": 0,
+        "direction": "row",
+        "decoration": "none",
+        "width": 99.546875,
+        "scroll": 100,
+        "client": 100,
+        "icon": 14.6875,
+        "fg": "rgb(220, 230, 242)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "gap": 0,
+        "row": 0,
+        "direction": "row",
+        "decoration": "none",
+        "width": 112.0625,
+        "scroll": 112,
+        "client": 112,
+        "icon": 14.6875,
+        "fg": "rgb(220, 230, 242)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "gap": 0,
+        "row": 0,
+        "direction": "row",
+        "decoration": "none",
+        "width": 106.734375,
+        "scroll": 107,
+        "client": 107,
+        "icon": 14.6875,
+        "fg": "rgb(220, 230, 242)",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "gap": 0,
+        "row": 0,
+        "direction": "row",
+        "decoration": "none",
+        "width": 97.578125,
+        "scroll": 98,
+        "client": 98,
+        "icon": 14.6875,
+        "fg": "rgb(8, 15, 27)",
+        "bg": "rgb(50, 157, 210)"
+      }
+    ],
+    "header_overflow": false
+  },
+  "limitations": [
+    "Full browser integration NOT_RUN",
+    "PWA install/upgrade/offline NOT_RUN",
+    "Actual GitHub upload NOT_RUN",
+    "Domain and independent security validation NOT_RUN"
+  ]
+}

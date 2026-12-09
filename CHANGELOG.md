@@ -1,3 +1,17 @@
+# v1.9.0-RC1 | UI Polish | CANDIDATE
+
+- Hapus kalimat teknis pada caption hero; foto, lisensi dan fallback tetap.
+- Jarak ikon navigasi desktop 8 px; vertikal mobile 5 px. Spasi ikon tombol dan tautan diperluas tanpa mengubah warna.
+- FULL/UPDATE WebUpload per folder; UPDATE khusus beta3.
+- Regresi visual navigasi terisolasi; integrasi penuh dan PWA belum diuji.
+
+# v1.9.0-beta3 | GitHub WebUpload & Packaging | CANDIDATE
+
+- Pisahkan arsip engineering dari distribusi GitHub: FULL dan UPDATE per bagian, maksimum 90 berkas per bagian.
+- Runtime hanya mengganti nomor versi pada index.html, backup.html dan sw.js; tanpa perubahan fitur, desain, data, akses atau rumus.
+- Tambahkan .nojekyll, panduan upload, manifest distribusi dan verifikasi perakitan.
+- UAT aplikasi penuh, PWA nyata dan validasi domain masih terbuka.
+
 # v1.9.0-beta2 | UI & Pedia Regression | CANDIDATE
 - Seluruh tombol HTML dan tautan aksi mendapat ikon lokal (ikon existing dipertahankan), termasuk kontrol dinamis. Hover terang/gelap memakai palet existing; garis bawah dihapus, focus tetap terlihat.
 - 114 definisi Pedia diperluas; ID, kategori dan alias dipertahankan.

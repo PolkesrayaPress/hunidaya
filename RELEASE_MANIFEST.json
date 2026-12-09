@@ -1,9 +1,9 @@
 {
   "project_id": "HUNIDAYA",
-  "candidate": "1.9.0-beta2 UI & Pedia Regression CANDIDATE",
-  "baseline_sha256": "5f2c477281cd08d9e056acb792ad4aa3593936cb3d0ea671967788d93dad4f5d",
+  "candidate": "1.9.0-RC1",
+  "baseline_sha256": "512fb2484c0ce9c1276e6c07979d8a753df6df70185f563814b1f56c22d19c8d",
   "status": "CANDIDATE",
-  "runtime_digest": "fba4c8f95439031386f23da304c9b115e8e51b006d80a782bb4bb550d659885d",
+  "runtime_digest": "c84437fe7aaf086973a0fb698cfb6083b3e79d9086f666d5542051d622be98f8",
   "runtime_files": {
     "assets/Housing.webp": {
       "sha256": "ab7d8a93dbde43b359ba313ec53c425a3497567f739efdb10b5077d2f6cfc6f0",
@@ -14,8 +14,8 @@
       "bytes": 6613
     },
     "assets/action-ui.css": {
-      "sha256": "ae185d44d14441ac31443966bf0958d0892f32823d5ed58ee81533207f53fbf3",
-      "bytes": 4298
+      "sha256": "80af94d47077933631e7c9e20a97b91e8c9da6609f39c84c8b3be5adacf8f124",
+      "bytes": 4973
     },
     "assets/backup-crypto.js": {
       "sha256": "6d80e331b8d51de341fc06b2d78f81410506d32c7a84d76ca86ee993cbd24a3e",
@@ -78,8 +78,8 @@
       "bytes": 3496
     },
     "backup.html": {
-      "sha256": "f2cf33d208ebdcbfc757ad4677b67ae2c48b9a788ec1179ac63e575e21cfd5eb",
-      "bytes": 4549
+      "sha256": "b1a22d42d854faf6ad349aa02b456ed751d551b48ecf2cc779ee5e6ddc71ae4a",
+      "bytes": 4547
     },
     "icons/apple-touch-icon.png": {
       "sha256": "7892d5ce939f4b5b9494321e3648e506a229ec49dd564263861e0b6386467195",
@@ -98,82 +98,27 @@
       "bytes": 3412
     },
     "index.html": {
-      "sha256": "6dab34f416de1dc96ca6dbc6d4f1cce31f40dacc51a74f95b1a3a6fbc28ecb49",
-      "bytes": 346843
+      "sha256": "c0d1ca3e5f1a3e1d5206209656da15c2266ce2868ce252b90045e3fa086ddcb1",
+      "bytes": 346777
     },
     "manifest.webmanifest": {
       "sha256": "6a341e9ed30f81692ea1c3ee53ad36b877c20fcecb55826a757ac413ccce7568",
       "bytes": 875
     },
     "sw.js": {
-      "sha256": "70b7e22e8f4d02d11f9e477e9e4c195942d3ec08186d57f88fee907b9e7a9047",
-      "bytes": 2374
+      "sha256": "5779cdf604b38ef86a7569fdc7205434b40e4500f4634a16d2d54d0a582c4cfc",
+      "bytes": 2370
     }
   },
   "evidence_files": {
-    "README.md": {
-      "sha256": "36644ddaf44e68bea821a6d3df056440f698035c5db496ca54b770b037a47541",
-      "bytes": 33413
-    },
-    "CHANGELOG.md": {
-      "sha256": "30d31cf5a17814ae3598488a51ca61edce7b2221621166ba87ff88b709802bc3",
-      "bytes": 7173
-    },
-    "TEST_REPORT.md": {
-      "sha256": "cd1f76eb774122d19bc79552c6a37353cd53b06c7bc29dcf003a2f7177756e4a",
-      "bytes": 1905
-    },
-    "ROLLBACK.md": {
-      "sha256": "50271e3b571d2d1c278a6f9a997d1b26920cae840e50fcfc4a1e22f079ec7ce1",
-      "bytes": 732
-    },
-    "PEDIA_114.md": {
-      "sha256": "455c0190d6a9d1afcf3be29294dacfa98c9aec30ae18901c359f71973920a85e",
-      "bytes": 60606
-    },
-    "PEDIA_DOMAIN_REVIEW.md": {
-      "sha256": "dac2c3e6ee1a4397e9621f7651ad72c9bb8b900043226281c1b02e3d8a582033",
-      "bytes": 978
-    },
-    "SPEC_v1.9.0-beta2.md": {
-      "sha256": "fdfc40366120109e4a6b1ec434ba6d046e9a018436116ff1c489efe93bc7dc53",
-      "bytes": 1579
-    },
-    "SCOPE_DIFF.md": {
-      "sha256": "353ea749b58491f0bdc3e786c3400f067a47f1a01cb806210834c6a7cb732406",
-      "bytes": 1141
-    },
-    "GRAPH.json": {
-      "sha256": "35d77c8fc1f4aeaf6c774592a292f2ea64a74c5bde7bdb847de8334d68ca569f",
-      "bytes": 3436
-    },
-    "GRAPH_REPORT.md": {
-      "sha256": "dc25a3d75051d1ab2dd9e75d23abbfa936cd9f8f9b5db45678c9b80e8ccb8b7d",
-      "bytes": 834
-    },
-    "SECURITY_REVIEW.md": {
-      "sha256": "9f2fdf69ee8b3e19946c7725ff70ba651c7ec190f322276d0dbe324a1fb97208",
-      "bytes": 3066
-    },
-    "UAT_INTEGRATION.md": {
-      "sha256": "555d28ee67742cafa662066e420e12fc4e793327d79d3d2e0be1f2735cef9c85",
-      "bytes": 3559
-    },
-    "tests/action_ui_browser.py": {
-      "sha256": "7e52c03c1117c321be3b46042e544f8f9b8b5949136aaf7e9a032b355073c02c",
-      "bytes": 9416
-    },
-    "tests/verify_beta2.py": {
-      "sha256": "7df086e1d7a3838a25aedc3e0ddae2d68cb73358967d4a427091d1a1e1ebddd4",
-      "bytes": 5489
-    },
-    "tests/BETA2_UI_RESULTS.json": {
-      "sha256": "4fd30c9ae193257c235cfff5c4c92c269f15931d4713c3e1334d3706c410fe3b",
-      "bytes": 5183
-    },
-    "tests/BETA2_STATIC_RESULTS.json": {
-      "sha256": "b5b0ef0043c0bba2e6540718568ce771d952bafe0b28eb93d08ba64aac6cc533",
-      "bytes": 8415
-    }
+    "README.md": "698b3165fb58d9be6dd97221f2adda4f1f9866e0f39b512d7d8dac71a2d33d80",
+    "CHANGELOG.md": "5c9c5d0c58dc57f4aafc517c56538c5ede5860651ddceddb00c3e7a95fe1e360",
+    "TEST_REPORT.md": "d57de84a020a15ffb12267758478e14f5434bf4adc0b1d08b861ca25dab8ac0a",
+    "ROLLBACK.md": "3d091e78f24fb7a93bdadba6f3db22804c8a3d64d1c2a09079bf2bac80653304",
+    "PANDUAN-UPLOAD.md": "2aa9f911962868920ccfaa927bd95470e3469d04dca95bc6267982357a9e930b",
+    "UAT_INTEGRATION.md": "8b2b524d6608008cb64ae7b3f39078c513d3a7b58ed743bef44fac559a5fe804",
+    "SCOPE_DIFF.md": "5ea7338d6e7b2c985bd2cf40687dbb786cc8d59e391675d01d9660a6bc42f00b",
+    "tests/RC1_TEST_TRACE.json": "b5e4da59ac3ed70286144f7a64cd80d7e4449a86d4da37c683c05b0bc90e06af",
+    "tests/RC1_UI_RESULTS.json": "9fceaae90d027764e1cc29cc3b299811504056107938b8fdc8aa1a37e34c403c"
   }
 }

@@ -1,14 +1,52 @@
-# HUN-INTEG-01 | 1.9.0-beta1 | 2026-12-09
-Baseline SHA256 71de8f8b27d1df723fdd87cf810ae6c5827bf47be9096abdcd688c7f76abba9c; runtime digest 7d81ab39392a56a72e8f8e264a18f0a52100f146f5cf4fc2e0459d9f17149b7a (SHA256 canonical JSON runtime hashes/sizes sorted keys). Environment Node.js v22.16.0, Python 3.13.5. No uploaded application scripts executed other than newly authored/replaced test-store and reviewed worker in mock harness. No previous PASS counted.
+# HUNIDAYA v1.9.0-RC1 | Test report
 
-| ID | AC | Method | Actual | Status | Evidence |
-|---|---|---|---|---|---|
-| RED01-05 | AC01-03 | Structural baseline assertions | 5 expected failures (network-first, silent save, bypass, legacy deletion, raw participant interpolation) | FAIL (baseline expected) | tests/INTEGRATION_RED_STATIC.txt |
-| F01 | AC01 | Initial mock test run | 17 pass, W01 failed because mock returned same consumed Response object; fixed mock to clone as Cache API does, assertion unchanged | FAIL (harness, historical) | tests/INTEGRATION_FIRST_RUN.txt |
-| S01-10 | AC02-03 | node --test tests/integration-validation.test.cjs | 10/10 helper tests, synthetic storage | PASS | tests/INTEGRATION_UNIT_RESULTS.txt |
-| W01-08 | AC01 | same test command with mocked Cache API, no real browser | 8/8 worker tests | PASS | tests/INTEGRATION_UNIT_RESULTS.txt |
-| static | AC01-04 | python tests/verify_integration.py [alpha3 zip] | 42/42 structure/diff/syntax checks | PASS | tests/INTEGRATION_STATIC_RESULTS.txt |
-| integration | AC01-04 | Full application browser, real storage and PWA | not executed; project forbids executing untrusted source | NOT_RUN | UAT_INTEGRATION.md |
-| security/domain | AC04 | independent review and lender/domain verification | no evidence | NOT_RUN | SECURITY_REVIEW.md; DOMAIN_VALIDATION.md |
+Runtime digest: `c84437fe7aaf086973a0fb698cfb6083b3e79d9086f666d5542051d622be98f8`. Baseline `512fb2484c0ce9c1276e6c07979d8a753df6df70185f563814b1f56c22d19c8d`.
 
-60 current focused checks PASS (18 unit/mock + 42 static/syntax), 0 final failures in executed checks. Structural RED only, behavioral RED NOT_RUN; no full TDD claim. First run retained transparently. Full browser, accessibility, multi-tab, actual PWA update, domain and security review still required. No STABLE. G1 scope and baseline documented, G2 AC defined, G3 graph/risk reviewed statically, G4 scoped diff, G5 partial tests, G6 security blockers open, G7 packaging verified separately, G8 NOT_RUN. Current candidate not approved for sensitive-data pilot or deployment.
+42 focused checks PASS, including 8 isolated Chromium navigation configurations. Baseline desktop intentional failure 0 px gap. Candidate desktop 8 px; mobile vertical 5 px. No header overflow or underline in the tested configurations.
+
+| ID | Check | Status |
+|---|---|---|
+| B01 | Baseline hash matches checkpoint | PASS |
+| B02 | Runtime hash manifest matches all 26 files | PASS |
+| R01 | Only expected runtime paths changed | PASS |
+| R02 | Exact HTML change only hero sentence and version | PASS |
+| R03 | Backup and worker only version | PASS |
+| R04 | CSS appended without editing existing selectors or color tokens | PASS |
+| R05 | Local hero photo, attribution and fallback intact | PASS |
+| R06 | New CSS parses without errors | PASS |
+| JS9 | node --check assets/action-icons.js | PASS |
+| JS10 | node --check assets/backup-crypto.js | PASS |
+| JS11 | node --check assets/backup-ui.js | PASS |
+| JS12 | node --check assets/mentor-dashboard.js | PASS |
+| JS13 | node --check assets/mentor-guard.js | PASS |
+| JS14 | node --check assets/planning.js | PASS |
+| JS15 | node --check assets/quiz.js | PASS |
+| JS16 | node --check assets/readiness.js | PASS |
+| JS17 | node --check assets/reserve.js | PASS |
+| JS18 | node --check assets/test-store.js | PASS |
+| JS19 | node --check assets/ux.js | PASS |
+| JS20 | node --check sw.js | PASS |
+| JS21 | node --check index.html script 6 | PASS |
+| JS22 | node --check index.html script 7 | PASS |
+| JS23 | node --check index.html script 8 | PASS |
+| JS24 | node --check index.html script 9 | PASS |
+| JS25 | node --check index.html script 10 | PASS |
+| JS26 | node --check index.html script 11 | PASS |
+| JS27 | node --check index.html script 12 | PASS |
+| JS28 | node --check index.html script 13 | PASS |
+| JS29 | node --check index.html script 17 | PASS |
+| REFindex.html | Local references in index.html | PASS |
+| REFbackup.html | Local references in backup.html | PASS |
+| SW01 | Precache entries resolve and cover runtime | PASS |
+| UI-360-light | Five nav links: desktop gap >=8px; mobile row gap >=5px; no nav overflow/underline | PASS |
+| UI-360-dark | Five nav links: desktop gap >=8px; mobile row gap >=5px; no nav overflow/underline | PASS |
+| UI-390-light | Five nav links: desktop gap >=8px; mobile row gap >=5px; no nav overflow/underline | PASS |
+| UI-390-dark | Five nav links: desktop gap >=8px; mobile row gap >=5px; no nav overflow/underline | PASS |
+| UI-768-light | Five nav links: desktop gap >=8px; mobile row gap >=5px; no nav overflow/underline | PASS |
+| UI-768-dark | Five nav links: desktop gap >=8px; mobile row gap >=5px; no nav overflow/underline | PASS |
+| UI-1440-light | Five nav links: desktop gap >=8px; mobile row gap >=5px; no nav overflow/underline | PASS |
+| UI-1440-dark | Five nav links: desktop gap >=8px; mobile row gap >=5px; no nav overflow/underline | PASS |
+| DIST01 | All planned upload paths exist, batches <=90 | PASS |
+| DIST02 | UPDATE overlay reconstructs developer runtime | PASS |
+
+Full browser integration, Web Locks, PWA installation/upgrade/offline, actual GitHub upload, domain expert and independent security reviews: NOT_RUN. Source legacy scripts not executed. Browser test uses actual HTML/CSS, static SVG fixtures and disabled network; not a test of dynamic icon injection or live production. Candidate only; historical results are not carried forward as current PASS.
