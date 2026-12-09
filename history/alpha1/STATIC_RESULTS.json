@@ -1,0 +1,158 @@
+[
+  {
+    "id": "S01",
+    "criterion": "Baseline runtime matches manifest",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S02",
+    "criterion": "Core engine from REGIONS to safeCsvText byte-equivalent",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S03",
+    "criterion": "Safe price function unchanged",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S04",
+    "criterion": "Original inline CSS exact",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S05",
+    "criterion": "Original external UX CSS exact prefix",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S06",
+    "criterion": "Existing assets unchanged",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S07",
+    "criterion": "Existing ID counts retained; new IDs unique",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S08",
+    "criterion": "Six new number inputs excluded from existing binding and labeled",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S09",
+    "criterion": "Script paths resolve; planning loads before core",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S10",
+    "criterion": "PWA precache addition and version only",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S11",
+    "criterion": "Legacy CSV header retained",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S12",
+    "criterion": "Footer markup unchanged aside from version",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S13",
+    "criterion": "Reset hooks for new in-memory fields at profile transitions",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S14",
+    "criterion": "Glossary code differs only by clarification of one label",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS01",
+    "criterion": "node --check inline-1",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS02",
+    "criterion": "node --check inline-2",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS03",
+    "criterion": "node --check inline-3",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS04",
+    "criterion": "node --check inline-4",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS05",
+    "criterion": "node --check inline-5",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS06",
+    "criterion": "node --check inline-6",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS07",
+    "criterion": "node --check inline-7",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS08",
+    "criterion": "node --check inline-8",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS09",
+    "criterion": "node --check inline-10",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS10",
+    "criterion": "node --check sw.js",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS11",
+    "criterion": "node --check assets/ux.js",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS12",
+    "criterion": "node --check assets/planning.js",
+    "actual": true,
+    "status": "PASS"
+  }
+]

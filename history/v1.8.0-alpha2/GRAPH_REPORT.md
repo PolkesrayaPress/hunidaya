@@ -1,0 +1,2 @@
+# Scoped graph impact | 1.8.0-alpha2
+7 files in scoped graph inspected; exact references and final hashes in GRAPH.json. HTML quiz fields -> quiz.js controller, sw.js -> quiz.js precache; old readiness.js retains three other tools. Prior graph archived. Dynamic route and whole-app integration not executed, financial internals excluded from graph; unchanged by byte comparison. Risks: stale cache and incorrect association of keys/fields; static and isolated UI tests cover the latter. Full integration and PWA still NOT_RUN.

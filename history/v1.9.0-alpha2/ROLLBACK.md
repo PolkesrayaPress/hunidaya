@@ -1,0 +1,6 @@
+# Instalasi / rollback | 1.9.0-alpha2
+1. Cadangkan runtime 1.9.0-alpha1 SHA-256 d9651eba900c1a6b08704fdc7e7917159fd704617c18c0828a71a65b5d040434. Staging HTTPS terisolasi, profil sintetis saja. Tidak ada migrasi.
+2. Unggah index.html, backup.html, sw.js, manifest.webmanifest, seluruh assets/ dan icons/ secara bersamaan. Tutup tab/jendela PWA lama dan buka ulang untuk aktivasi worker. Jangan hapus localStorage atau cache origin bersama.
+3. UAT: buka Keamanan > Lindungi file cadangan, pilih ekspor sintetis JSON, proses dengan consent dan frasa sandi unik. Unduh HUNIBAK, buka kembali, cocokkan byte JSON, uji sandi salah, file rusak, reset, download, keyboard, terang/gelap, mobile. Pastikan data storage tetap sama. Uji offline setelah cache aktif, upgrade, seluruh navigasi/fitur existing, dan dua tab pendamping.
+4. Jika regresi, pulihkan seluruh runtime 1.9.0-alpha1, hapus hanya empat aset baru dari paket deployment jika dikehendaki (backup.html, assets/backup.css, assets/backup-crypto.js, assets/backup-ui.js). Jangan hapus data pengguna atau file backup. Format HUNIBAK1 hanya bisa dibuka dengan alat versi baru yang kompatibel; simpan salinan kandidat ini secara aman untuk pemulihan. Jangan mengandalkan kandidat untuk satu-satunya salinan data nyata.
+5. Tidak ada deployment produksi atau otorisasi migrasi/enkripsi data nyata dalam batch ini.

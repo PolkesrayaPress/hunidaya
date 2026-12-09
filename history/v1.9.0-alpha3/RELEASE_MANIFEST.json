@@ -1,0 +1,151 @@
+{
+  "project_id": "HUNIDAYA",
+  "candidate": "1.9.0-alpha3 Mentoring Dashboard CANDIDATE",
+  "baseline_sha256": "95f2c82f8ae91b390cd5369437d6fee988d329176008d69d46322d7c45047bba",
+  "status": "CANDIDATE",
+  "runtime_digest": "2643a040a3b7ba72f11182cb986eae56fc1545dae0870f6806e5fd7caeeed599",
+  "runtime_files": {
+    "assets/Housing.webp": {
+      "sha256": "ab7d8a93dbde43b359ba313ec53c425a3497567f739efdb10b5077d2f6cfc6f0",
+      "bytes": 302256
+    },
+    "assets/backup-crypto.js": {
+      "sha256": "6d80e331b8d51de341fc06b2d78f81410506d32c7a84d76ca86ee993cbd24a3e",
+      "bytes": 2608
+    },
+    "assets/backup-ui.js": {
+      "sha256": "1bd7f47fa1220cd170676c78c1ebd8a4d35f801aababcf8b051f8c61be2c2fe7",
+      "bytes": 4049
+    },
+    "assets/backup.css": {
+      "sha256": "62bf9cff85879ebe5eb16105761a7f26144d5dcdb7804171a6a9218018a12db4",
+      "bytes": 2741
+    },
+    "assets/hero-fallback.svg": {
+      "sha256": "fc7bad2aa4f9f92833d259da5cbc46a8d68175b35df709f2ee81c65891b698da",
+      "bytes": 940
+    },
+    "assets/mentor-dashboard.css": {
+      "sha256": "520a2b930cc1c5c6ac5ac83a27b742d644cc1c8a02c26fafba3e95bf8a59b377",
+      "bytes": 1320
+    },
+    "assets/mentor-dashboard.js": {
+      "sha256": "2a82820e06a632e70667f5eaa9a84c4d0b1dbb88aac187f2db052e9dfe373ca1",
+      "bytes": 4256
+    },
+    "assets/mentor-guard.js": {
+      "sha256": "ba242ce33243139f260c2b78e59b37d3afcadaff9bba35403a2f2b9c948e0dc2",
+      "bytes": 1278
+    },
+    "assets/planning.js": {
+      "sha256": "573386076ed5be07f99cfb7bb10d71a512535d1291d79303ef5e6b43bd864ea2",
+      "bytes": 6390
+    },
+    "assets/quiz.js": {
+      "sha256": "76d09b118e6f602c03fa17cfdc102f59c32bb5afe6afde0c638f2cd4a8ec88d2",
+      "bytes": 12153
+    },
+    "assets/readiness.css": {
+      "sha256": "afd0cf0d6c79754273e643a27f1178586725d5974bc5660fce72634ad10caca4",
+      "bytes": 2597
+    },
+    "assets/readiness.js": {
+      "sha256": "cf9ee550c7cbb9dcfddeb9aeabc1c46bccd95e20c383a13d27ec0b7246e71a77",
+      "bytes": 2976
+    },
+    "assets/reserve.js": {
+      "sha256": "7ee581dcfa6f2695c50a7bf9630afa21ae1f53a81088fadfa075923875ab40e8",
+      "bytes": 798
+    },
+    "assets/ux.css": {
+      "sha256": "88e642f461238e63f80cc86bd6fbc3efc7cb9b7c26759b0bd439d718b1e63e51",
+      "bytes": 20242
+    },
+    "assets/ux.js": {
+      "sha256": "89809876da1b2f79beeae4b89ee421240e7ef9b38e5f6518b9d6dc364b4c1060",
+      "bytes": 3496
+    },
+    "backup.html": {
+      "sha256": "996be766882cb67dd7222c542ab640f7caf5f371b918beb89fe43c9fcef269ca",
+      "bytes": 4447
+    },
+    "icons/apple-touch-icon.png": {
+      "sha256": "7892d5ce939f4b5b9494321e3648e506a229ec49dd564263861e0b6386467195",
+      "bytes": 1283
+    },
+    "icons/icon-192.png": {
+      "sha256": "a1d42f96d6c3f13d093ee68a52d53a26d83e4d2719ab49fa5d7eeccd365ccf96",
+      "bytes": 1368
+    },
+    "icons/icon-512.png": {
+      "sha256": "e8c6e968ab0c20ada0c162999ce01c62fe6a8af9f9ffecae5c8b01a8309c6296",
+      "bytes": 3723
+    },
+    "icons/maskable-512.png": {
+      "sha256": "c050abecc6019ebe19fa2a825c1a3e0ca8d35c88086731a1318bd5515cfcfb2e",
+      "bytes": 3412
+    },
+    "index.html": {
+      "sha256": "8cedde68682a589b525b12bcded955568562b75aed2d0173de9e5e73d1c1c887",
+      "bytes": 304148
+    },
+    "manifest.webmanifest": {
+      "sha256": "6a341e9ed30f81692ea1c3ee53ad36b877c20fcecb55826a757ac413ccce7568",
+      "bytes": 875
+    },
+    "sw.js": {
+      "sha256": "a5db4e331d49d3ab17574d551d35277f640b3e8883abef4a2c03065c83fa31f8",
+      "bytes": 1864
+    }
+  },
+  "evidence_files": {
+    "tests/mentor_dashboard.test.cjs": {
+      "sha256": "676a7800628da2085d9067aee0674509090f7cef2cd7a85f4207ea0dfcad1367",
+      "bytes": 1911
+    },
+    "tests/mentor_dashboard_ui.py": {
+      "sha256": "dfb22ae940681088a9e1a2280b985f69ed95acf1e49416cb07bc4708a0d6e7b3",
+      "bytes": 2799
+    },
+    "tests/verify_dashboard.py": {
+      "sha256": "11ac4f0b2a050f045f02802125482c0b4c34fc5e092ea3d57808eb550733b2a1",
+      "bytes": 3720
+    },
+    "tests/MENTOR_DASHBOARD_UNIT.txt": {
+      "sha256": "f2c2f519d1c7be4d7cc4a4f1689c205d6ddeddac5120accdab2e327f066bf035",
+      "bytes": 1305
+    },
+    "tests/MENTOR_DASHBOARD_UI.txt": {
+      "sha256": "60d7e3e388fa1812da45ebd0ff6845356e99562cd9e567eebd3acf3cad6958c5",
+      "bytes": 297
+    },
+    "tests/MENTOR_DASHBOARD_STATIC.txt": {
+      "sha256": "e4d645a2b1985506b895611460c726ddfddcaff38519fbe28520f471f586aff1",
+      "bytes": 1869
+    },
+    "TEST_REPORT.md": {
+      "sha256": "560ce4f19d88bf44c40621eb3a266488a052e93f15d8eed4619d33f2b86ef1f2",
+      "bytes": 1937
+    },
+    "SPEC_v1.9.0-alpha3.md": {
+      "sha256": "327784efdc1378a00a7dfb1493c7969e60844ced07974b58aa44068dfc143406",
+      "bytes": 2039
+    },
+    "SCOPE_DIFF.md": {
+      "sha256": "e3771e0b59669f2ccf3ae00f1e1f225fef6bc5450699591501d2b4f913ef3587",
+      "bytes": 817
+    },
+    "GRAPH.json": {
+      "sha256": "ca1f2fcfe51cc9077c92ca5afb1cd3cf466e6916e6b73db7722e53e53e67b189",
+      "bytes": 3929
+    },
+    "GRAPH_REPORT.md": {
+      "sha256": "2e7dfacf43ef6ab9622aa46d7887574fbd2937d30eba6e8105c0f052fe8d20cf",
+      "bytes": 596
+    },
+    "ROLLBACK.md": {
+      "sha256": "12048065ae6e03f4faa5b39f42f6509709fc0c96d9066dc8aa00a8fdb0e4288b",
+      "bytes": 1111
+    }
+  }
+}

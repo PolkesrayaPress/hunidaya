@@ -1,0 +1,2 @@
+# P01 scoped impact
+6/6 scoped files inspected; inherited financial internals and runtime dynamic dispatch excluded. Direct edges in GRAPH.json with exact lines. New route depends on ux.js and data-huni-view; new controls depend on readiness.js and CSS; service worker depends on both new assets. Risks: route allowlist / mobile header / stale PWA cache / independent controls. Tests S01-S35 and UI01-16 cover direct scoped paths; full route, offline and legacy regression NOT_RUN. Prior graph preserved in history/beta1.

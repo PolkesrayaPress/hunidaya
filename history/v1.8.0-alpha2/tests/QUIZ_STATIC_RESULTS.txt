@@ -1,0 +1,30 @@
+PASS non-quiz HTML byte-identical after version and guide/reference normalization
+PASS non-quiz readiness handlers identical
+PASS CSS existing preserved with only appended scoped quiz CSS
+PASS service worker only version and local precache added
+PASS all other runtime files identical
+PASS all baseline runtime hashes match manifest
+PASS 48 unique rendered question IDs and legends
+PASS 6 groups of 8
+PASS 3 distinct choices and unique radio groups
+PASS answer bank matches markup IDs categories and valid choice
+PASS all 48 answer keys match authored expected correct text
+PASS quiz uses no network or persistence API
+PASS new script referenced once and precached
+PASS every local cache path present
+PASS inline JS syntax 3
+PASS inline JS syntax 4
+PASS inline JS syntax 5
+PASS inline JS syntax 6
+PASS inline JS syntax 7
+PASS inline JS syntax 8
+PASS inline JS syntax 9
+PASS inline JS syntax 10
+PASS inline JS syntax 14
+PASS JS syntax assets/planning.js
+PASS JS syntax assets/quiz.js
+PASS JS syntax assets/readiness.js
+PASS JS syntax assets/reserve.js
+PASS JS syntax assets/ux.js
+PASS JS syntax sw.js
+PASS all runtime version references no old candidate identity

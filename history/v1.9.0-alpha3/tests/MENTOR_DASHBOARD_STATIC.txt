@@ -1,0 +1,52 @@
+PASS S01 baseline archive
+PASS S02 baseline manifest runtime hashes
+PASS S03 identical assets/Housing.webp
+PASS S03 identical assets/backup-crypto.js
+PASS S03 identical assets/backup-ui.js
+PASS S03 identical assets/backup.css
+PASS S03 identical assets/hero-fallback.svg
+PASS S03 identical assets/mentor-guard.js
+PASS S03 identical assets/planning.js
+PASS S03 identical assets/quiz.js
+PASS S03 identical assets/readiness.css
+PASS S03 identical assets/readiness.js
+PASS S03 identical assets/reserve.js
+PASS S03 identical assets/ux.css
+PASS S03 identical assets/ux.js
+PASS S03 identical icons/apple-touch-icon.png
+PASS S03 identical icons/icon-192.png
+PASS S03 identical icons/icon-512.png
+PASS S03 identical icons/maskable-512.png
+PASS S03 identical manifest.webmanifest
+PASS S04 exact index outside mentor, approved guide/assets/version
+PASS S05 all static HTML IDs preserved
+PASS S06 backup only version
+PASS S07 SW exact except approved version and assets
+PASS S08 precache paths exist
+PASS S09 no storage or network API
+PASS S10 no HTML injection sink
+PASS S11 filter uses original index and guard
+PASS S12 previous data mutation and export functions unchanged
+PASS S13 consent and whole-profile export unchanged
+PASS S14 mount and fail-closed
+PASS S15 approved existing CSS identical
+PASS S16 syntax assets/backup-crypto.js
+PASS S16 syntax assets/backup-ui.js
+PASS S16 syntax assets/mentor-dashboard.js
+PASS S16 syntax assets/mentor-guard.js
+PASS S16 syntax assets/planning.js
+PASS S16 syntax assets/quiz.js
+PASS S16 syntax assets/readiness.js
+PASS S16 syntax assets/reserve.js
+PASS S16 syntax assets/ux.js
+PASS S16 syntax sw.js
+PASS S17 inline syntax 4
+PASS S17 inline syntax 5
+PASS S17 inline syntax 6
+PASS S17 inline syntax 7
+PASS S17 inline syntax 8
+PASS S17 inline syntax 9
+PASS S17 inline syntax 10
+PASS S17 inline syntax 11
+PASS S17 inline syntax 15
+TOTAL 51

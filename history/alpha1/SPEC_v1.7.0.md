@@ -1,0 +1,8 @@
+# HUN-FIN-01 | STANDARD | 1.7.0-alpha1
+Baseline: v1.6.8, SHA-256 6cb3fab21d38bc823fa68469b53d3d1c9049bc441d231e763fc4c0b471f591eb.
+AC1: Show minimum actual monthly residual using paired income/expense for all six months, for FLPP and KPP (higher installment for KPP); separately label existing conservative combined extreme. Do not change classification, rule tables or calculations used for status.
+AC2: Compare 2 or 3 user-entered FLPP prices using the current profile and unchanged engine. Display installment, upfront cost, reserve, normal, actual worst and combined extreme; flag above baseline cap, not eligibility. Incomplete/invalid inputs must not yield a result. Do not alter main form or persist comparison data. Clear results when core inputs change.
+AC3: Standalone savings target with required target, saved, monthly amount; missing != zero, zero monthly handles unreachable, reached target yields zero months, no inflation or interest. No automatic financial recommendation.
+AC4: Explain new features in guide, homepage, method and relevant report labels. Preserve routes, tokens, footer, existing glossary IDs, storage keys and export schemas. Preserve legacy CSV field bulan_terendah but document it means combined extreme. Add local assets to PWA cache; no network/new storage for these features.
+AC5: Source diff, isolated authored unit tests, syntax-only source check, manifest/CRC, rollback. Browser/PWA and domain review mandatory before STABLE, not represented as PASS without evidence.
+Non-goals: changing FLPP/KPP parameters, reserve threshold, access/data model, deployment. Permitted paths index.html, assets/planning.js, assets/ux.css (scoped layout only), sw.js, docs and tests. P07, P01 scoped trace, P02, P03, P06, P05. H01-H06/O01-O07 apply.

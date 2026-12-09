@@ -1,0 +1,12 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');
+const R=require('../assets/reserve.js');
+const d={oldRent:700000,newCosts:150000,maintenance:100000};const h={avgExpense:3200000};const f={payment:1000000,reserve:7500000};
+test('average costs less ceased rent plus new costs and payment',()=>assert.deepEqual(R.runway(d,h,f),{outflow:3750000,months:2}));
+test('zero reserve',()=>assert.equal(R.runway(d,h,{...f,reserve:0}).months,0));
+test('negative reserve',()=>assert.equal(R.runway(d,h,{...f,reserve:-1}).months,0));
+test('less than one month',()=>assert.equal(R.runway(d,h,{...f,reserve:100}).months,0));
+test('round down not up',()=>assert.equal(R.runway(d,h,{...f,reserve:7499999}).months,1));
+test('missing values are not zero',()=>{for(const v of [null,undefined,NaN,Infinity,'0'])assert.equal(R.runway(d,h,{...f,reserve:v}),null);});
+test('invalid cost/rent/payment',()=>{assert.equal(R.runway({...d,oldRent:4e6},h,f),null);assert.equal(R.runway({...d,maintenance:-1},h,f),null);assert.equal(R.runway(d,h,{...f,payment:0}),null);});
+test('Rina illustrative costs and remaining 1.38m do not cover one full month',()=>assert.deepEqual(R.runway({oldRent:0,newCosts:150000,maintenance:100000},{avgExpense:3266666.6666666665},{payment:1189108,reserve:1380000}),{outflow:4705774.666666666,months:0}));
+test('does not mutate inputs',()=>{let a=structuredClone([d,h,f]);R.runway(d,h,f);assert.deepEqual([d,h,f],a);});

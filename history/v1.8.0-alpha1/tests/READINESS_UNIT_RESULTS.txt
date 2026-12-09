@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: blank is unknown not zero
+ok 1 - blank is unknown not zero
+  ---
+  duration_ms: 1.428483
+  type: 'test'
+  ...
+# Subtest: explicit zero is known
+ok 2 - explicit zero is known
+  ---
+  duration_ms: 0.207091
+  type: 'test'
+  ...
+# Subtest: rupiah grouping and integers
+ok 3 - rupiah grouping and integers
+  ---
+  duration_ms: 0.18636
+  type: 'test'
+  ...
+# Subtest: reject negatives decimals exponents malformed or huge
+ok 4 - reject negatives decimals exponents malformed or huge
+  ---
+  duration_ms: 0.215603
+  type: 'test'
+  ...
+# Subtest: known sum with unknown and invalid
+ok 5 - known sum with unknown and invalid
+  ---
+  duration_ms: 0.154684
+  type: 'test'
+  ...
+# Subtest: all unknown
+ok 6 - all unknown
+  ---
+  duration_ms: 0.846198
+  type: 'test'
+  ...
+# Subtest: separate checklist counts
+ok 7 - separate checklist counts
+  ---
+  duration_ms: 0.211957
+  type: 'test'
+  ...
+# Subtest: empty quiz unanswered
+ok 8 - empty quiz unanswered
+  ---
+  duration_ms: 0.159552
+  type: 'test'
+  ...
+# Subtest: correct quiz fixture
+ok 9 - correct quiz fixture
+  ---
+  duration_ms: 0.343459
+  type: 'test'
+  ...
+# Subtest: mixed quiz
+ok 10 - mixed quiz
+  ---
+  duration_ms: 0.30345
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 62.36153

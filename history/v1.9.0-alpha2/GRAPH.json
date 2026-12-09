@@ -1,0 +1,155 @@
+{
+  "project_id": "HUNIDAYA",
+  "baseline": "1.9.0-alpha1",
+  "candidate": "1.9.0-alpha2",
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "4a0d59ea0233e899be8210acb8428adf11924d16084e80c1360c422d961b73bc"
+    },
+    {
+      "path": "sw.js",
+      "sha256": "873542206aaaef89db1df6ae28635fe9f24d4d30435b8591c819339e7108f719"
+    },
+    {
+      "path": "backup.html",
+      "sha256": "b42c3ba50b8d2e6d5deb6e543173111842099642141eb8794d45b935ecfcee3d"
+    },
+    {
+      "path": "assets/backup.css",
+      "sha256": "62bf9cff85879ebe5eb16105761a7f26144d5dcdb7804171a6a9218018a12db4"
+    },
+    {
+      "path": "assets/backup-crypto.js",
+      "sha256": "6d80e331b8d51de341fc06b2d78f81410506d32c7a84d76ca86ee993cbd24a3e"
+    },
+    {
+      "path": "assets/backup-ui.js",
+      "sha256": "1bd7f47fa1220cd170676c78c1ebd8a4d35f801aababcf8b051f8c61be2c2fe7"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "index.html",
+      "label": "index.html",
+      "type": "file",
+      "path": "index.html"
+    },
+    {
+      "id": "sw.js",
+      "label": "sw.js",
+      "type": "file",
+      "path": "sw.js"
+    },
+    {
+      "id": "backup.html",
+      "label": "backup.html",
+      "type": "file",
+      "path": "backup.html"
+    },
+    {
+      "id": "assets/backup.css",
+      "label": "assets/backup.css",
+      "type": "file",
+      "path": "assets/backup.css"
+    },
+    {
+      "id": "assets/backup-crypto.js",
+      "label": "assets/backup-crypto.js",
+      "type": "file",
+      "path": "assets/backup-crypto.js"
+    },
+    {
+      "id": "assets/backup-ui.js",
+      "label": "assets/backup-ui.js",
+      "type": "file",
+      "path": "assets/backup-ui.js"
+    }
+  ],
+  "edges": [
+    {
+      "from": "index.html",
+      "to": "backup.html",
+      "kind": "navigation",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 388,
+      "evidence": "href=\"backup.html\""
+    },
+    {
+      "from": "backup.html",
+      "to": "assets/backup.css",
+      "kind": "asset-load",
+      "confidence": "EXTRACTED",
+      "path": "backup.html",
+      "line": 2,
+      "evidence": "assets/backup.css"
+    },
+    {
+      "from": "backup.html",
+      "to": "assets/backup-crypto.js",
+      "kind": "asset-load",
+      "confidence": "EXTRACTED",
+      "path": "backup.html",
+      "line": 2,
+      "evidence": "assets/backup-crypto.js"
+    },
+    {
+      "from": "backup.html",
+      "to": "assets/backup-ui.js",
+      "kind": "asset-load",
+      "confidence": "EXTRACTED",
+      "path": "backup.html",
+      "line": 2,
+      "evidence": "assets/backup-ui.js"
+    },
+    {
+      "from": "assets/backup-ui.js",
+      "to": "assets/backup-crypto.js",
+      "kind": "codec factory",
+      "confidence": "EXTRACTED",
+      "path": "assets/backup-ui.js",
+      "line": 4,
+      "evidence": "window.HuniBackupCodec"
+    },
+    {
+      "from": "sw.js",
+      "to": "backup.html",
+      "kind": "precache",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 5,
+      "evidence": "./backup.html"
+    },
+    {
+      "from": "sw.js",
+      "to": "assets/backup.css",
+      "kind": "precache",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 5,
+      "evidence": "./assets/backup.css"
+    },
+    {
+      "from": "sw.js",
+      "to": "assets/backup-crypto.js",
+      "kind": "precache",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 5,
+      "evidence": "./assets/backup-crypto.js"
+    },
+    {
+      "from": "sw.js",
+      "to": "assets/backup-ui.js",
+      "kind": "precache",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 5,
+      "evidence": "./assets/backup-ui.js"
+    }
+  ],
+  "gaps": [
+    "6 scoped files only; other baseline runtime files unchanged by hash. Browser dispatch, download, actual CSP and PWA unverified."
+  ]
+}

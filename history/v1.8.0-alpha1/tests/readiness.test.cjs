@@ -1,0 +1,11 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const {parseAmount,sumCosts,countChecks,scoreQuiz}=require('../assets/readiness.js');
+test('blank is unknown not zero',()=>assert.deepEqual(parseAmount('  '),{kind:'unknown'}));
+test('explicit zero is known',()=>assert.deepEqual(parseAmount('0'),{kind:'known',value:0}));
+test('rupiah grouping and integers',()=>{assert.equal(parseAmount('1.234.567').value,1234567);assert.equal(parseAmount('1234567').value,1234567);});
+test('reject negatives decimals exponents malformed or huge',()=>{for(const x of ['-1','2.5','1e3','1,000','1.23.456','1000000000001','Infinity','Rp 50'])assert.equal(parseAmount(x).kind,'invalid',x);});
+test('known sum with unknown and invalid',()=>assert.deepEqual(sumCosts(['100','0','','-1']),{sum:100,known:2,unknown:1,invalid:1}));
+test('all unknown',()=>assert.deepEqual(sumCosts(['','']),{sum:0,known:0,unknown:2,invalid:0}));
+test('separate checklist counts',()=>assert.deepEqual(countChecks(['checked','issue','pending','unknown']),{checked:1,issue:1,pending:2}));
+test('empty quiz unanswered',()=>{const r=scoreQuiz([]);assert.equal(r.answered,0);assert.equal(r.correct,0);assert.equal(r.total,10);});
+test('correct quiz fixture',()=>{const r=scoreQuiz([1,0,1,2,0,1,1,1,0,1]);assert.equal(r.correct,10);assert.equal(r.answered,10);});
+test('mixed quiz',()=>{const r=scoreQuiz([0,null,1,3,2]);assert.equal(r.correct,1);assert.equal(r.answered,2);assert.equal(r.items[0].correct,false);assert.equal(r.items[1].answered,false);});

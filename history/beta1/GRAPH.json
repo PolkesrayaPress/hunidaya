@@ -1,0 +1,107 @@
+{
+  "project_id": "HUNIDAYA",
+  "baseline": "9e021383d027c337142cab0e956d22f127538ea01b10c0bef5e600c2df34367d",
+  "candidate": "1.7.0-beta1",
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "8b60996714268bc4968edf86beeb652042a1d323e0df8fb9d6497762cab78e17"
+    },
+    {
+      "path": "assets/reserve.js",
+      "sha256": "7ee581dcfa6f2695c50a7bf9630afa21ae1f53a81088fadfa075923875ab40e8"
+    },
+    {
+      "path": "sw.js",
+      "sha256": "16b5b5bb98b4e9402f041f1e7b162d2f81ad251666bc8744fbe89e0ea11e7292"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "index",
+      "label": "index",
+      "type": "file",
+      "path": "index.html"
+    },
+    {
+      "id": "reserve",
+      "label": "reserve",
+      "type": "file",
+      "path": "assets/reserve.js"
+    },
+    {
+      "id": "sw",
+      "label": "sw",
+      "type": "file",
+      "path": "sw.js"
+    },
+    {
+      "id": "simulation",
+      "label": "simulation",
+      "type": "function",
+      "path": "index.html"
+    },
+    {
+      "id": "report",
+      "label": "report",
+      "type": "function",
+      "path": "index.html"
+    },
+    {
+      "id": "txt",
+      "label": "txt",
+      "type": "function",
+      "path": "index.html"
+    }
+  ],
+  "edges": [
+    {
+      "from": "index",
+      "to": "reserve",
+      "kind": "script load",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 500,
+      "evidence": "literal script/call/cache reference"
+    },
+    {
+      "from": "simulation",
+      "to": "reserve",
+      "kind": "call",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 632,
+      "evidence": "literal script/call/cache reference"
+    },
+    {
+      "from": "report",
+      "to": "reserve",
+      "kind": "call",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 648,
+      "evidence": "literal script/call/cache reference"
+    },
+    {
+      "from": "txt",
+      "to": "reserve",
+      "kind": "call",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 650,
+      "evidence": "literal script/call/cache reference"
+    },
+    {
+      "from": "sw",
+      "to": "reserve",
+      "kind": "precache",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 5,
+      "evidence": "literal script/call/cache reference"
+    }
+  ],
+  "gaps": [
+    "dynamic wrappers, full app runtime not inspected as graph; focused slice only"
+  ]
+}

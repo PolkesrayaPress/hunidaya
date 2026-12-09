@@ -1,0 +1,136 @@
+{
+  "project_id": "HUNIDAYA",
+  "candidate": "1.8.0-alpha1",
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "1b905729eea80f7b44dee1dd5d8811e6a83ada63738716e5a18bbacaf1b06188"
+    },
+    {
+      "path": "assets/ux.js",
+      "sha256": "89809876da1b2f79beeae4b89ee421240e7ef9b38e5f6518b9d6dc364b4c1060"
+    },
+    {
+      "path": "assets/readiness.js",
+      "sha256": "9a5373fab4c9a9fd812a46b9bf889a2c1a169e09248661cd0e6f368e69436518"
+    },
+    {
+      "path": "assets/readiness.css",
+      "sha256": "afc085fc29d5b891f00c7809178f7c23c1783ac103250e11ce9cca8440d61bab"
+    },
+    {
+      "path": "assets/ux.css",
+      "sha256": "88e642f461238e63f80cc86bd6fbc3efc7cb9b7c26759b0bd439d718b1e63e51"
+    },
+    {
+      "path": "sw.js",
+      "sha256": "966daa303eea84f48ddd6f70d824a3f68fba1256c18c91b50b406ff35b92ca62"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "index.html",
+      "label": "index.html",
+      "type": "file",
+      "path": "index.html"
+    },
+    {
+      "id": "assets/ux.js",
+      "label": "assets/ux.js",
+      "type": "file",
+      "path": "assets/ux.js"
+    },
+    {
+      "id": "assets/readiness.js",
+      "label": "assets/readiness.js",
+      "type": "file",
+      "path": "assets/readiness.js"
+    },
+    {
+      "id": "assets/readiness.css",
+      "label": "assets/readiness.css",
+      "type": "file",
+      "path": "assets/readiness.css"
+    },
+    {
+      "id": "assets/ux.css",
+      "label": "assets/ux.css",
+      "type": "file",
+      "path": "assets/ux.css"
+    },
+    {
+      "id": "sw.js",
+      "label": "sw.js",
+      "type": "file",
+      "path": "sw.js"
+    }
+  ],
+  "edges": [
+    {
+      "to": "assets/readiness.js",
+      "kind": "reference",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 3446,
+      "evidence": "src=\"assets/readiness.js\"",
+      "from": "index.html"
+    },
+    {
+      "to": "assets/readiness.css",
+      "kind": "reference",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 375,
+      "evidence": "href=\"assets/readiness.css\"",
+      "from": "index.html"
+    },
+    {
+      "to": "assets/ux.js",
+      "kind": "reference",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 3445,
+      "evidence": "src=\"assets/ux.js\"",
+      "from": "index.html"
+    },
+    {
+      "to": "index.html",
+      "kind": "reference",
+      "confidence": "EXTRACTED",
+      "path": "assets/ux.js",
+      "line": 4,
+      "evidence": "views=[...",
+      "from": "assets/ux.js"
+    },
+    {
+      "to": "index.html",
+      "kind": "reference",
+      "confidence": "EXTRACTED",
+      "path": "assets/readiness.js",
+      "line": 9,
+      "evidence": "getElementById('huni-persiapan')",
+      "from": "assets/readiness.js"
+    },
+    {
+      "to": "assets/readiness.js",
+      "kind": "reference",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 5,
+      "evidence": "./assets/readiness.js",
+      "from": "sw.js"
+    },
+    {
+      "to": "assets/readiness.css",
+      "kind": "reference",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 5,
+      "evidence": "./assets/readiness.css",
+      "from": "sw.js"
+    }
+  ],
+  "gaps": [
+    "Scoped file-level graph; no exhaustive function analysis; route execution not tested."
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "project_id": "HUNIDAYA",
+  "candidate": "1.9.0-alpha2 Privacy Hardening CANDIDATE",
+  "baseline_sha256": "d9651eba900c1a6b08704fdc7e7917159fd704617c18c0828a71a65b5d040434",
+  "status": "CANDIDATE",
+  "runtime_digest": "a5dd88044eb69a7a81d21a20c33abfe2fefbaec5a9f48eb567085e6f1046daf3",
+  "runtime_files": {
+    "assets/Housing.webp": {
+      "sha256": "ab7d8a93dbde43b359ba313ec53c425a3497567f739efdb10b5077d2f6cfc6f0",
+      "bytes": 302256
+    },
+    "assets/backup-crypto.js": {
+      "sha256": "6d80e331b8d51de341fc06b2d78f81410506d32c7a84d76ca86ee993cbd24a3e",
+      "bytes": 2608
+    },
+    "assets/backup-ui.js": {
+      "sha256": "1bd7f47fa1220cd170676c78c1ebd8a4d35f801aababcf8b051f8c61be2c2fe7",
+      "bytes": 4049
+    },
+    "assets/backup.css": {
+      "sha256": "62bf9cff85879ebe5eb16105761a7f26144d5dcdb7804171a6a9218018a12db4",
+      "bytes": 2741
+    },
+    "assets/hero-fallback.svg": {
+      "sha256": "fc7bad2aa4f9f92833d259da5cbc46a8d68175b35df709f2ee81c65891b698da",
+      "bytes": 940
+    },
+    "assets/mentor-guard.js": {
+      "sha256": "ba242ce33243139f260c2b78e59b37d3afcadaff9bba35403a2f2b9c948e0dc2",
+      "bytes": 1278
+    },
+    "assets/planning.js": {
+      "sha256": "573386076ed5be07f99cfb7bb10d71a512535d1291d79303ef5e6b43bd864ea2",
+      "bytes": 6390
+    },
+    "assets/quiz.js": {
+      "sha256": "76d09b118e6f602c03fa17cfdc102f59c32bb5afe6afde0c638f2cd4a8ec88d2",
+      "bytes": 12153
+    },
+    "assets/readiness.css": {
+      "sha256": "afd0cf0d6c79754273e643a27f1178586725d5974bc5660fce72634ad10caca4",
+      "bytes": 2597
+    },
+    "assets/readiness.js": {
+      "sha256": "cf9ee550c7cbb9dcfddeb9aeabc1c46bccd95e20c383a13d27ec0b7246e71a77",
+      "bytes": 2976
+    },
+    "assets/reserve.js": {
+      "sha256": "7ee581dcfa6f2695c50a7bf9630afa21ae1f53a81088fadfa075923875ab40e8",
+      "bytes": 798
+    },
+    "assets/ux.css": {
+      "sha256": "88e642f461238e63f80cc86bd6fbc3efc7cb9b7c26759b0bd439d718b1e63e51",
+      "bytes": 20242
+    },
+    "assets/ux.js": {
+      "sha256": "89809876da1b2f79beeae4b89ee421240e7ef9b38e5f6518b9d6dc364b4c1060",
+      "bytes": 3496
+    },
+    "backup.html": {
+      "sha256": "b42c3ba50b8d2e6d5deb6e543173111842099642141eb8794d45b935ecfcee3d",
+      "bytes": 4447
+    },
+    "icons/apple-touch-icon.png": {
+      "sha256": "7892d5ce939f4b5b9494321e3648e506a229ec49dd564263861e0b6386467195",
+      "bytes": 1283
+    },
+    "icons/icon-192.png": {
+      "sha256": "a1d42f96d6c3f13d093ee68a52d53a26d83e4d2719ab49fa5d7eeccd365ccf96",
+      "bytes": 1368
+    },
+    "icons/icon-512.png": {
+      "sha256": "e8c6e968ab0c20ada0c162999ce01c62fe6a8af9f9ffecae5c8b01a8309c6296",
+      "bytes": 3723
+    },
+    "icons/maskable-512.png": {
+      "sha256": "c050abecc6019ebe19fa2a825c1a3e0ca8d35c88086731a1318bd5515cfcfb2e",
+      "bytes": 3412
+    },
+    "index.html": {
+      "sha256": "4a0d59ea0233e899be8210acb8428adf11924d16084e80c1360c422d961b73bc",
+      "bytes": 302624
+    },
+    "manifest.webmanifest": {
+      "sha256": "6a341e9ed30f81692ea1c3ee53ad36b877c20fcecb55826a757ac413ccce7568",
+      "bytes": 875
+    },
+    "sw.js": {
+      "sha256": "873542206aaaef89db1df6ae28635fe9f24d4d30435b8591c819339e7108f719",
+      "bytes": 1799
+    }
+  },
+  "evidence_files": {
+    "tests/backup.test.cjs": {
+      "sha256": "9e98cfd87c0c4a5231eb4d70b38a194c6668885b9741f0241e3b81ab5ea44428",
+      "bytes": 2114
+    },
+    "tests/verify_backup.py": {
+      "sha256": "f9f3153ba13b648263aff018907dc550130f33c8b8f4c68b3fd62eae5370c7cf",
+      "bytes": 2713
+    },
+    "tests/backup_browser.py": {
+      "sha256": "e702e64761cc57586d2bf624a275ac0b95b7542a6f8083e3a7e63cc63e9a0bed",
+      "bytes": 3617
+    },
+    "tests/BACKUP_UNIT_RESULTS.txt": {
+      "sha256": "10fea9e4927d0ebbc262ae1a4130b53b5fe80b022174a5734b810a3aee5c9389",
+      "bytes": 1717
+    },
+    "tests/BACKUP_STATIC_RESULTS.txt": {
+      "sha256": "bf0369e58269b2e0f8fe39f775aa91322d9019c0064f874ef8221876dfac4de0",
+      "bytes": 1200
+    },
+    "tests/BACKUP_BROWSER_RESULTS.txt": {
+      "sha256": "40a52eb5f6775b730f09ee34c3fc01143b84b16f976f955e1d42944bfc620078",
+      "bytes": 1879
+    },
+    "tests/BACKUP_RED.txt": {
+      "sha256": "47a666ddb74752af0c678bb9d245ad67f39fbd557a712e2a870903219907035f",
+      "bytes": 1368
+    },
+    "TEST_REPORT.md": {
+      "sha256": "37ec62e605f472b3e723a5e114e90c663231d0eb857ca6ff1ec369934767e833",
+      "bytes": 1843
+    },
+    "SPEC_v1.9.0-alpha2.md": {
+      "sha256": "19c88910540ae32e923947875ef5f856fc161affb67d41bb6a0005bde1be1da3",
+      "bytes": 1350
+    },
+    "THREAT_MODEL_BACKUP.md": {
+      "sha256": "b1bed2d3b8c79b6c059c21a69d45121bc6b8a19e4344511b36bc2419751c920b",
+      "bytes": 3094
+    }
+  }
+}

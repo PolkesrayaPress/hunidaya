@@ -1,0 +1,98 @@
+{
+  "project_id": "HUNIDAYA",
+  "candidate": "1.8.0-alpha1 Home Ownership Readiness CANDIDATE",
+  "baseline_sha256": "9ed938342f45a152d1a5be08009b7ae3f4e015244264666ffbd07f1b5e63ad53",
+  "status": "CANDIDATE",
+  "runtime_files": {
+    "assets/Housing.webp": {
+      "sha256": "ab7d8a93dbde43b359ba313ec53c425a3497567f739efdb10b5077d2f6cfc6f0",
+      "bytes": 302256
+    },
+    "assets/hero-fallback.svg": {
+      "sha256": "fc7bad2aa4f9f92833d259da5cbc46a8d68175b35df709f2ee81c65891b698da",
+      "bytes": 940
+    },
+    "assets/planning.js": {
+      "sha256": "573386076ed5be07f99cfb7bb10d71a512535d1291d79303ef5e6b43bd864ea2",
+      "bytes": 6390
+    },
+    "assets/readiness.css": {
+      "sha256": "afc085fc29d5b891f00c7809178f7c23c1783ac103250e11ce9cca8440d61bab",
+      "bytes": 1750
+    },
+    "assets/readiness.js": {
+      "sha256": "9a5373fab4c9a9fd812a46b9bf889a2c1a169e09248661cd0e6f368e69436518",
+      "bytes": 5051
+    },
+    "assets/reserve.js": {
+      "sha256": "7ee581dcfa6f2695c50a7bf9630afa21ae1f53a81088fadfa075923875ab40e8",
+      "bytes": 798
+    },
+    "assets/ux.css": {
+      "sha256": "88e642f461238e63f80cc86bd6fbc3efc7cb9b7c26759b0bd439d718b1e63e51",
+      "bytes": 20242
+    },
+    "assets/ux.js": {
+      "sha256": "89809876da1b2f79beeae4b89ee421240e7ef9b38e5f6518b9d6dc364b4c1060",
+      "bytes": 3496
+    },
+    "icons/apple-touch-icon.png": {
+      "sha256": "7892d5ce939f4b5b9494321e3648e506a229ec49dd564263861e0b6386467195",
+      "bytes": 1283
+    },
+    "icons/icon-192.png": {
+      "sha256": "a1d42f96d6c3f13d093ee68a52d53a26d83e4d2719ab49fa5d7eeccd365ccf96",
+      "bytes": 1368
+    },
+    "icons/icon-512.png": {
+      "sha256": "e8c6e968ab0c20ada0c162999ce01c62fe6a8af9f9ffecae5c8b01a8309c6296",
+      "bytes": 3723
+    },
+    "icons/maskable-512.png": {
+      "sha256": "c050abecc6019ebe19fa2a825c1a3e0ca8d35c88086731a1318bd5515cfcfb2e",
+      "bytes": 3412
+    },
+    "index.html": {
+      "sha256": "1b905729eea80f7b44dee1dd5d8811e6a83ada63738716e5a18bbacaf1b06188",
+      "bytes": 276575
+    },
+    "manifest.webmanifest": {
+      "sha256": "6a341e9ed30f81692ea1c3ee53ad36b877c20fcecb55826a757ac413ccce7568",
+      "bytes": 875
+    },
+    "sw.js": {
+      "sha256": "966daa303eea84f48ddd6f70d824a3f68fba1256c18c91b50b406ff35b92ca62",
+      "bytes": 1657
+    }
+  },
+  "evidence_files": {
+    "tests/READINESS_STATIC_RESULTS.json": {
+      "sha256": "ddc04d921fa2d2d0a959af68c22c1f2b0a0375bf88a03c97ff76704bbaac7b65",
+      "bytes": 1268
+    },
+    "tests/READINESS_STATIC_RESULTS.txt": {
+      "sha256": "b56ee3752bd2cda84154dbeac222c6866517aa5a7361253c108b0e87a1e2035b",
+      "bytes": 1126
+    },
+    "tests/READINESS_UI_RESULTS.txt": {
+      "sha256": "608ec77e83b71dfcb9a1212c4ae9515374e7b6ef7fd4e633a233f8847c6b6e3f",
+      "bytes": 365
+    },
+    "tests/READINESS_UNIT_RESULTS.txt": {
+      "sha256": "021e7391fdd71890d7eb5215a15c52af8ee136d666b434e272b03ff3a3a36881",
+      "bytes": 1327
+    },
+    "tests/readiness.test.cjs": {
+      "sha256": "48a172f0cc29cae29d5f2af175fb3cb14875bdb9a83e64cae985a21557dbbdda",
+      "bytes": 1537
+    },
+    "tests/readiness_ui.py": {
+      "sha256": "e01066070e0456d314e8c111f2cb14337770e91415d5628aeb7c667c737fc3c9",
+      "bytes": 3770
+    },
+    "tests/verify_readiness.py": {
+      "sha256": "19b3cfd6ca6cb7a7c4b90bb1a54b8033b450ff40d9442bb258bed75b290a5067",
+      "bytes": 3490
+    }
+  }
+}

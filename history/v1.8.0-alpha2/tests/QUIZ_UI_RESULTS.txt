@@ -1,0 +1,21 @@
+PASS default eight visible, empty progress
+PASS one correct, one wrong, six unanswered
+PASS feedback text and answer key
+PASS answer change invalidates score
+PASS category score isolated
+PASS answer preserved on switch
+PASS category reset preserves other category
+PASS reset active clears answers
+PASS next category and focus
+PASS all 48 visible
+PASS all score one correct
+PASS explicit all reset
+PASS all 48 correct
+PASS last category hides next
+PASS no horizontal overflow 360 light
+PASS no horizontal overflow 360 dark
+PASS no horizontal overflow 390 light
+PASS no horizontal overflow 390 dark
+PASS no horizontal overflow 1440 light
+PASS no horizontal overflow 1440 dark
+PASS no quiz script errors

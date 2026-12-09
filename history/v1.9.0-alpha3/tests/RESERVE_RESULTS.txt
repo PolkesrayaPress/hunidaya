@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: average costs less ceased rent plus new costs and payment
+ok 1 - average costs less ceased rent plus new costs and payment
+  ---
+  duration_ms: 1.557039
+  type: 'test'
+  ...
+# Subtest: zero reserve
+ok 2 - zero reserve
+  ---
+  duration_ms: 0.171716
+  type: 'test'
+  ...
+# Subtest: negative reserve
+ok 3 - negative reserve
+  ---
+  duration_ms: 0.098436
+  type: 'test'
+  ...
+# Subtest: less than one month
+ok 4 - less than one month
+  ---
+  duration_ms: 0.091016
+  type: 'test'
+  ...
+# Subtest: round down not up
+ok 5 - round down not up
+  ---
+  duration_ms: 0.129082
+  type: 'test'
+  ...
+# Subtest: missing values are not zero
+ok 6 - missing values are not zero
+  ---
+  duration_ms: 0.117084
+  type: 'test'
+  ...
+# Subtest: invalid cost/rent/payment
+ok 7 - invalid cost/rent/payment
+  ---
+  duration_ms: 1.008412
+  type: 'test'
+  ...
+# Subtest: Rina illustrative costs and remaining 1.38m do not cover one full month
+ok 8 - Rina illustrative costs and remaining 1.38m do not cover one full month
+  ---
+  duration_ms: 0.14746
+  type: 'test'
+  ...
+# Subtest: does not mutate inputs
+ok 9 - does not mutate inputs
+  ---
+  duration_ms: 0.391393
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 58.028121

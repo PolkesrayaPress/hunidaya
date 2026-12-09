@@ -1,0 +1,5 @@
+# Instalasi dan rollback | 1.9.0-alpha3
+1. Simpan baseline 95f2c82f8ae91b390cd5369437d6fee988d329176008d69d46322d7c45047bba dan cadangan file yang dapat dibuka kembali. Gunakan staging HTTPS terisolasi dan profil sintetis.
+2. Unggah seluruh runtime: index.html, backup.html, sw.js, manifest.webmanifest, assets/ dan icons/ termasuk dua aset mentor-dashboard. Tutup semua tab/PWA lama dan buka kembali; jangan hapus cache origin bersama atau localStorage.
+3. UAT: buka Simulasi > Alat tambahan > Mode pendamping. Uji kosong, beberapa profil dengan status berbeda, setiap filter, buka/hapus baris yang dipilih dengan indeks asli, konfirmasi ekspor semua dan reset consent, konflik dua tab, malformed profile, klik simpan ganda, offline dan upgrade. Uji terang/gelap, keyboard, viewport 360/390/1440, seluruh fitur lama dan cadangan terenkripsi.
+4. Jika regresi, pulihkan seluruh runtime alpha2 termasuk sw.js, backup.html dan aset crypto; dua aset dashboard boleh dihapus dari deployment setelah rollback. Jangan menghapus data lokal, ekspor atau HUNIBAK. Tidak ada migrasi. Tidak ada deployment dalam batch ini.

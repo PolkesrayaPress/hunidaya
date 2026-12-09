@@ -1,0 +1,71 @@
+{
+  "project_id": "HUNIDAYA",
+  "baseline": "1.8.0-alpha2",
+  "candidate": "1.9.0-alpha1",
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "ce89b69215eaa36b0a2db091259ed064173ba99834f8c848b6d0f08d0da5e4ed"
+    },
+    {
+      "path": "assets/mentor-guard.js",
+      "sha256": "ba242ce33243139f260c2b78e59b37d3afcadaff9bba35403a2f2b9c948e0dc2"
+    },
+    {
+      "path": "sw.js",
+      "sha256": "90f0d37f6eba6beb6f9241106c0c37d8adf74b313948612740149f84d7f2d22c"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "index.html",
+      "label": "index.html",
+      "type": "file",
+      "path": "index.html"
+    },
+    {
+      "id": "assets/mentor-guard.js",
+      "label": "assets/mentor-guard.js",
+      "type": "file",
+      "path": "assets/mentor-guard.js"
+    },
+    {
+      "id": "sw.js",
+      "label": "sw.js",
+      "type": "file",
+      "path": "sw.js"
+    }
+  ],
+  "edges": [
+    {
+      "from": "index.html",
+      "to": "assets/mentor-guard.js",
+      "kind": "script-load",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 503,
+      "evidence": "<script src=\"assets/mentor-guard.js\""
+    },
+    {
+      "from": "index.html",
+      "to": "assets/mentor-guard.js",
+      "kind": "guard-create",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 3336,
+      "evidence": "HuniMentorGuard.create"
+    },
+    {
+      "from": "sw.js",
+      "to": "assets/mentor-guard.js",
+      "kind": "precache",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 5,
+      "evidence": "./assets/mentor-guard.js"
+    }
+  ],
+  "gaps": [
+    "Scoped graph only (3 runtime files); other runtime files unchanged by hash. Existing source not executed; event dispatch/whole app integration unverified."
+  ]
+}

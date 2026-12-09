@@ -1,0 +1,2 @@
+# HUN-MENTOR-01 scoped graph
+3 runtime files in scope, 3 inspected. Edges and file hashes in GRAPH.json. Prior graph archived. Mentor save/delete/clear now await guard.write; opening/export check status; storage event triggers stale view. New helper has no network or extra storage key; SW adds precache. Other runtime files compared byte-for-byte, not re-audited. Dynamic browser binding and true concurrent tabs are unverified.

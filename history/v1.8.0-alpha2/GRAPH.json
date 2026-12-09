@@ -1,0 +1,174 @@
+{
+  "project_id": "HUNIDAYA",
+  "candidate": "1.8.0-alpha2",
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "f4cb6c9689e90df43880b449e1d5a6126275a2537f82f473718d1fbc37d5b1e3"
+    },
+    {
+      "path": "assets/ux.js",
+      "sha256": "89809876da1b2f79beeae4b89ee421240e7ef9b38e5f6518b9d6dc364b4c1060"
+    },
+    {
+      "path": "assets/readiness.js",
+      "sha256": "cf9ee550c7cbb9dcfddeb9aeabc1c46bccd95e20c383a13d27ec0b7246e71a77"
+    },
+    {
+      "path": "assets/readiness.css",
+      "sha256": "afd0cf0d6c79754273e643a27f1178586725d5974bc5660fce72634ad10caca4"
+    },
+    {
+      "path": "assets/ux.css",
+      "sha256": "88e642f461238e63f80cc86bd6fbc3efc7cb9b7c26759b0bd439d718b1e63e51"
+    },
+    {
+      "path": "sw.js",
+      "sha256": "cd40a0b26ee2c638533b31c5d371158e3ff78a2568987e5b5ccecb8af887129e"
+    },
+    {
+      "path": "assets/quiz.js",
+      "sha256": "76d09b118e6f602c03fa17cfdc102f59c32bb5afe6afde0c638f2cd4a8ec88d2"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "index.html",
+      "label": "index.html",
+      "type": "file",
+      "path": "index.html"
+    },
+    {
+      "id": "assets/ux.js",
+      "label": "assets/ux.js",
+      "type": "file",
+      "path": "assets/ux.js"
+    },
+    {
+      "id": "assets/readiness.js",
+      "label": "assets/readiness.js",
+      "type": "file",
+      "path": "assets/readiness.js"
+    },
+    {
+      "id": "assets/readiness.css",
+      "label": "assets/readiness.css",
+      "type": "file",
+      "path": "assets/readiness.css"
+    },
+    {
+      "id": "assets/ux.css",
+      "label": "assets/ux.css",
+      "type": "file",
+      "path": "assets/ux.css"
+    },
+    {
+      "id": "sw.js",
+      "label": "sw.js",
+      "type": "file",
+      "path": "sw.js"
+    },
+    {
+      "id": "assets/quiz.js",
+      "label": "assets/quiz.js",
+      "type": "file",
+      "path": "assets/quiz.js"
+    }
+  ],
+  "edges": [
+    {
+      "to": "assets/readiness.js",
+      "kind": "reference",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 3446,
+      "evidence": "src=\"assets/readiness.js\"",
+      "from": "index.html"
+    },
+    {
+      "to": "assets/readiness.css",
+      "kind": "reference",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 375,
+      "evidence": "href=\"assets/readiness.css\"",
+      "from": "index.html"
+    },
+    {
+      "to": "assets/ux.js",
+      "kind": "reference",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 3445,
+      "evidence": "src=\"assets/ux.js\"",
+      "from": "index.html"
+    },
+    {
+      "to": "index.html",
+      "kind": "reference",
+      "confidence": "EXTRACTED",
+      "path": "assets/ux.js",
+      "line": 4,
+      "evidence": "views=[...",
+      "from": "assets/ux.js"
+    },
+    {
+      "to": "index.html",
+      "kind": "reference",
+      "confidence": "EXTRACTED",
+      "path": "assets/readiness.js",
+      "line": 7,
+      "evidence": "getElementById('huni-persiapan')",
+      "from": "assets/readiness.js"
+    },
+    {
+      "to": "assets/readiness.js",
+      "kind": "reference",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 5,
+      "evidence": "./assets/readiness.js",
+      "from": "sw.js"
+    },
+    {
+      "to": "assets/readiness.css",
+      "kind": "reference",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 5,
+      "evidence": "./assets/readiness.css",
+      "from": "sw.js"
+    },
+    {
+      "from": "index.html",
+      "to": "assets/quiz.js",
+      "kind": "reference",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 3447,
+      "evidence": "src=\"assets/quiz.js\""
+    },
+    {
+      "from": "assets/quiz.js",
+      "to": "index.html",
+      "kind": "reference",
+      "confidence": "EXTRACTED",
+      "path": "assets/quiz.js",
+      "line": 302,
+      "evidence": "getElementById('hr-quiz-form')"
+    },
+    {
+      "from": "sw.js",
+      "to": "assets/quiz.js",
+      "kind": "reference",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 5,
+      "evidence": "./assets/quiz.js"
+    }
+  ],
+  "gaps": [
+    "Scoped file-level graph; no exhaustive function analysis; route execution not tested."
+  ],
+  "baseline_sha256": "61788cbfa3c0f9eaf4f0c0998f919f8095b0a383b89c97cf76b5b09063bdb69d"
+}

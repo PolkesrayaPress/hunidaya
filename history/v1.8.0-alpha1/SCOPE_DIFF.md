@@ -1,0 +1,2 @@
+# Scope diff
+Runtime changed: index.html (new view, header, home/guide entry, two asset refs, version), assets/ux.js (route allowlist only), sw.js (cache version and two assets). Added assets/readiness.js/css. All old inline JS equal after version normalization, all old inline CSS and ux.css exact; photo, icons, manifest, planning/reserve unchanged. Documentation/test changes only otherwise. No schema or model changes.

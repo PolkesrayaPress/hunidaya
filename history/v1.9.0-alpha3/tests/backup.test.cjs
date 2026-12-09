@@ -1,0 +1,17 @@
+const test=require('node:test'); const assert=require('node:assert/strict');
+const {webcrypto}=require('node:crypto'); const {createBackupCodec}=require('../assets/backup-crypto.js');
+const c=createBackupCodec(webcrypto), bytes=s=>new TextEncoder().encode(s), pw='synthetic passphrase for fixture';
+const plain=bytes('{"aplikasi":"HUNIDAYA","versi":"test","profil":[{"kode":"TEST01"}]}');
+let encrypted;
+test('AC01 encrypt and AC02 byte-identical recovery',async()=>{encrypted=await c.encrypt(plain,pw);assert.notDeepEqual(encrypted,plain);assert.deepEqual(await c.decrypt(encrypted,pw),plain);});
+test('AC01 random salt/IV each time',async()=>{const second=await c.encrypt(plain,pw);assert.notDeepEqual(second.slice(8,36),encrypted.slice(8,36));});
+test('AC02 wrong password',async()=>{await assert.rejects(c.decrypt(encrypted,'different synthetic phrase'));});
+test('AC02 modified ciphertext',async()=>{let bad=encrypted.slice();bad[bad.length-1]^=1;await assert.rejects(c.decrypt(bad,pw));});
+test('AC02 modified header/version',async()=>{let bad=encrypted.slice();bad[0]^=1;await assert.rejects(c.decrypt(bad,pw));});
+test('AC02 modified IV',async()=>{let bad=encrypted.slice();bad[24]^=1;await assert.rejects(c.decrypt(bad,pw));});
+test('AC02 truncated',async()=>{await assert.rejects(c.decrypt(encrypted.slice(0,20),pw));});
+test('AC01 reject invalid JSON and foreign data',async()=>{for(const v of ['oops','{}','{"aplikasi":"HUNIDAYA","profil":{}}'])await assert.rejects(c.encrypt(bytes(v),pw));});
+test('AC01 reject short and oversized password',async()=>{for(const v of ['short','x'.repeat(129)])await assert.rejects(c.encrypt(plain,v));});
+test('AC01 reject oversize/empty data',async()=>{for(const v of [new Uint8Array(0),new Uint8Array(c.MAX+1)])await assert.rejects(c.encrypt(v,pw));});
+test('AC02 reject oversized backup before KDF',async()=>{await assert.rejects(c.decrypt(new Uint8Array(c.MAX+53),pw));});
+test('AC01 preserve unicode user-test export',async()=>{const p=bytes('{"aplikasi":"HUNIDAYA","sesi":[{"kode":"uji é"}]}\n');assert.deepEqual(await c.decrypt(await c.encrypt(p,pw),pw),p);});

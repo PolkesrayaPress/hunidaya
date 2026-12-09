@@ -1,0 +1,20 @@
+/* Authored for 1.7.0-alpha1. No baseline scripts executed. */
+const assert=require('node:assert/strict');const {test}=require('node:test');const P=require('../assets/planning.js');
+const d={region:{cap:182e6},flppTerm:20,flppDp:1,oldRent:0,newCosts:150000,maintenance:100000,closingCosts:0,savings:3.2e6,price:182e6,rows:[[5.2e6,3.3e6],[4.1e6,3.1e6],[6e6,3.6e6],[3.6e6,3e6],[5.5e6,3.4e6],[4.8e6,3.2e6]].map(([income,expense])=>({income,expense}))};
+const copy=x=>structuredClone(x);
+const m={valid:true,history:{meaningful:true},flpp:{payment:1189108}};
+const mock={amortization:(principal,rate,term)=>{assert.equal(rate,5);assert.equal(term,20);return principal/180;},classifyFinancial:(candidate,h,payment,down)=>{assert.equal(h,m.history);assert.equal(d.price,182e6);assert.equal(d.rows,candidate.rows);return {payment,upfront:down,reserve:d.savings-down,normal:1e6-payment,low:-250000-payment};}};
+test('T01 paired worst Rina',()=>assert.deepEqual(P.actualWorst(d,1189108),{residual:-839108,month:4}));
+test('T02 distinguishes combined extreme',()=>assert.equal(P.actualWorst(d,1189108).residual-(-1439108),600000));
+test('T03 worst cash need not be lowest income',()=>{const a=copy(d);a.rows[2].expense=7e6;assert.equal(P.actualWorst(a,0).month,3);});
+test('T04 subtracts new costs and adds ceased rent',()=>{const a=copy(d);a.oldRent=200000;assert.equal(P.actualWorst(a,1189108).residual,-639108);});
+test('T05 missing and invalid rows fail closed',()=>{const a=copy(d);a.rows[0].expense=null;assert.equal(P.actualWorst(a,1),null);a.rows.pop();assert.equal(P.actualWorst(a,1),null);assert.equal(P.actualWorst(d,NaN),null);});
+test('T06 goal 15m 3m 500k',()=>assert.deepEqual(P.goal(15e6,3e6,500000),{gap:12e6,percent:20,months:24}));
+test('T07 zero monthly without target reached',()=>assert.equal(P.goal(10,0,0).months,null));
+test('T08 target reached and exceeded',()=>{assert.equal(P.goal(10,10,0).months,0);assert.deepEqual(P.goal(10,20,0),{gap:0,percent:100,months:0});});
+test('T09 partial month rounds up',()=>assert.equal(P.goal(100,0,30).months,4));
+test('T10 bad goal inputs',()=>{for(const v of [null,NaN,Infinity,-1,1.5,1e12+1])assert.equal(P.goal(100,v,1),null);assert.equal(P.goal(0,0,1),null);});
+test('T11 strict rupiah input',()=>{for(const v of ['', ' ', '1e4','1.2','-1','1,000','1000000000001'])assert.equal(P.parseMoney(v),null);assert.equal(P.parseMoney('0'),0);assert.equal(P.parseMoney('15000000'),15e6);});
+test('T12 compare delegates to existing engine contract without mutation',()=>{const before=copy(d);const r=P.compare(d,m,[120e6,182e6,183e6],mock);assert.equal(r.length,3);assert.ok(r[0].payment<r[1].payment);assert.equal(r[1].aboveCap,false);assert.equal(r[2].aboveCap,true);assert.equal(r[0].actual.month,4);assert.deepEqual(d,before);});
+test('T13 compare requires two or three valid prices and valid profile',()=>{for(const p of [[1],[1,2,3,4],[1,0],[1,null],[1,1e12+1]])assert.equal(P.compare(d,m,p,mock),null);assert.equal(P.compare(d,{...m,valid:false},[1,2],mock),null);assert.equal(P.compare(d,{...m,history:{meaningful:false}},[1,2],mock),null);});
+test('T14 compare rejects invalid calculated output',()=>assert.equal(P.compare(d,m,[1,2],{...mock,amortization:()=>NaN}),null));

@@ -1,0 +1,38 @@
+PASS baseline identity
+PASS legacy inline scripts unchanged except version
+PASS inline CSS unchanged
+PASS unchanged assets/ux.css
+PASS unchanged assets/planning.js
+PASS unchanged assets/reserve.js
+PASS unchanged assets/Housing.webp
+PASS unchanged assets/hero-fallback.svg
+PASS unchanged manifest.webmanifest
+PASS unchanged PHOTO_LICENSE.md
+PASS unchanged icons/apple-touch-icon.png
+PASS unchanged icons/icon-192.png
+PASS unchanged icons/icon-512.png
+PASS unchanged icons/maskable-512.png
+PASS route-only ux.js
+PASS footer identities preserved
+PASS legacy IDs preserved, no added duplicate IDs
+PASS new route and legacy views
+PASS new controls count
+PASS new labels target existing IDs
+PASS precache only additions and version
+PASS precache paths exist
+PASS new script and style references
+PASS new module no storage/network APIs
+PASS syntax inline 0
+PASS syntax inline 1
+PASS syntax inline 2
+PASS syntax inline 3
+PASS syntax inline 4
+PASS syntax inline 5
+PASS syntax inline 6
+PASS syntax inline 7
+PASS syntax inline 8
+PASS syntax ux.js
+PASS syntax planning.js
+PASS syntax readiness.js
+PASS syntax reserve.js
+PASS syntax sw.js

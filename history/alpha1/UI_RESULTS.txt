@@ -1,0 +1,9 @@
+UI01 invalid blank comparison PASS
+UI02 two comparisons / copy price PASS (mock engine)
+UI03 three comparisons, cap flag, stale results cleared PASS
+UI04 core invalidation hook PASS
+UI05 goal result PASS
+UI06 zero monthly PASS
+UI07 light 390px no horizontal overflow PASS (fixture only)
+UI07 dark 390px no horizontal overflow PASS (fixture only)
+UI08 reset, no fixture pageerror PASS

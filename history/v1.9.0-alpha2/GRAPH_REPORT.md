@@ -1,0 +1,2 @@
+# HUNIDAYA scoped graph
+Coverage: six affected runtime files, all inspected; 15 other baseline runtime files compared bytewise but not graphed. Directed edges caller/dependent -> dependency, exact line references in GRAPH.json. index.html -> backup.html -> local CSS, codec and UI; UI -> codec; service worker -> four new assets. Main app state not accessed by new code; actual browser navigation, CSP enforcement, download and offline behavior not verified. No dynamic execution inference treated as confirmed. Preserve baseline graph in history/v1.9.0-alpha1.

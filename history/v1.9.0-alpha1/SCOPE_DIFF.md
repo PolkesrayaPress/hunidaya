@@ -1,0 +1,2 @@
+# HUN-MENTOR-01 scope diff
+Runtime changed: index.html (mentor block, asset include, version, two guide/privacy sentences), sw.js (cache version + asset), new assets/mentor-guard.js. All other baseline runtime files byte-identical. Historical graph and reports archived; new tests/spec/report/manifest/checkpoint and README/changelog/rollback updated. No schema, palette, consent format, financial rules, quiz or new sensitive collection.

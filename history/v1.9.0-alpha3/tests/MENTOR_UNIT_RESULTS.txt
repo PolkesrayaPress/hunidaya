@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: empty storage accepted, original schema written
+ok 1 - empty storage accepted, original schema written
+  ---
+  duration_ms: 1.88137
+  type: 'test'
+  ...
+# Subtest: old data untouched on read
+ok 2 - old data untouched on read
+  ---
+  duration_ms: 0.280764
+  type: 'test'
+  ...
+# Subtest: invalid JSON never overwritten
+ok 3 - invalid JSON never overwritten
+  ---
+  duration_ms: 0.312372
+  type: 'test'
+  ...
+# Subtest: stale snapshot refuses write
+ok 4 - stale snapshot refuses write
+  ---
+  duration_ms: 0.292661
+  type: 'test'
+  ...
+# Subtest: failed write retains snapshot
+ok 5 - failed write retains snapshot
+  ---
+  duration_ms: 0.281135
+  type: 'test'
+  ...
+# Subtest: serialized competing writers: only first commits
+ok 6 - serialized competing writers: only first commits
+  ---
+  duration_ms: 1.706706
+  type: 'test'
+  ...
+# Subtest: double click refused while pending
+ok 7 - double click refused while pending
+  ---
+  duration_ms: 0.392062
+  type: 'test'
+  ...
+# Subtest: lock error not treated as success
+ok 8 - lock error not treated as success
+  ---
+  duration_ms: 0.195635
+  type: 'test'
+  ...
+# Subtest: external clear recognized
+ok 9 - external clear recognized
+  ---
+  duration_ms: 0.455387
+  type: 'test'
+  ...
+# Subtest: storage blocked on boot
+ok 10 - storage blocked on boot
+  ---
+  duration_ms: 0.498272
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 92.251715

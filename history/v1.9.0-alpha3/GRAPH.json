@@ -1,0 +1,146 @@
+{
+  "project_id": "HUNIDAYA",
+  "baseline": "1.9.0-alpha2",
+  "candidate": "1.9.0-alpha3",
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "8cedde68682a589b525b12bcded955568562b75aed2d0173de9e5e73d1c1c887"
+    },
+    {
+      "path": "sw.js",
+      "sha256": "a5db4e331d49d3ab17574d551d35277f640b3e8883abef4a2c03065c83fa31f8"
+    },
+    {
+      "path": "assets/mentor-guard.js",
+      "sha256": "ba242ce33243139f260c2b78e59b37d3afcadaff9bba35403a2f2b9c948e0dc2"
+    },
+    {
+      "path": "assets/mentor-dashboard.js",
+      "sha256": "2a82820e06a632e70667f5eaa9a84c4d0b1dbb88aac187f2db052e9dfe373ca1"
+    },
+    {
+      "path": "assets/mentor-dashboard.css",
+      "sha256": "520a2b930cc1c5c6ac5ac83a27b742d644cc1c8a02c26fafba3e95bf8a59b377"
+    },
+    {
+      "path": "assets/ux.css",
+      "sha256": "88e642f461238e63f80cc86bd6fbc3efc7cb9b7c26759b0bd439d718b1e63e51"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "index.html",
+      "label": "index.html",
+      "type": "file",
+      "path": "index.html"
+    },
+    {
+      "id": "sw.js",
+      "label": "sw.js",
+      "type": "file",
+      "path": "sw.js"
+    },
+    {
+      "id": "assets/mentor-guard.js",
+      "label": "assets/mentor-guard.js",
+      "type": "file",
+      "path": "assets/mentor-guard.js"
+    },
+    {
+      "id": "assets/mentor-dashboard.js",
+      "label": "assets/mentor-dashboard.js",
+      "type": "file",
+      "path": "assets/mentor-dashboard.js"
+    },
+    {
+      "id": "assets/mentor-dashboard.css",
+      "label": "assets/mentor-dashboard.css",
+      "type": "file",
+      "path": "assets/mentor-dashboard.css"
+    },
+    {
+      "id": "assets/ux.css",
+      "label": "assets/ux.css",
+      "type": "file",
+      "path": "assets/ux.css"
+    }
+  ],
+  "edges": [
+    {
+      "from": "index.html",
+      "to": "assets/mentor-dashboard.js",
+      "kind": "asset-load",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 505,
+      "evidence": "src=\"assets/mentor-dashboard.js\""
+    },
+    {
+      "from": "index.html",
+      "to": "assets/mentor-dashboard.js",
+      "kind": "mount",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 3384,
+      "evidence": "HuniMentorDashboard.mount"
+    },
+    {
+      "from": "index.html",
+      "to": "assets/mentor-guard.js",
+      "kind": "guard construction",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 3338,
+      "evidence": "HuniMentorGuard.create"
+    },
+    {
+      "from": "index.html",
+      "to": "assets/mentor-dashboard.css",
+      "kind": "asset-load",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 375,
+      "evidence": "href=\"assets/mentor-dashboard.css\""
+    },
+    {
+      "from": "index.html",
+      "to": "assets/ux.css",
+      "kind": "asset-load",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 374,
+      "evidence": "href=\"assets/ux.css\""
+    },
+    {
+      "from": "sw.js",
+      "to": "assets/mentor-dashboard.js",
+      "kind": "precache",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 5,
+      "evidence": "./assets/mentor-dashboard.js"
+    },
+    {
+      "from": "sw.js",
+      "to": "assets/mentor-dashboard.css",
+      "kind": "precache",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 5,
+      "evidence": "./assets/mentor-dashboard.css"
+    },
+    {
+      "from": "assets/mentor-dashboard.css",
+      "to": "assets/ux.css",
+      "kind": "token reuse",
+      "confidence": "INFERRED",
+      "path": "assets/mentor-dashboard.css",
+      "line": 6,
+      "evidence": "var(--panel) token also defined in assets/ux.css; computed style inspected only on isolated UI."
+    }
+  ],
+  "gaps": [
+    "Scoped graph, not exhaustive. evaluate/summ/renderMentor internal functions inspected in index.html. Runtime callbacks, stale dispatch, Web Locks and PWA integration unverified."
+  ]
+}

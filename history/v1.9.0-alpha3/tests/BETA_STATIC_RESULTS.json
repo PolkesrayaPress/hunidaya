@@ -1,0 +1,152 @@
+[
+  {
+    "id": "S01",
+    "criterion": "baseline runtime hash match",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S02",
+    "criterion": "domain engine (REGIONS to safeCsvText) identical",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S03",
+    "criterion": "all 11 model price and SBUM values equal manually transcribed appendix values",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S04",
+    "criterion": "inline CSS unchanged",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S05",
+    "criterion": "all other existing runtime files except index/sw unchanged",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S06",
+    "criterion": "existing HTML element IDs preserved; only one new id",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S07",
+    "criterion": "all 114 glossary entries intact",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S08",
+    "criterion": "reserve loaded before first inline script",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S09",
+    "criterion": "reserve used in simulations and both report paths",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S10",
+    "criterion": "cache scope/policy unchanged apart from version/new local asset",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S11",
+    "criterion": "new official source links present; wrong KPP link removed",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "S12",
+    "criterion": "version updated in runtime",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS1",
+    "criterion": "inline syntax 1",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS2",
+    "criterion": "inline syntax 2",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS3",
+    "criterion": "inline syntax 3",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS4",
+    "criterion": "inline syntax 4",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS5",
+    "criterion": "inline syntax 5",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS6",
+    "criterion": "inline syntax 6",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS7",
+    "criterion": "inline syntax 7",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS8",
+    "criterion": "inline syntax 8",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS9",
+    "criterion": "inline syntax 9",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS-sw.js",
+    "criterion": "syntax sw.js",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS-assets/ux.js",
+    "criterion": "syntax assets/ux.js",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS-assets/planning.js",
+    "criterion": "syntax assets/planning.js",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "JS-assets/reserve.js",
+    "criterion": "syntax assets/reserve.js",
+    "actual": true,
+    "status": "PASS"
+  }
+]

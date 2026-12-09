@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: 48 unique items, six categories of eight
+ok 1 - 48 unique items, six categories of eight
+  ---
+  duration_ms: 0.793086
+  type: 'test'
+  ...
+# Subtest: valid answer key and explanation, balanced positions
+ok 2 - valid answer key and explanation, balanced positions
+  ---
+  duration_ms: 0.269296
+  type: 'test'
+  ...
+# Subtest: empty category does not count wrong
+ok 3 - empty category does not count wrong
+  ---
+  duration_ms: 0.578372
+  type: 'test'
+  ...
+# Subtest: mixed answers, invalid and out of category excluded
+ok 4 - mixed answers, invalid and out of category excluded
+  ---
+  duration_ms: 0.239371
+  type: 'test'
+  ...
+# Subtest: perfect score per category and all
+ok 5 - perfect score per category and all
+  ---
+  duration_ms: 0.98136
+  type: 'test'
+  ...
+# Subtest: all wrong
+ok 6 - all wrong
+  ---
+  duration_ms: 0.173242
+  type: 'test'
+  ...
+# Subtest: invalid category yields no score
+ok 7 - invalid category yields no score
+  ---
+  duration_ms: 0.216877
+  type: 'test'
+  ...
+# Subtest: category reset does not mutate other answers or original
+ok 8 - category reset does not mutate other answers or original
+  ---
+  duration_ms: 0.184298
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 59.296784

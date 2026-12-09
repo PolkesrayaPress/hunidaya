@@ -1,0 +1,2 @@
+Baseline quiz count: 10 expected at least 40
+Expected assertion failed: AC01 requires at least 40, actual baseline 10. Exit 1. Static test only.
