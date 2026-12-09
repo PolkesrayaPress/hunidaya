@@ -1,0 +1,17 @@
+# HUN-INTEG-01 | Defensive review (single model)
+Scope: inspected source paths in GRAPH.json. No penetration test, no real data, no actual browser execution. Findings are STATIC unless linked to executed synthetic assertions.
+
+| ID | Finding / evidence | Risk | Candidate treatment |
+|---|---|---|---|
+| I01 | Baseline sw.js fetch handler network-first navigation and cache-first assets | High: mixed releases; errors may break launch | new coherent installed shell, cache-missing 503; W01-W08 PASS mock, real update NOT_RUN |
+| I02 | Baseline index.html Uji save()/persist() swallowed localStorage errors and advanced state | High: false success/lost study records | shared save path, write before state, stale guard, S01-S10 helper PASS; UI integration NOT_RUN |
+| I03 | Stored participant code interpolated into study HTML and test bar | High if storage poisoned by other same-origin code | escape existing code via esc(), structural check; live exploit NOT_RUN |
+| I04 | Legacy key automatically removed on load | Medium: destructive side effect | no automatic deletion; current key has precedence; legacy retained, clear-active wording |
+| I05 | localStorage of member and study data unencrypted | High | open; encrypted backup only; migration requires explicit owner consent and design/security review |
+| I06 | Concurrent writing: study snapshot check not atomic; mentor Web Locks only cooperating tabs | High | open; single-tab instructions; real multi-tab tests required |
+| I07 | External font requests, voice selection not restricted to local service | Medium/High depending on data and platform | open; no TTS network privacy claim; avoid sensitive read-aloud on untrusted services; review separately |
+| I08 | Uji pengguna export has no separate consent check and free text may contain private information | High for sensitive use | open; warn in UI; change to export consent policy requires review/owner approval; synthetic data only |
+| I09 | Cache eviction can make shell unavailable; install during non-atomic publication could still cache mixed release | Medium/High | open; explicit failure and recovery runbook; actual staging install/upgrade required |
+| I10 | Domain reconciliation not complete; no lender or independent expert approval | High | open; no changes to finance or classification; see DOMAIN_VALIDATION.md |
+
+Trust boundaries: browser storage and files, same-origin scripts/service worker, external font and voice providers, user-operated export; no back-end or account added. Threats include corrupted/overwritten state, stale cache, unauthorized access to device, and accidental sharing. Do not run real-data pilot until security/domain gates addressed. No claim of independent security audit.

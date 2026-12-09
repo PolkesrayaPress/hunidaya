@@ -1,3 +1,51 @@
+# 1.9.0-beta1 | 2026-12-09 | CANDIDATE
+- Fix: shell cache version coherence for index, backup and assets; 503 when installed shell is missing; no eager activation.
+- Fix: user-study persistence before UI transition, stale/unreadable storage guard, escaped participant code and numeric score validation, shared post transition. No auto-deletion of legacy key. Existing active data format retained. Neutral wording for changes in mean.
+- No domain changes, palette changes, new business features, sensitive data collection or deployment. Full integration and PWA runtime remain NOT_RUN. See TEST_REPORT.md and UAT_INTEGRATION.md.
+
+# 1.9.0-alpha3 | 2026-12-09 | CANDIDATE
+- Dashboard pendamping: statistik FLPP/KPP terpisah, empat kebutuhan tindak lanjut, filter nonpersisten; mempertahankan indeks asli dan cakupan ekspor/hapus semua.
+- Render menolak profil yang tidak dapat dihitung; tidak mengubah penyimpanan.
+- 10 unit, 12 UI terisolasi, 51 pemeriksaan diff/struktur/sintaks PASS. Integrasi aplikasi, PWA dan review domain/security NOT_RUN.
+
+# 1.9.0-alpha2 | 2026-12-09 | CANDIDATE
+- Alat lokal cadangan JSON terenkripsi dan buka kembali file; AES-GCM/PBKDF2, tanpa akses storage atau impor otomatis. Link pada Keamanan, precache aset baru, pembaruan dokumentasi.
+- Uji unit baru 12 PASS; browser BLOCKED, integrasi dan PWA NOT_RUN. Tidak ada perubahan klasifikasi, schema, palet, foto atau quiz.
+
+# 1.9.0-alpha1 | 2026-12-09 | CANDIDATE
+- Guard snapshot dan Web Locks untuk penulisan pendamping; blokir penulisan dari snapshot lama; tolak klik ganda ketika sedang menyimpan.
+- Daftar lama disembunyikan saat data berubah; periksa sebelum buka/ekspor/hapus. Panduan dan keamanan diperbarui.
+- Kunci dan schema, consent, data, palet dan semua fitur lain tetap; tanpa enkripsi atau migrasi.
+- Lihat TEST_REPORT.md. Browser dua tab BLOCKED.
+
+# 1.8.0-alpha2 | 2026-12-09 | CANDIDATE
+- Quiz: 48 soal, enam kategori, pembahasan, progres, skor per kategori/gabungan, reset kategori, navigasi berikutnya. Sepuluh tujuan belajar lama dipertahankan dan 38 ditambahkan.
+- Modul quiz.js lokal, panduan dan README diperbarui; cache versi baru. Tidak ada perubahan rumus, data, palet, foto, footer selain versi.
+- Hasil uji: TEST_REPORT.md. Tidak ada deployment; integrasi penuh dan PWA belum diuji.
+
+# v1.8.0-alpha1 Home Ownership Readiness CANDIDATE (2026-12-08)
+- Added #persiapan with HomeCheck (12), CostCheck (17), DocCheck (12), Quiz (10); no financial engine or persistence changes.
+- Existing header navigation extended, home and guide linked; existing brand tokens only. New assets cached.
+- 10 unit, 16 isolated Chromium, 35 source/syntax checks PASS. Full integration, PWA and expert review NOT_RUN.
+
+# 1.7.0-beta1 Financial Validation CANDIDATE (2026-12-08)
+- Added no-income reserve runway on FLPP/KPP simulation, report, and TXT. No classification change.
+- Reconciled price caps/SBUM against Kepmen 1722/2026 text; corrected KPP source link and clarified bank-specific assumptions. Domain validation partial.
+- Added reserve.js to precache; unchanged visual palette, legacy engine and storage.
+- See TEST_REPORT.md and DOMAIN_VALIDATION.md.
+
+# v1.7.0-alpha1 Financial Intelligence (CANDIDATE)
+- Empat kondisi, pemisahan bulan terburuk tercatat dan ekstrem gabungan, peringatan cadangan nonpositif.
+- Compare 2–3 harga FLPP dan Goal; lokal, tanpa penyimpanan tambahan.
+- Klarifikasi panduan, metode, demo, ringkasan teks dan suara; CSV lama tetap kompatibel dengan penjelasan semantik.
+- Mesin status dan parameter lama, palet, footer, foto, 114 istilah tetap. Validasi domain dan integrasi PWA belum lulus gate.
+
+# v1.6.8 Literacy Edition (CANDIDATE)
+- 75 istilah baru, 39 ID lama dipertahankan, dua kategori baru, pencarian multi-kata dan penghitung hasil.
+- Panduan Academy: 16 topik tambahan, 8 FAQ, akses kamus publik, sumber resmi.
+- Klarifikasi istilah lama mengenai skenario ekstrem, privasi, dan keterbatasan model.
+- Palet, mesin finansial, aset dan penyimpanan tidak berubah.
+
 # HUNIDAYA v1.6.7 | Red Accent Edition CANDIDATE
 - Owner-approved expansion of existing vermilion #FF4C2B: primary task buttons, active navigation, heading emphasis, feature borders, step badges, KPI borders and developer footer.
 - Navy and blue retained; semantic financial colors, chart, print, layout, all feature contracts and data schema unchanged.

@@ -1,0 +1,82 @@
+TAP version 13
+# Subtest: AC01 encrypt and AC02 byte-identical recovery
+ok 1 - AC01 encrypt and AC02 byte-identical recovery
+  ---
+  duration_ms: 337.284669
+  type: 'test'
+  ...
+# Subtest: AC01 random salt/IV each time
+ok 2 - AC01 random salt/IV each time
+  ---
+  duration_ms: 199.552675
+  type: 'test'
+  ...
+# Subtest: AC02 wrong password
+ok 3 - AC02 wrong password
+  ---
+  duration_ms: 124.107028
+  type: 'test'
+  ...
+# Subtest: AC02 modified ciphertext
+ok 4 - AC02 modified ciphertext
+  ---
+  duration_ms: 185.58897
+  type: 'test'
+  ...
+# Subtest: AC02 modified header/version
+ok 5 - AC02 modified header/version
+  ---
+  duration_ms: 0.397279
+  type: 'test'
+  ...
+# Subtest: AC02 modified IV
+ok 6 - AC02 modified IV
+  ---
+  duration_ms: 122.383767
+  type: 'test'
+  ...
+# Subtest: AC02 truncated
+ok 7 - AC02 truncated
+  ---
+  duration_ms: 0.408036
+  type: 'test'
+  ...
+# Subtest: AC01 reject invalid JSON and foreign data
+ok 8 - AC01 reject invalid JSON and foreign data
+  ---
+  duration_ms: 0.389699
+  type: 'test'
+  ...
+# Subtest: AC01 reject short and oversized password
+ok 9 - AC01 reject short and oversized password
+  ---
+  duration_ms: 0.588558
+  type: 'test'
+  ...
+# Subtest: AC01 reject oversize/empty data
+ok 10 - AC01 reject oversize/empty data
+  ---
+  duration_ms: 0.705505
+  type: 'test'
+  ...
+# Subtest: AC02 reject oversized backup before KDF
+ok 11 - AC02 reject oversized backup before KDF
+  ---
+  duration_ms: 0.257689
+  type: 'test'
+  ...
+# Subtest: AC01 preserve unicode user-test export
+ok 12 - AC01 preserve unicode user-test export
+  ---
+  duration_ms: 321.082835
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1416.586155

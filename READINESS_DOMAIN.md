@@ -1,0 +1,6 @@
+# Educational source notes | 2026-12-08
+- BP Tapera, https://www.tapera.go.id/kpr-flpp/ : documents in Tahapan Pengajuan, including order letter, identity, family, marriage when applicable, tax, statement and income evidence. DocCheck is paraphrased indicative preparation, not authoritative eligibility. Product page currently displayed a 20-year tenor; prior regulatory 40-year discussion is not a bank offer. No numeric parameter changed; reconcile bank-specific terms in a separate batch.
+- BTN, https://www.btn.co.id/id/about/gallery/article/article/listing/2024/12/05/biaya-akad-kpr : examples of upfront cost components. CostCheck does not assume applicable fees, rates or exemptions; adds household planning categories as authored educational material.
+- ATR/BPN, https://www.atrbpn.go.id/sentuh-tanahku-faq and https://www.atrbpn.go.id/berita/sentuh-tanahku-permudah-masyarakat-kenali-dan-pantau-kepemilikan-tanah : official land information channels; not proof of a particular property's title. Building and physical checklist is general preparation; professional verification needed.
+- OJK iDebku referenced as existing official service. No credit lookup or document upload.
+- Domain reviewer NOT_RUN. Earlier partial regulation validation retained in DOMAIN_VALIDATION.md as historical beta1 evidence. No change to existing model or thresholds.

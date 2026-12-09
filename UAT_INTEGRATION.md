@@ -1,0 +1,19 @@
+# HUNIDAYA beta1 | Staging UAT (all NOT_RUN)
+Run on isolated HTTPS origin/scope using synthetic profiles only. Record version, browser/device, steps, actual/expected, evidence and PASS/FAIL. No data from real members, no production action. Use initial baseline and upgraded candidate, not just screenshots.
+
+| ID | Steps | Acceptance criteria |
+|---|---|---|
+| UAT01 | Fresh open #beranda, #panduan, #keamanan, #persiapan, #app, #demo, ?demo=1, backup.html; use keyboard and back | routes/focus/actions work; hero local attribution; 3 developer names; no errors |
+| UAT02 | Light/dark reload; viewport 360/390/768/1440; labels, keyboard focus, error/readability | original palette, theme persistence and usable forms, no obstructive overflow |
+| UAT03 | Bu Rina preset and boundary inputs; compare original baseline FLPP/KPP, report, safe price, four scenarios, reserve | exact baseline model output; extreme/actual labels distinct; no unrequested changes |
+| UAT04 | Compare, Goal, HomeCheck, CostCheck blank vs zero, DocCheck, 48 quiz questions and 114 terms | calculate/reset/filter independently; no change to primary simulation; category score correct |
+| UAT05 | Start pre, answer 5, complete simulation, post via both buttons, save and reload, export CSV/JSON | each persisted transition; one record; valid numeric values and correct version; no false success |
+| UAT06 | Simulate blocked storage/quota; malformed and old-format study data in isolated origin | errors visible; no silent replacement; old key preserved; current empty data wins over old; no data deletion without explicit user action |
+| UAT07 | Two tabs study and mentor, change snapshot and attempt save; Web Locks enabled/disabled | stale writes rejected when detected; test atomicity and document unsupported races; no false success |
+| UAT08 | Mentor synthetic profiles: save/open/filter/delete/consent exports; cancel and reload | action targets correct profile, filter not data scope, old data protected; no silent deletion |
+| UAT09 | Encrypt/decrypt synthetic JSON; wrong passphrase, tampered HUNIBAK, size limit | original bytes restored only on valid file/password; no network payload; download flow works |
+| UAT10 | Install alpha3, activate beta1 after all old tabs close, offline root/index?demo=1 and backup; inspect same-scope cache and unrelated cache | same version shell, assets and exports; no unrelated cache deletion; no worker mixing |
+| UAT11 | Simulate failed deployment/missing asset in separate staging; recover and rollback | explicit error, restore full alpha3, no user-data removal; verify after reopening all clients |
+| UAT12 | Domain and privacy review by authorized qualified reviewer | authoritative program terms, formulas and classifications validated; sensitive storage/export policy approved |
+
+Required test coverage includes negative cases, browser developer console and actual offline/online transitions. User-reported results should retain USER_REPORTED provenance; do not mark them as automated PASS. No STABLE unless all required gates met.

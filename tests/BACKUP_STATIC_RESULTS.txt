@@ -1,0 +1,32 @@
+PASS S01 baseline digest
+PASS S02 baseline runtime hashes
+PASS S03 unchanged assets/Housing.webp
+PASS S03 unchanged assets/hero-fallback.svg
+PASS S03 unchanged assets/mentor-guard.js
+PASS S03 unchanged assets/planning.js
+PASS S03 unchanged assets/quiz.js
+PASS S03 unchanged assets/readiness.css
+PASS S03 unchanged assets/readiness.js
+PASS S03 unchanged assets/reserve.js
+PASS S03 unchanged assets/ux.css
+PASS S03 unchanged assets/ux.js
+PASS S03 unchanged icons/apple-touch-icon.png
+PASS S03 unchanged icons/icon-192.png
+PASS S03 unchanged icons/icon-512.png
+PASS S03 unchanged icons/maskable-512.png
+PASS S03 unchanged manifest.webmanifest
+PASS S04 index exact except approved link and version
+PASS S05 SW exact except version and precache
+PASS S06 local precache backup.html
+PASS S06 local precache assets/backup.css
+PASS S06 local precache assets/backup-crypto.js
+PASS S06 local precache assets/backup-ui.js
+PASS S07 no third-party resource on backup page
+PASS S08 CSP
+PASS S09 no storage/network calls in new code
+PASS S10 no HTML insertion in new code
+PASS S11 no automatic download click
+PASS S12 syntax assets/backup-crypto.js
+PASS S12 syntax assets/backup-ui.js
+PASS S12 syntax sw.js
+TOTAL 31

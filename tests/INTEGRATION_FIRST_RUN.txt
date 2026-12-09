@@ -1,0 +1,129 @@
+TAP version 13
+# Subtest: S01 fresh write, round trip unchanged schema
+ok 1 - S01 fresh write, round trip unchanged schema
+  ---
+  duration_ms: 1.952719
+  type: 'test'
+  ...
+# Subtest: S02 write failure leaves previous bytes intact
+ok 2 - S02 write failure leaves previous bytes intact
+  ---
+  duration_ms: 0.302981
+  type: 'test'
+  ...
+# Subtest: S03 stale snapshot prevents overwrite
+ok 3 - S03 stale snapshot prevents overwrite
+  ---
+  duration_ms: 0.915643
+  type: 'test'
+  ...
+# Subtest: S04 malformed existing data preserved
+ok 4 - S04 malformed existing data preserved
+  ---
+  duration_ms: 0.242301
+  type: 'test'
+  ...
+# Subtest: S05 legacy source read only until explicit write, retained after write
+ok 5 - S05 legacy source read only until explicit write, retained after write
+  ---
+  duration_ms: 0.156733
+  type: 'test'
+  ...
+# Subtest: S06 legacy change before first save rejected
+ok 6 - S06 legacy change before first save rejected
+  ---
+  duration_ms: 0.198225
+  type: 'test'
+  ...
+# Subtest: S07 malformed numeric score blocked
+ok 7 - S07 malformed numeric score blocked
+  ---
+  duration_ms: 0.170634
+  type: 'test'
+  ...
+# Subtest: S08 valid pre-use-post transitions and incomplete phase rejected
+ok 8 - S08 valid pre-use-post transitions and incomplete phase rejected
+  ---
+  duration_ms: 0.163944
+  type: 'test'
+  ...
+# Subtest: S09 blocked reads cannot write
+ok 9 - S09 blocked reads cannot write
+  ---
+  duration_ms: 0.286977
+  type: 'test'
+  ...
+# Subtest: S10 current empty data takes precedence over legacy
+ok 10 - S10 current empty data takes precedence over legacy
+  ---
+  duration_ms: 0.346326
+  type: 'test'
+  ...
+# Subtest: W01 root and index query same cached shell
+not ok 11 - W01 root and index query same cached shell
+  ---
+  duration_ms: 25.421685
+  type: 'test'
+  location: '/tmp/huni-beta/tests/integration-validation.test.cjs:25:1'
+  failureType: 'testCodeFailure'
+  error: 'Body is unusable: Body has already been read'
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    consumeBody (node:internal/deps/undici/undici:5712:15)
+    _Response.text (node:internal/deps/undici/undici:5662:18)
+    TestContext.<anonymous> (/tmp/huni-beta/tests/integration-validation.test.cjs:25:188)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: W02 backup query returns cached backup, not index
+ok 12 - W02 backup query returns cached backup, not index
+  ---
+  duration_ms: 1.031516
+  type: 'test'
+  ...
+# Subtest: W03 static asset uses same version cache
+ok 13 - W03 static asset uses same version cache
+  ---
+  duration_ms: 1.105757
+  type: 'test'
+  ...
+# Subtest: W04 missing asset returns 503, no network
+ok 14 - W04 missing asset returns 503, no network
+  ---
+  duration_ms: 1.144314
+  type: 'test'
+  ...
+# Subtest: W05 missing navigation returns 503, no network
+ok 15 - W05 missing navigation returns 503, no network
+  ---
+  duration_ms: 0.818089
+  type: 'test'
+  ...
+# Subtest: W06 unrelated scopes, origins, methods unaffected
+ok 16 - W06 unrelated scopes, origins, methods unaffected
+  ---
+  duration_ms: 0.80556
+  type: 'test'
+  ...
+# Subtest: W07 activation only removes older same-scope cache
+ok 17 - W07 activation only removes older same-scope cache
+  ---
+  duration_ms: 0.858168
+  type: 'test'
+  ...
+# Subtest: W08 install includes new store and backup dependencies
+ok 18 - W08 install includes new store and backup dependencies
+  ---
+  duration_ms: 2.871898
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 17
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 116.027909

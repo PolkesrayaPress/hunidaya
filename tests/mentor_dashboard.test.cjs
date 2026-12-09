@@ -1,0 +1,12 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const D=require('../assets/mentor-dashboard.js');
+const f=(status,normal=1,reserve=1)=>({status,normal,reserve});const a=D.describe({flpp:f('good'),kpp:f('warn'),docsIndex:75});const b=D.describe({flpp:f('bad',-1,0),kpp:f('bad',-1,-1),docsIndex:30});const c=D.describe({flpp:null,kpp:null,docsIndex:0});
+test('empty counts',()=>assert.deepEqual(D.summarize([]),{total:0,flpp:{good:0,warn:0,bad:0,na:0},kpp:{good:0,warn:0,bad:0,na:0},actions:{incomplete:0,deficit:0,reserve:0,docs:0}}));
+test('separate program counts',()=>{const r=D.summarize([a,b,c]);assert.deepEqual(r.flpp,{good:1,warn:0,bad:1,na:1});assert.deepEqual(r.kpp,{good:0,warn:1,bad:1,na:1});});
+test('overlap counts once per profile',()=>assert.deepEqual(D.summarize([a,b,c]).actions,{incomplete:1,deficit:1,reserve:1,docs:2}));
+test('zero reserve flag independent of status',()=>assert.equal(D.describe({flpp:f('good',0,0),kpp:f('good'),docsIndex:75}).flags.reserve,true));
+test('unknown values not zero or deficit',()=>assert.deepEqual(D.describe({flpp:f('good',null,null),kpp:f('warn',NaN,undefined),docsIndex:null}).flags,{incomplete:false,deficit:false,reserve:false,docs:false}));
+test('missing result and invalid status',()=>assert.equal(D.describe({flpp:f('xyz')}).flpp,'na'));
+test('program filter',()=>assert.deepEqual([a,b,c].map(x=>D.matches(x,'kpp:warn')),[true,false,false]));
+test('action filter',()=>assert.deepEqual([a,b,c].map(x=>D.matches(x,'docs')),[false,true,true]));
+test('all and invalid filter',()=>{assert.equal(D.matches(a,'all'),true);for(const s of ['flpp:good:x','foo:good','flpp:foo','__proto__'])assert.equal(D.matches(a,s),false);});
+test('immutable model',()=>{const m=Object.freeze({flpp:Object.freeze(f('good')),kpp:Object.freeze(f('warn')),docsIndex:75});assert.doesNotThrow(()=>D.describe(m));assert.equal(m.flpp.status,'good');});

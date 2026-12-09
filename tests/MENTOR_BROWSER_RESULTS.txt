@@ -1,0 +1,1 @@
+B01-B06 BLOCKED: Chromium navigation to http://localhost:8765/ failed with net::ERR_BLOCKED_BY_ADMINISTRATOR before any assertions. Command: python tests/mentor_browser.py; exit code 1. No actual multi-tab browser results. Do not bypass sandbox policy.

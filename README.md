@@ -2,14 +2,14 @@
 
 <h1 align="center">HUNIDAYA</h1>
 <p align="center"><strong>Pahami kemampuanmu, rencanakan rumahmu.</strong><br>Asisten kesiapan pembiayaan rumah bagi pekerja berpenghasilan tidak tetap</p>
-<p align="center"><img alt="Versi" src="https://img.shields.io/badge/versi-1.6.7-FF4C2B"> <img alt="Status" src="https://img.shields.io/badge/status-CANDIDATE-orange"> <img alt="Platform" src="https://img.shields.io/badge/platform-PWA-080F1B"> <img alt="Bahasa" src="https://img.shields.io/badge/bahasa-Indonesia-329DD2"></p>
+<p align="center"><img alt="Versi" src="https://img.shields.io/badge/versi-1.9.0--beta1-FF4C2B"> <img alt="Status" src="https://img.shields.io/badge/status-CANDIDATE-orange"> <img alt="Platform" src="https://img.shields.io/badge/platform-PWA-080F1B"> <img alt="Bahasa" src="https://img.shields.io/badge/bahasa-Indonesia-329DD2"></p>
 <p align="center"><a href="https://polkesrayapress.github.io/hunidaya/">Buka HUNIDAYA</a> · <a href="https://polkesrayapress.github.io/hunidaya/#panduan">Panduan</a> · <a href="https://polkesrayapress.github.io/hunidaya/#keamanan">Keamanan</a> · <a href="CHANGELOG.md">Riwayat versi</a></p>
 
 ![Lingkungan perumahan dengan pepohonan](assets/Housing.webp)
 
 *Foto ilustrasi: [Housing.jpg](https://commons.wikimedia.org/wiki/File:Housing.jpg) oleh Awtux, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Versi WebP dari unggahan (ukuran dan format berbeda dari JPEG asli), tanpa pengeditan tambahan pada batch ini. Hero aplikasi menggunakan pemotongan visual. Bukan foto penawaran rumah subsidi. Lihat [PHOTO_LICENSE.md](PHOTO_LICENSE.md).*
 
-> **Status:** v1.6.7 Red Accent Edition CANDIDATE, 7 Desember 2026. Prototipe independen, bukan layanan resmi BTN, BP Tapera atau lembaga pemberi kredit. Hasil simulasi bukan persetujuan kredit maupun nasihat keuangan personal. URL di atas merupakan alamat proyek existing; versi terpasang belum diverifikasi. Gunakan data sintetis untuk evaluasi kandidat.
+> **Status:** v1.9.0-beta1 Integration & Security Validation CANDIDATE, 9 Desember 2026. Prototipe independen, bukan layanan resmi BTN, BP Tapera atau lembaga pemberi kredit. Hasil simulasi bukan persetujuan kredit maupun nasihat keuangan personal. URL di atas merupakan alamat proyek existing; versi terpasang belum diverifikasi. Gunakan data sintetis untuk evaluasi kandidat.
 
 ## Daftar isi
 
@@ -61,13 +61,24 @@ Tujuan pembelajaran: membedakan kecocokan syarat awal dari kemampuan membayar, m
 | Indeks kesiapan dokumentasi | Penilaian kelengkapan catatan dan bukti, bukan credit scoring |
 | Ringkasan dan ekspor | Cetak, teks, JSON, berbagi, QR dengan persetujuan yang berlaku |
 | Rencana 30 hari | Langkah persiapan, daftar tugas dan kalender ICS |
-| Kamus istilah | 39 istilah dalam bahasa sehari-hari dan bantuan kontekstual |
+| Compare (Langkah 3) | Bandingkan 2–3 harga rumah dengan asumsi FLPP dan profil yang sama |
+| Goal (Langkah 3) | Target tabungan, kekurangan, persentase terkumpul, perkiraan waktu |
+| Empat kondisi | Bulan normal, bulan terburuk tercatat, ekstrem gabungan, penurunan pemasukan |
+| Kamus istilah | 114 istilah dalam 8 kategori, pencarian multi-kata, contoh dan bantuan kontekstual |
 | Bacakan hasil | Ringkasan suara jika layanan perangkat mendukung |
 | Mode pendamping | Simpan profil berkode, lihat rekap, ekspor CSV/JSON atas persetujuan, hapus profil |
 | Uji pengguna | Kuesioner sebelum/sesudah, kemudahan, komentar dan ekspor dengan kode serta versi |
 | Demo | Contoh Bu Rina dan alur demonstrasi |
-| Panduan dan keamanan | Petunjuk penggunaan, batas model, pengelolaan data dan risiko |
+| Panduan dan keamanan | Lima langkah, fitur tambahan, 16 topik Academy, 8 FAQ, sumber resmi dan keamanan |
+| HomeCheck | 12 butir pemeriksaan rumah, tiga status, bukan verifikasi legalitas |
+| CostCheck | 17 pos biaya awal/bulanan, jumlah diketahui dan informasi belum lengkap |
+| DocCheck | 12 butir persiapan dokumen, tanpa unggah data pribadi |
+| Quiz | 48 pertanyaan dalam 6 kategori, pembahasan, bukan skor kredit |
 | Tema terang/gelap dan PWA | Preferensi tampilan, pemasangan dan cache offline pada browser yang mendukung |
+
+### Ringkasan pendampingan (v1.9.0-alpha3)
+
+Buka Simulasi > Alat tambahan > Mode pendamping. Ringkasan dihitung dari profil tersimpan pada perangkat dan menampilkan kemampuan bayar FLPP dan KPP secara terpisah. Gunakan filter program/status atau kebutuhan tindak lanjut (data, defisit bulan normal, sisa cadangan nol/negatif, dokumentasi). Satu profil dapat dihitung pada beberapa kebutuhan. Skor dokumentasi di bawah 75 menunjukkan aspek laporan mandiri belum penuh menurut model, bukan hasil verifikasi bank. Tidak ada skor kredit gabungan, rekam jejak perubahan, penyimpanan baru, atau pengiriman data. Filter hanya mengubah daftar; ekspor dan hapus semua tetap mencakup seluruh profil, dengan persetujuan existing. Jika ada konflik, ikuti instruksi muat ulang; jika profil rusak, jangan hapus storage.
 
 ## 4. Cara menggunakan
 
@@ -78,13 +89,18 @@ Tujuan pembelajaran: membedakan kecocokan syarat awal dari kemampuan membayar, m
 5. Pada **Pilihan pembiayaan**, lihat syarat awal FLPP/KPP serta kemampuan membayar secara terpisah. Konfirmasikan ketentuan aktual dengan bank.
 6. Pada **Ringkasan kesiapan**, baca hasil dan langkah 30 hari. Berikan persetujuan sebelum tindakan ekspor yang memerlukannya; periksa isi dan tujuan sebelum berbagi.
 
-**Navigasi:** `#beranda`, `#panduan`, `#keamanan`, `#app`; demo `#demo` dan `?demo=1`. Dalam simulasi tersedia lima langkah dan bagian Cara hitung dan sumber. Tema dapat diganti melalui tombol pada header. Mode pendamping serta uji pengguna berada pada Alat tambahan.
+**Navigasi:** `#beranda`, `#panduan`, `#keamanan`, `#persiapan`, `#app`; demo `#demo` dan `?demo=1`. Dalam simulasi tersedia lima langkah dan bagian Cara hitung dan sumber. Tema dapat diganti melalui tombol pada header. Mode pendamping serta uji pengguna berada pada Alat tambahan.
 
 ### Penggunaan pendamping dan uji pengguna
+
+**Versi 1.9.0-alpha1:** gunakan satu tab saat mendampingi. Jika penyimpanan berubah di tab lain, daftar lama tidak lagi ditampilkan dan tindakan simpan, buka, hapus serta ekspor ditahan. Muat ulang setelah menyelesaikan isian yang masih diperlukan. Web Locks mengoordinasikan penulisan antar-tab yang memakai versi ini jika browser mendukungnya; jika tidak, pemeriksaan snapshot tetap dipakai tetapi tidak menjamin penulisan serentak. Tidak ada perubahan kunci atau schema data, enkripsi, akun, riwayat anggota atau pengumpulan baru. Uji dengan data sintetis sebelum pilot.
 
 Jelaskan tujuan, data yang disimpan, dan siapa yang dapat mengakses perangkat sebelum meminta izin. Gunakan kode anggota, bukan identitas lengkap. Simpan, buka kembali, atau hapus profil melalui Mode pendamping. Kode yang sudah terpakai membutuhkan konfirmasi sebelum penggantian. Persetujuan ekspor diminta tersendiri. Uji pengguna berisi lima pertanyaan sebelum dan sesudah, penilaian kemudahan serta isian singkat. Data mentah evaluasi bukan materi publik dan tidak perlu diunggah ke repositori. Gunakan kode dan data sintetis dalam pengujian teknis.
 
 ## 5. Metode dan keterbatasan
+
+**Indikator baru:** Jika pemasukan berhenti, berapa bulan penuh sisa tabungan setelah biaya awal dapat menutup pengeluaran dan cicilan? Angka memakai rata-rata pengeluaran, sewa yang berhenti, biaya rumah baru, cadangan perbaikan, dan cicilan tertinggi untuk KPP, tanpa SBUM. Tidak mengubah status model. Jika cadangan tidak positif, tidak ada cadangan tersisa. Bila kurang dari satu bulan, tampilkan demikian. Baca [DOMAIN_VALIDATION.md](DOMAIN_VALIDATION.md) untuk hasil pencocokan harga/SBUM terhadap Kepmen PKP 1722/KPTS/M/2026, batas penawaran bank, dan validasi domain yang masih terbuka.
+
 
 HUNIDAYA memberikan tiga hasil independen:
 
@@ -100,7 +116,15 @@ Untuk cicilan anuitas, bentuk dasar perhitungan adalah `P × r / (1 - (1 + r)^(-
 
 ### Contoh pembelajaran
 
-Profil Bu Rina adalah data simulasi, bukan pengguna nyata. Pitch deck mencatat contoh rumah Rp182 juta, estimasi cicilan FLPP sekitar Rp1.189.108, sisa kas normal sekitar Rp160.892, dan skenario ekstrem gabungan sekitar minus Rp1.439.108. Angka ini adalah ilustrasi dari baseline, bukan hasil uji domain baru atau jaminan. Parameter dan hasil finansial tidak diubah pada v1.6.7.
+Profil Bu Rina adalah data simulasi, bukan pengguna nyata. Pitch deck mencatat contoh rumah Rp182 juta, estimasi cicilan FLPP sekitar Rp1.189.108, sisa kas normal sekitar Rp160.892, dan skenario ekstrem gabungan sekitar minus Rp1.439.108. Angka ini adalah ilustrasi dari baseline, bukan hasil uji domain baru atau jaminan. Parameter dan hasil finansial tidak diubah pada v1.6.8.
+
+### Alat tambahan Financial Intelligence (Langkah 3)
+
+- **Empat kondisi:** bulan terburuk tercatat adalah minimum dari enam sisa kas bulanan berpasangan setelah biaya rumah dan angsuran. Ekstrem gabungan tetap dihitung dari pemasukan minimum dan pengeluaran maksimum; tidak mesti satu bulan aktual. KPP menggunakan pembayaran tertinggi sesuai mesin lama. Status model tetap sama. Cadangan tidak positif diberi peringatan tambahan pada tampilan simulasi.
+- **Compare:** buka panel Bandingkan pilihan rumah (FLPP), isi harga A dan B, C opsional. Hasil mencakup cicilan, dana awal, sisa tabungan, sisa kas normal, aktual dan ekstrem. Biaya lain, tenor, DP, profil dan batas wilayah mengikuti model existing; tidak ada pemilihan otomatis, tidak menilai syarat kredit. Hasil hilang saat input utama berubah. Harga pembanding tidak mengubah profil.
+- **Goal:** isi target dana, tabungan khusus rumah dan jumlah menabung per bulan. Contoh Rp15 juta, Rp3 juta dan Rp500 ribu menghasilkan kekurangan Rp12 juta dan 24 bulan. Tidak memperhitungkan inflasi, bunga atau kejadian tidak terduga. Rp0 per bulan dengan kekurangan positif tidak menghasilkan estimasi waktu. Kosong bukan nol.
+- Kedua alat hanya dalam memori halaman; tidak menambah penyimpanan, ekspor atau jaringan. Reset panel secara manual, atau saat profil contoh/baru/pendamping dibuka. Hasil tidak disertakan dalam ekspor existing. Kolom CSV pendamping lama `bulan_terendah` tetap dipertahankan untuk kompatibilitas dan bermakna **skenario ekstrem gabungan**, bukan bulan nyata.
+- Batas harga dan syarat tetap parameter baseline; bukan data resmi terkini yang dijamin. Rujukan awal: [BP Tapera FLPP](https://www.tapera.go.id/kpr-flpp/), [Permen PKP 13/2025](https://jdih.pkp.go.id/produk-hukum/permen-13-2025), [Permen PKP 2/2026](https://jdih.pkp.go.id/produk-hukum/permen-2-2026). Validasi pasal, parameter wilayah, tenor dan review ahli masih tertunda. Gunakan kandidat hanya untuk evaluasi sintetis.
 
 ## 6. Desain dan aksesibilitas
 
@@ -130,6 +154,7 @@ flowchart TD
 |---|---|
 | `index.html` | UI existing, halaman publik, domain finansial, pengelolaan profil, demo dan ekspor |
 | `assets/ux.css` | Layout, tema dan responsivitas termasuk footer |
+| `assets/planning.js` | Fungsi perencanaan lokal dan UI alat Compare/Goal |
 | `assets/ux.js` | Navigasi fragmen, preferensi tema, pintasan dan fallback foto |
 | `sw.js` | Cache shell dan aset lokal, namespace per scope pemasangan |
 | `manifest.webmanifest` | Identitas dan konfigurasi pemasangan PWA |
@@ -143,9 +168,17 @@ Perhitungan berlangsung dalam browser. Data profil berkode dan jawaban uji yang 
 
 Foto hero dilayani dari paket yang sama, bukan hotlink Wikimedia. Font Google masih dapat menerima permintaan eksternal; penyedia hosting/font dapat memperoleh informasi teknis jaringan. Tautan atribusi atau referensi mengarah keluar jika dibuka. Fitur suara bergantung pada layanan perangkat dan dapat menggunakan jaringan. Ekspor, clipboard, kalender, QR, cetak dan berbagi melibatkan aplikasi lain; hasil berada di luar kendali HUNIDAYA setelah dibagikan. Jangan menyertakan NIK, rekening, kata sandi atau slip gaji. Tidak ada kemampuan penghapusan data jarak jauh.
 
-Hardening existing mencakup isolasi cache per scope, penghindaran tabrakan kode profil, persetujuan ekspor dan penanganan gagal simpan pendamping. Risiko perangkat bersama, penyimpanan multi-tab, fitur suara serta modul uji pengguna masih memerlukan pengujian lebih lanjut. Tidak ada klaim kepatuhan hukum atau audit independen. Baca [halaman keamanan](https://polkesrayapress.github.io/hunidaya/#keamanan).
+Hardening existing mencakup isolasi cache per scope, penghindaran tabrakan kode profil, persetujuan ekspor dan penanganan gagal simpan pendamping. Risiko perangkat bersama, konflik dengan tab lama atau browser tanpa Web Locks, fitur suara serta modul uji pengguna masih memerlukan pengujian lebih lanjut. Penguncian antar-tab belum diverifikasi melalui browser nyata. Tidak ada klaim kepatuhan hukum atau audit independen. Baca [halaman keamanan](https://polkesrayapress.github.io/hunidaya/#keamanan).
+
+### Lindungi file cadangan (baru)
+
+Buka Keamanan > Lindungi file cadangan, atau `backup.html`. Pilih file JSON hasil ekspor Mode pendamping atau Uji pengguna yang sah. Gunakan frasa sandi unik 12–128 karakter, ulangi, beri persetujuan, proses, lalu unduh file `.hunibak`. Buka kembali file tersebut dengan pilihan Buka salinan cadangan dan frasa sandi yang sama; hasilnya JSON identik, **bukan impor atau pemulihan otomatis ke aplikasi**. Gunakan data sintetis selama evaluasi. Jangan hapus file asli sebelum verifikasi. JSON asli dan hasil buka tetap tidak terenkripsi. Tidak ada pemulihan frasa sandi; simpan terpisah di tempat aman. Format memakai Web Crypto AES-256-GCM, PBKDF2-HMAC-SHA256 600.000 iterasi, salt dan IV acak per file. Memerlukan konteks aman, dukungan browser, serta cache yang telah berhasil dipasang jika offline. Halaman tidak memuat aset eksternal atau memakai localStorage; tema mengikuti sistem dan dapat diganti selama sesi. Batas 2 MiB JSON. Enkripsi data browser, migrasi, dan riwayat pendamping belum diterapkan. Lihat [threat model](THREAT_MODEL_BACKUP.md).
 
 ## 9. Instalasi dan penggunaan offline
+
+### Empat alat persiapan rumah
+
+Pilih **Persiapan** di header. HomeCheck dan DocCheck mencatat status setiap butir; reset masing-masing tanpa memengaruhi alat lain. CostCheck menjumlahkan biaya awal dan bulanan secara terpisah. Kosong berarti belum diketahui, nol berarti tidak ada biaya yang telah dipastikan. Jangan menghitung tanda jadi atau biaya lain dua kali. Quiz menyediakan enam kategori dengan delapan soal masing-masing. Pilih kategori atau Semua kategori, jawab, lalu tekan **Periksa jawaban** untuk melihat jumlah benar, belum tepat, belum dijawab, nilai dari 100 dan pembahasan. Pindah kategori mempertahankan pilihan selama sesi; reset hanya mengulang pilihan kategori aktif (Semua kategori mengulang seluruh soal). Skor dihitung dari seluruh soal pada pilihan aktif, bukan hanya yang dijawab. Jawaban dan nilai kuis tidak tersimpan setelah reload. Lihat [bank soal](QUIZ_BANK.md). Semua alat baru bersifat edukatif, tanpa simpan permanen, ekspor, akun atau perubahan data simulasi. Konfirmasikan syarat dan biaya kepada pihak berwenang.
 
 ### GitHub Pages
 
@@ -166,11 +199,24 @@ PWA membutuhkan HTTPS atau localhost, service worker aktif dan precache berhasil
 ```text
 hunidaya/
 ├── index.html
+├── backup.html
 ├── sw.js
 ├── manifest.webmanifest
 ├── assets/
 │   ├── ux.css
 │   ├── ux.js
+│   ├── reserve.js
+│   ├── test-store.js
+│   ├── mentor-guard.js
+│   ├── mentor-dashboard.js
+│   ├── mentor-dashboard.css
+│   ├── backup-crypto.js
+│   ├── backup-ui.js
+│   ├── backup.css
+│   ├── quiz.js
+│   ├── readiness.js
+│   ├── readiness.css
+│   ├── planning.js
 │   ├── Housing.webp
 │   └── hero-fallback.svg
 ├── icons/
@@ -183,6 +229,19 @@ hunidaya/
 ├── CHANGELOG.md
 ├── TEST_REPORT.md
 ├── RELEASE_MANIFEST.json
+├── SPEC_v1.8.0.md
+├── SPEC_v1.9.0-alpha1.md
+├── SPEC_v1.9.0-alpha2.md
+├── SPEC_v1.9.0-alpha3.md
+├── SPEC_v1.9.0-beta1.md
+├── SECURITY_REVIEW.md
+├── UAT_INTEGRATION.md
+├── THREAT_MODEL_BACKUP.md
+├── SPEC_v1.8.0-alpha2.md
+├── QUIZ_BANK.md
+├── DOMAIN_VALIDATION.md
+├── GRAPH_REPORT.md
+├── tests/
 └── ROLLBACK.md
 ```
 
@@ -190,17 +249,31 @@ Seluruh berkas runtime di atas harus diterbitkan bersamaan. Dokumentasi juga dap
 
 ## 11. Pengujian dan status rilis
 
-Kandidat ini memakai POLKESRAYA AI ENGINEERING v2.0-alpha3 dengan scope terfokus: perluasan penggunaan merah existing atas permintaan pemilik, tanpa perubahan fungsi, layout atau palet dasar. Mesin hitung, parameter regulasi, fitur, kunci penyimpanan dan ikon dipertahankan. [TEST_REPORT.md](TEST_REPORT.md) memuat bukti aktual kandidat ini. [RELEASE_MANIFEST.json](RELEASE_MANIFEST.json) memuat hash file runtime. PASS dari versi lama adalah bukti historis, bukan kelulusan kandidat ini.
+### Perbaikan integrasi beta1
+
+- Worker melayani HTML, halaman cadangan dan aset shell dari cache versi yang sama. Pembaruan tidak memaksa aktivasi saat tab lama masih terbuka. Jika cache hilang, pesan 503 tampil alih-alih mencampur versi. Tutup semua jendela aplikasi, buka kembali saat online; jika masih gagal, minta pengelola melakukan unregister worker khusus scope aplikasi dan reload. Jangan hapus seluruh data situs. Pemasangan saat berkas di server belum konsisten tetap berisiko; publikasi harus satu paket.
+- Uji pengguna menyimpan setiap perubahan tahap sebelum memperbarui state atau menyatakan sukses. Jika penyimpanan gagal atau snapshot sudah berubah, tidak ada penulisan yang disengaja ke data lama. Gunakan satu tab; pemeriksaan snapshot bukan penguncian atomik. Kode peserta di-escape, skor lama divalidasi. Data tidak terbaca tidak otomatis dihapus.
+- Data JEJAK CICIL lama, bila ada, hanya dibaca sebagai fallback jika kunci HUNIDAYA belum ada. Simpan atas tindakan pengguna menulis format HUNIDAYA existing; kunci lama tidak dihapus otomatis. Hapus hasil aktif tidak menghapus salinan lama; penghapusan menyeluruh perlu bantuan pengelola dan izin pengguna. Jangan hapus data atau cache origin bersama.
+- Jangan masukkan informasi pribadi dalam komentar uji. Data pendamping dan uji pada browser masih tanpa enkripsi khusus aplikasi; file cadangan terenkripsi hanya melindungi salinan yang dibuat.
+
+Lihat [UAT_INTEGRATION.md](UAT_INTEGRATION.md) untuk langkah pengujian end-to-end dan [SECURITY_REVIEW.md](SECURITY_REVIEW.md) untuk risiko tersisa.
+
+
+**Untuk hasil kandidat 1.9.0-beta1, baca [TEST_REPORT.md](TEST_REPORT.md).** Angka dan catatan versi sebelumnya adalah historis, bukan kelulusan kandidat ini.
+
+Kandidat ini memakai POLKESRAYA AI ENGINEERING v2.1-alpha1 dengan scope terfokus: konsistensi cache PWA dan integritas penyimpanan Uji pengguna, tanpa penambahan fitur bisnis, perubahan skema data, kuis, mesin klasifikasi finansial atau palet dasar. Mesin hitung, parameter regulasi, fitur, kunci penyimpanan dan ikon dipertahankan. [TEST_REPORT.md](TEST_REPORT.md) memuat bukti aktual kandidat ini. [RELEASE_MANIFEST.json](RELEASE_MANIFEST.json) memuat hash file runtime. PASS dari versi lama adalah bukti historis, bukan kelulusan kandidat ini.
 
 | Uji penerimaan staging | Kriteria |
 |---|---|
 | Beranda dan foto | Foto lokal tampil, atribusi terbaca, tidak ada request gambar Wikimedia |
 | Footer | Ketiga nama benar, kiri bawah, tidak menutupi konten pada mobile |
 | Tema | Foto dan footer terbaca pada terang dan gelap; pilihan bertahan setelah reload |
-| Navigasi | Panduan, keamanan, simulasi dan demo tetap berfungsi |
+| Navigasi | Panduan, keamanan, persiapan, simulasi dan demo tetap berfungsi |
+| Persiapan | Empat alat, validasi biaya, status checklist, reset, kuis dan pembahasan |
 | Regresi | Profil Bu Rina, FLPP/KPP, harga aman, ekspor dan pendamping tidak berubah |
-| Instalasi PWA | Cache baru, mode pesawat, pembaruan dari v1.6.6, rollback dan preservasi data |
+| Instalasi PWA | Cache baru, mode pesawat, pembaruan dari v1.9.0-alpha3, rollback dan preservasi data |
 | Keamanan | Persetujuan ekspor, data sintetis, pengujian akses perangkat dan penyimpanan |
+| Cadangan file | Enkripsi dan buka kembali file sintetis identik, salah sandi/korup ditolak, tanpa perubahan data aplikasi |
 
 Domain pembiayaan, pengujian browser penuh, aksesibilitas, offline, multi-tab, upgrade dan rollback nyata masih harus dituntaskan sebelum STABLE. Status kandidat bukan izin deployment.
 
@@ -212,7 +285,7 @@ Slide 4 melaporkan uji awal enam pengguna dengan data sendiri, skor pemahaman pe
 
 Untuk pembaruan, pertahankan salinan rilis lama, unggah aset secara konsisten, dan naikkan versi cache saat runtime berubah. Tutup semua tab/jendela PWA lama agar worker baru dapat aktif sesuai siklus browser. Jangan menghapus seluruh Cache Storage atau localStorage origin bersama. Data pendamping dan uji perlu dicadangkan hanya dengan izin yang sah dan perlindungan file.
 
-Bila kandidat gagal, kembalikan runtime v1.6.6 yang tepat, tutup tab lama dan verifikasi pembaruan serta data dengan fixture sintetis. Jangan kembali ke worker v1.6.2 yang memiliki risiko penghapusan cache lintas aplikasi. Lihat [ROLLBACK.md](ROLLBACK.md).
+Bila kandidat gagal, kembalikan seluruh runtime v1.9.0-alpha3 yang tepat, tutup tab lama dan verifikasi pembaruan serta data dengan fixture sintetis. Jangan kembali ke worker v1.6.2 yang memiliki risiko penghapusan cache lintas aplikasi. Lihat [ROLLBACK.md](ROLLBACK.md).
 
 ## 13. FAQ dan bantuan
 
@@ -237,8 +310,17 @@ Bila kandidat gagal, kembalikan runtime v1.6.6 yang tepat, tutup tab lama dan ve
 | 1.6.5 | README lengkap, foto lokal, kredit tim | CANDIDATE |
 | 1.6.6 | Pemulihan palet navy, biru dan merah | CANDIDATE |
 | 1.6.7 | Perluasan aksen merah existing pada antarmuka terang dan gelap | CANDIDATE |
+| 1.7.0-beta1 | Financial Validation: indikator cadangan tanpa pemasukan, rujukan regulasi | CANDIDATE |
+| 1.7.0-alpha1 | Financial Intelligence: empat skenario, Compare, Goal | CANDIDATE |
+| 1.6.8 | Literacy Edition: 114 istilah, 16 topik tambahan, 8 FAQ | CANDIDATE |
 | 1.7 | Financial Intelligence: definisi skenario, cadangan, validasi parameter | Usulan |
-| 1.8 | Pilot Edition: pendamping, privasi, evaluasi | Usulan |
+| 1.8.0-alpha1 | Home Ownership Readiness: HomeCheck, CostCheck, DocCheck, Quiz | CANDIDATE |
+| 1.9.0-alpha2 | Privacy Hardening: salinan file ekspor terenkripsi | CANDIDATE |
+| 1.9.0-alpha3 | Mentoring Dashboard: ringkasan terpisah, kebutuhan tindak lanjut dan filter | CANDIDATE (historis) |
+| 1.9.0-beta1 | Integration & Security Validation: cache konsisten, simpan sesi tervalidasi | CANDIDATE |
+| 1.9.0-alpha1 | Community & Mentoring: pemeriksaan konflik tab | CANDIDATE (historis) |
+| 1.8.0-alpha2 | Quiz & Literacy Expansion: 48 soal, 6 kategori | CANDIDATE (historis) |
+| 1.9 | Pendamping, privasi, evaluasi | Usulan |
 | 2.0 | Institutional Edition setelah pilot | Usulan |
 
 Perubahan formula, data sensitif, arsitektur, atau deployment membutuhkan keputusan pemilik sesuai risiko. Pertahankan prinsip tanpa backend wajib, desain existing, validasi domain dan bukti aktual per versi. Rilis STABLE menunggu pengujian wajib dan penyelesaian temuan Critical/High; tidak ada klaim kelulusan karena sekadar sintaks valid.

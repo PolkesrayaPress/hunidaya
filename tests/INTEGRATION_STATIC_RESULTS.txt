@@ -1,0 +1,43 @@
+S01 baseline SHA256 PASS
+S02 baseline CRC PASS
+S03 baseline runtime hashes PASS
+S04 unchanged other 20 runtime files PASS
+S05 backup only version change PASS
+S06 complete HTML outside approved scopes identical PASS
+S07 inline CSS unchanged PASS
+S08 no silent save or raw test-code HTML interpolation PASS
+S09 no bypass of test-store in test bar PASS
+S10 legacy not deleted PASS
+S11 storage keys preserved PASS
+S12 no eager activation and no network-first shell PASS
+S13 same-scope cache deletion PASS
+index.html unique IDs PASS
+index.html local refs resolve PASS
+backup.html unique IDs PASS
+backup.html local refs resolve PASS
+S14 existing IDs unchanged PASS
+S15 all shell paths exist PASS
+S16 all local HTML refs in precache PASS
+S17 runtime shell manifest coverage PASS
+S18 no version mismatch in runtime surfaces PASS
+JS inline 1 PASS
+JS inline 2 PASS
+JS inline 3 PASS
+JS inline 4 PASS
+JS inline 5 PASS
+JS inline 6 PASS
+JS inline 7 PASS
+JS inline 8 PASS
+JS inline 9 PASS
+JS assets/backup-crypto.js PASS
+JS assets/backup-ui.js PASS
+JS assets/mentor-dashboard.js PASS
+JS assets/mentor-guard.js PASS
+JS assets/planning.js PASS
+JS assets/quiz.js PASS
+JS assets/readiness.js PASS
+JS assets/reserve.js PASS
+JS assets/test-store.js PASS
+JS assets/ux.js PASS
+JS sw.js PASS
+TOTAL 42 PASS; 0 FAIL

@@ -1,0 +1,43 @@
+PASS S01 entire HTML outside scoped mentor segment equals baseline after explicit allowed replacements
+PASS original helper packD
+PASS original helper unpackD
+PASS original helper setForm
+PASS original helper nextMCode
+PASS original helper summ
+PASS unchanged assets/Housing.webp
+PASS unchanged assets/hero-fallback.svg
+PASS unchanged assets/planning.js
+PASS unchanged assets/quiz.js
+PASS unchanged assets/readiness.css
+PASS unchanged assets/readiness.js
+PASS unchanged assets/reserve.js
+PASS unchanged assets/ux.css
+PASS unchanged assets/ux.js
+PASS unchanged icons/apple-touch-icon.png
+PASS unchanged icons/icon-192.png
+PASS unchanged icons/icon-512.png
+PASS unchanged icons/maskable-512.png
+PASS unchanged manifest.webmanifest
+PASS unchanged data key
+PASS save/delete/clear all await guarded write
+PASS open checks freshness before profile access
+PASS export retains consent and checks freshness
+PASS reload requires confirmation
+PASS storage event checks key or clear
+PASS cache new version and guard asset
+PASS syntax inline 3
+PASS syntax inline 4
+PASS syntax inline 5
+PASS syntax inline 6
+PASS syntax inline 7
+PASS syntax inline 8
+PASS syntax inline 9
+PASS syntax inline 10
+PASS syntax inline 14
+PASS syntax assets/ux.js
+PASS syntax assets/quiz.js
+PASS syntax assets/reserve.js
+PASS syntax assets/mentor-guard.js
+PASS syntax assets/readiness.js
+PASS syntax assets/planning.js
+PASS syntax sw.js

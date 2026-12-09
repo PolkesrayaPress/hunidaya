@@ -1,0 +1,27 @@
+/* Scope: readiness tools and five-link public navigation. Existing brand tokens only. */
+#huni-persiapan .hr-jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+#huni-persiapan .hr-panel{margin-bottom:24px;border-top:3px solid var(--verm)}
+#huni-persiapan .hr-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,240px);gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:12px 0}
+#huni-persiapan .hr-row p{font-size:14px;margin:4px 0 0;overflow-wrap:anywhere}
+#huni-persiapan .hr-row select,#huni-persiapan .hr-row input{width:100%;min-width:0;min-height:48px;font:inherit;border:1px solid var(--input-border);border-radius:var(--r-sm);padding:8px;background:var(--input);color:var(--text)}
+#huni-persiapan .hr-row input[aria-invalid=true]{border:2px solid var(--bad)}
+#huni-persiapan .hr-summary{background:var(--panel);border-left:4px solid var(--verm);padding:14px;margin:12px 0;overflow-wrap:anywhere}
+#huni-persiapan .hr-fieldset{min-width:0;border:1px solid var(--line);border-radius:var(--r-sm);margin:14px 0;padding:12px}
+#huni-persiapan .hr-fieldset legend{font-weight:700;padding:0 6px;max-width:100%}
+#huni-persiapan .hr-choice{display:flex;gap:10px;align-items:center;min-height:44px;color:var(--body)}
+#huni-persiapan .hr-choice input{width:20px;height:20px;flex:none;accent-color:var(--verm-d)}
+#huni-persiapan .hr-feedback{padding:10px;background:var(--panel);border-radius:var(--r-sm);margin:8px 0 0}
+#huni-persiapan h2{scroll-margin-top:110px}
+@media(max-width:820px){.huni-header nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:540px){#huni-persiapan .hr-row{grid-template-columns:1fr;gap:6px}#huni-persiapan .hr-panel{padding:14px}#huni-persiapan .hr-fieldset{padding:8px}}
+
+/* Quiz controls: existing design tokens, no palette changes. */
+#hr-quiz .hr-quiz-controls{display:grid;gap:8px;padding:14px;margin:16px 0 22px;background:var(--panel);border-left:4px solid var(--verm);border-radius:var(--r-sm)}
+#hr-quiz-category{width:100%;min-width:0;min-height:48px;font:inherit;color:var(--text);background:var(--input);border:1px solid var(--input-border);border-radius:var(--r-sm);padding:8px}
+#hr-quiz-progress{margin:4px 0;font-size:14px;overflow-wrap:anywhere}
+#hr-quiz-bar{width:100%;height:16px;accent-color:var(--verm-d)}
+#hr-quiz .hr-quiz-group h3{margin:16px 0 8px;color:var(--text)}
+#hr-quiz .hr-choice{align-items:flex-start;padding:8px 0;overflow-wrap:anywhere}
+#hr-quiz .hr-choice input{margin-top:3px}
+#hr-quiz .hr-feedback{overflow-wrap:anywhere}
+@media(max-width:540px){#hr-quiz .huni-cta .btn{width:100%}}

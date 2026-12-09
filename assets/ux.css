@@ -97,3 +97,10 @@ body:not(.huni-in-app) #testBar,body:not(.huni-in-app) #demoBar{display:none!imp
   .huni-footer, .huni-app-footer { border-top-color:var(--verm); box-shadow:inset 0 2px 0 var(--verm); }
   .huni-developers strong { color:var(--verm-d); }
 }
+
+/* 1.6.8: glossary count and accessible compact categories, preserve locked palette. */
+.gl-head #glCount{margin:0;color:#DCE6F2;font-size:14px}.gl-chips{max-height:112px;overflow:auto;align-content:start}.gl-chips button:focus-visible{outline:2px solid var(--azure);outline-offset:-3px}
+@media(max-width:540px){.gl-head{gap:8px;padding:12px 14px}.gl-chips{max-height:84px}.gl-body{padding-inline:14px}}
+
+/* 1.7.0-alpha1: layout planning tools; existing palette tokens only. */
+.hp-tool>summary{cursor:pointer;font-weight:700;min-height:44px;padding:8px 0;color:var(--text)}.hp-tool .hp-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}.hp-tool .hp-result:not(:empty){background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--verm);padding:14px;min-width:0}.hp-tool .hp-result h4{margin:0 0 8px;overflow-wrap:anywhere}.hp-tool .hp-row{align-items:flex-start;flex-wrap:wrap}.hp-tool .hp-row b{white-space:normal;overflow-wrap:anywhere}.hp-tool .actions-bottom{margin-bottom:12px}.hp-tool .hp-result:empty{display:none}

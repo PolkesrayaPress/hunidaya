@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: empty counts
+ok 1 - empty counts
+  ---
+  duration_ms: 3.192173
+  type: 'test'
+  ...
+# Subtest: separate program counts
+ok 2 - separate program counts
+  ---
+  duration_ms: 0.268334
+  type: 'test'
+  ...
+# Subtest: overlap counts once per profile
+ok 3 - overlap counts once per profile
+  ---
+  duration_ms: 0.163396
+  type: 'test'
+  ...
+# Subtest: zero reserve flag independent of status
+ok 4 - zero reserve flag independent of status
+  ---
+  duration_ms: 0.127592
+  type: 'test'
+  ...
+# Subtest: unknown values not zero or deficit
+ok 5 - unknown values not zero or deficit
+  ---
+  duration_ms: 0.116956
+  type: 'test'
+  ...
+# Subtest: missing result and invalid status
+ok 6 - missing result and invalid status
+  ---
+  duration_ms: 0.101413
+  type: 'test'
+  ...
+# Subtest: program filter
+ok 7 - program filter
+  ---
+  duration_ms: 1.022759
+  type: 'test'
+  ...
+# Subtest: action filter
+ok 8 - action filter
+  ---
+  duration_ms: 0.130767
+  type: 'test'
+  ...
+# Subtest: all and invalid filter
+ok 9 - all and invalid filter
+  ---
+  duration_ms: 0.311849
+  type: 'test'
+  ...
+# Subtest: immutable model
+ok 10 - immutable model
+  ---
+  duration_ms: 0.638812
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 107.237288

@@ -1,0 +1,13 @@
+/* Scoped mentor dashboard. Reuse approved theme tokens only. */
+#mentorRoot .mdash {border-top:3px solid var(--verm)}
+#mentorRoot .mdash h3,#mentorRoot .mdash h4 {margin:0 0 8px;color:var(--text)}
+#mentorRoot .mdash p {margin:8px 0 14px}
+#mentorRoot .mdash-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin:14px 0 20px}
+#mentorRoot .mdash-group {min-width:0;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+#mentorRoot .mdash-line,#mentorRoot .mdash-actions li {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+#mentorRoot .mdash-line:last-child,#mentorRoot .mdash-actions li:last-child {border-bottom:0}
+#mentorRoot .mdash-good {color:var(--good)} #mentorRoot .mdash-warn {color:var(--warn)} #mentorRoot .mdash-bad {color:var(--bad)} #mentorRoot .mdash-na {color:var(--muted)}
+#mentorRoot .mdash-actions {list-style:none;padding:0;margin:0 0 20px}
+#mentorRoot .mdash-filter {display:grid;gap:6px;margin-top:16px}
+#mentorRoot .mdash-filter select {width:100%;min-width:0;max-width:100%;white-space:normal;background-color:var(--input);color:var(--text);border-color:var(--input-border)}
+#mentorRoot tr[hidden] {display:none!important}

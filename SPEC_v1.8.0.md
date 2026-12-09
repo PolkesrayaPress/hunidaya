@@ -1,0 +1,8 @@
+# HUN-READY-01 | STANDARD | v1.8.0-alpha1
+Baseline beta1 SHA-256 9ed938342f45a152d1a5be08009b7ae3f4e015244264666ffbd07f1b5e63ad53. Framework v2.1-alpha1. Scope: new educational route, navigation entry, four tools, public guide and README, cache/version, docs/tests. No changes to engine, rules, existing data, palette, image, footer identity, five steps or production. Permitted runtime paths index.html, assets/ux.js, assets/readiness.js/css, sw.js. No persistence/export/network for new tools. Gates: baseline, AC, source diff, isolated functional and UI, domain source check, ZIP; integration and PWA runtime required for STABLE, currently not authorized to execute inherited source. 
+- AC01: route #persiapan from header/home/guide, legacy routes preserved, same design tokens, usable 360/390/1440 and both themes.
+- AC02: HomeCheck and DocCheck show 3 statuses, count each, reset independently; never certify house or credit. No PII input. Document list indicative and conditional items explicitly labeled.
+- AC03: CostCheck itemized initial and monthly amounts, unknown distinct from zero, reject invalid/negative/fractional/out-of-range amounts; totals only known amounts and incomplete labeled; no default rates or coupling to engine.
+- AC04: Quiz educational, explicit submit, score, explanations, unanswered distinct, reset, no claim of credit readiness.
+- AC05: source anchors from BP Tapera, BTN and ATR/BPN; expert domain review pending. No regulatory rule changes.
+- AC06: preserve existing engine and palette/photo/footer/data; new assets in precache; README, changelog, tests, install/rollback. ZIP CRC, hash, path integrity.

@@ -1,0 +1,9 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const {categories,bank,itemsFor,scoreQuiz,resetAnswers}=require('../assets/quiz.js');
+test('48 unique items, six categories of eight',()=>{assert.equal(bank.length,48);assert.equal(categories.length,6);assert.equal(new Set(bank.map(q=>q.id)).size,48);for(const c of categories)assert.equal(itemsFor(c).length,8)});
+test('valid answer key and explanation, balanced positions',()=>{for(const q of bank){assert.ok([0,1,2].includes(q.correct));assert.ok(q.explanation.length>10)};for(let i=0;i<3;i++)assert.equal(bank.filter(q=>q.correct===i).length,16)});
+test('empty category does not count wrong',()=>{const x=scoreQuiz('keuangan',{});assert.deepEqual([x.correct,x.answered,x.wrong,x.unanswered,x.total,x.percent],[0,0,0,8,8,0])});
+test('mixed answers, invalid and out of category excluded',()=>{const q=itemsFor('keuangan'),a={[q[0].id]:q[0].correct,[q[1].id]:(q[1].correct+1)%3,[q[2].id]:3,[q[3].id]:'1',[q[4].id]:null,q09:bank[8].correct};const x=scoreQuiz('keuangan',a);assert.deepEqual([x.correct,x.answered,x.wrong,x.unanswered,x.percent],[1,2,1,6,13])});
+test('perfect score per category and all',()=>{const a=Object.fromEntries(bank.map(q=>[q.id,q.correct]));for(const c of [...categories,'all']){const s=scoreQuiz(c,a);assert.equal(s.correct,s.total);assert.equal(s.percent,100);assert.equal(s.unanswered,0)}});
+test('all wrong',()=>{const a=Object.fromEntries(bank.map(q=>[q.id,(q.correct+1)%3]));const s=scoreQuiz('all',a);assert.deepEqual([s.correct,s.wrong,s.unanswered,s.percent],[0,48,0,0])});
+test('invalid category yields no score',()=>{const s=scoreQuiz('invalid',{});assert.equal(s.total,0);assert.equal(s.percent,null)});
+test('category reset does not mutate other answers or original',()=>{const a={q01:0,q09:1};assert.deepEqual(resetAnswers('keuangan',a),{q09:1});assert.deepEqual(a,{q01:0,q09:1});assert.deepEqual(resetAnswers('all',a),{})});
