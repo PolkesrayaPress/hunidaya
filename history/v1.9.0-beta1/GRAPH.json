@@ -1,0 +1,303 @@
+{
+  "project_id": "HUNIDAYA",
+  "baseline": "1.9.0-alpha3",
+  "candidate": "1.9.0-beta1",
+  "files": [
+    {
+      "path": "assets/Housing.webp",
+      "sha256": "ab7d8a93dbde43b359ba313ec53c425a3497567f739efdb10b5077d2f6cfc6f0"
+    },
+    {
+      "path": "assets/backup-crypto.js",
+      "sha256": "6d80e331b8d51de341fc06b2d78f81410506d32c7a84d76ca86ee993cbd24a3e"
+    },
+    {
+      "path": "assets/backup-ui.js",
+      "sha256": "1bd7f47fa1220cd170676c78c1ebd8a4d35f801aababcf8b051f8c61be2c2fe7"
+    },
+    {
+      "path": "assets/backup.css",
+      "sha256": "62bf9cff85879ebe5eb16105761a7f26144d5dcdb7804171a6a9218018a12db4"
+    },
+    {
+      "path": "assets/hero-fallback.svg",
+      "sha256": "fc7bad2aa4f9f92833d259da5cbc46a8d68175b35df709f2ee81c65891b698da"
+    },
+    {
+      "path": "assets/mentor-dashboard.css",
+      "sha256": "520a2b930cc1c5c6ac5ac83a27b742d644cc1c8a02c26fafba3e95bf8a59b377"
+    },
+    {
+      "path": "assets/mentor-dashboard.js",
+      "sha256": "2a82820e06a632e70667f5eaa9a84c4d0b1dbb88aac187f2db052e9dfe373ca1"
+    },
+    {
+      "path": "assets/mentor-guard.js",
+      "sha256": "ba242ce33243139f260c2b78e59b37d3afcadaff9bba35403a2f2b9c948e0dc2"
+    },
+    {
+      "path": "assets/planning.js",
+      "sha256": "573386076ed5be07f99cfb7bb10d71a512535d1291d79303ef5e6b43bd864ea2"
+    },
+    {
+      "path": "assets/quiz.js",
+      "sha256": "76d09b118e6f602c03fa17cfdc102f59c32bb5afe6afde0c638f2cd4a8ec88d2"
+    },
+    {
+      "path": "assets/readiness.css",
+      "sha256": "afd0cf0d6c79754273e643a27f1178586725d5974bc5660fce72634ad10caca4"
+    },
+    {
+      "path": "assets/readiness.js",
+      "sha256": "cf9ee550c7cbb9dcfddeb9aeabc1c46bccd95e20c383a13d27ec0b7246e71a77"
+    },
+    {
+      "path": "assets/reserve.js",
+      "sha256": "7ee581dcfa6f2695c50a7bf9630afa21ae1f53a81088fadfa075923875ab40e8"
+    },
+    {
+      "path": "assets/test-store.js",
+      "sha256": "37565bc6334bc19d21d5d53661dc3bd4437f17879e051db725ccb91b4b9b8936"
+    },
+    {
+      "path": "assets/ux.css",
+      "sha256": "88e642f461238e63f80cc86bd6fbc3efc7cb9b7c26759b0bd439d718b1e63e51"
+    },
+    {
+      "path": "assets/ux.js",
+      "sha256": "89809876da1b2f79beeae4b89ee421240e7ef9b38e5f6518b9d6dc364b4c1060"
+    },
+    {
+      "path": "backup.html",
+      "sha256": "c6c085cf408941f8cef0bb6c066c7880af252489956f6cb87a1311f779f50544"
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "sha256": "7892d5ce939f4b5b9494321e3648e506a229ec49dd564263861e0b6386467195"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "sha256": "a1d42f96d6c3f13d093ee68a52d53a26d83e4d2719ab49fa5d7eeccd365ccf96"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "sha256": "e8c6e968ab0c20ada0c162999ce01c62fe6a8af9f9ffecae5c8b01a8309c6296"
+    },
+    {
+      "path": "icons/maskable-512.png",
+      "sha256": "c050abecc6019ebe19fa2a825c1a3e0ca8d35c88086731a1318bd5515cfcfb2e"
+    },
+    {
+      "path": "index.html",
+      "sha256": "127e189789ec35291517a7cfc271dc1a54525783cf0ce9189516515c9eb79564"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sha256": "6a341e9ed30f81692ea1c3ee53ad36b877c20fcecb55826a757ac413ccce7568"
+    },
+    {
+      "path": "sw.js",
+      "sha256": "f5a69fd58811baef6829b95d6aceb162c661268a714418b6db89cfb944ea547d"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "index.html",
+      "label": "index.html",
+      "type": "file",
+      "path": "index.html"
+    },
+    {
+      "id": "backup.html",
+      "label": "backup.html",
+      "type": "file",
+      "path": "backup.html"
+    },
+    {
+      "id": "sw.js",
+      "label": "sw.js",
+      "type": "file",
+      "path": "sw.js"
+    },
+    {
+      "id": "assets/test-store.js",
+      "label": "assets/test-store.js",
+      "type": "file",
+      "path": "assets/test-store.js"
+    },
+    {
+      "id": "assets/ux.js",
+      "label": "assets/ux.js",
+      "type": "file",
+      "path": "assets/ux.js"
+    },
+    {
+      "id": "assets/mentor-guard.js",
+      "label": "assets/mentor-guard.js",
+      "type": "file",
+      "path": "assets/mentor-guard.js"
+    },
+    {
+      "id": "assets/mentor-dashboard.js",
+      "label": "assets/mentor-dashboard.js",
+      "type": "file",
+      "path": "assets/mentor-dashboard.js"
+    },
+    {
+      "id": "assets/backup-ui.js",
+      "label": "assets/backup-ui.js",
+      "type": "file",
+      "path": "assets/backup-ui.js"
+    },
+    {
+      "id": "assets/backup-crypto.js",
+      "label": "assets/backup-crypto.js",
+      "type": "file",
+      "path": "assets/backup-crypto.js"
+    },
+    {
+      "id": "assets/planning.js",
+      "label": "assets/planning.js",
+      "type": "file",
+      "path": "assets/planning.js"
+    },
+    {
+      "id": "manifest.webmanifest",
+      "label": "manifest.webmanifest",
+      "type": "file",
+      "path": "manifest.webmanifest"
+    }
+  ],
+  "edges": [
+    {
+      "from": "index.html",
+      "to": "assets/test-store.js",
+      "kind": "script import",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 506,
+      "evidence": "<script src=\"assets/test-store.js\">"
+    },
+    {
+      "from": "index.html",
+      "to": "assets/test-store.js",
+      "kind": "create store",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 3012,
+      "evidence": "HuniTestStore.create("
+    },
+    {
+      "from": "index.html",
+      "to": "index.html",
+      "kind": "test bar calls shared transition",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 3425,
+      "evidence": "window.JC_TEST.toPost()"
+    },
+    {
+      "from": "assets/ux.js",
+      "to": "index.html",
+      "kind": "reads JC_TEST pending",
+      "confidence": "EXTRACTED",
+      "path": "assets/ux.js",
+      "line": 14,
+      "evidence": "window.JC_TEST?.mem?.pending"
+    },
+    {
+      "from": "index.html",
+      "to": "assets/mentor-guard.js",
+      "kind": "create guard",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 3340,
+      "evidence": "HuniMentorGuard.create("
+    },
+    {
+      "from": "index.html",
+      "to": "assets/mentor-dashboard.js",
+      "kind": "mount dashboard",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 3386,
+      "evidence": "HuniMentorDashboard.mount("
+    },
+    {
+      "from": "index.html",
+      "to": "assets/planning.js",
+      "kind": "reset planning",
+      "confidence": "EXTRACTED",
+      "path": "index.html",
+      "line": 614,
+      "evidence": "HuniPlanning.reset()"
+    },
+    {
+      "from": "backup.html",
+      "to": "assets/backup-crypto.js",
+      "kind": "script import",
+      "confidence": "EXTRACTED",
+      "path": "backup.html",
+      "line": 2,
+      "evidence": "src=\"assets/backup-crypto.js\""
+    },
+    {
+      "from": "backup.html",
+      "to": "assets/backup-ui.js",
+      "kind": "script import",
+      "confidence": "EXTRACTED",
+      "path": "backup.html",
+      "line": 2,
+      "evidence": "src=\"assets/backup-ui.js\""
+    },
+    {
+      "from": "assets/backup-ui.js",
+      "to": "assets/backup-crypto.js",
+      "kind": "create codec",
+      "confidence": "EXTRACTED",
+      "path": "assets/backup-ui.js",
+      "line": 4,
+      "evidence": "window.HuniBackupCodec"
+    },
+    {
+      "from": "sw.js",
+      "to": "index.html",
+      "kind": "canonical cached shell",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 26,
+      "evidence": "installed(INDEX)"
+    },
+    {
+      "from": "sw.js",
+      "to": "backup.html",
+      "kind": "canonical cached backup",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 27,
+      "evidence": "installed(BACKUP)"
+    },
+    {
+      "from": "sw.js",
+      "to": "assets/test-store.js",
+      "kind": "precache",
+      "confidence": "EXTRACTED",
+      "path": "sw.js",
+      "line": 5,
+      "evidence": "./assets/test-store.js"
+    },
+    {
+      "from": "manifest.webmanifest",
+      "to": "index.html",
+      "kind": "start_url",
+      "confidence": "EXTRACTED",
+      "path": "manifest.webmanifest",
+      "line": 6,
+      "evidence": "\"start_url\""
+    }
+  ],
+  "gaps": [
+    "Scoped source review only; dynamic wrappers, all callers, CSS computed styles and runtime integration not exhaustively analyzed.",
+    "24 runtime files inventoried; 11 scoped files examined at relevant paths; 13 others compared by hash or references only."
+  ]
+}
