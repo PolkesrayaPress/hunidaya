@@ -1,9 +1,9 @@
 {
   "project_id": "HUNIDAYA",
-  "candidate": "2.0.0-RC1",
-  "baseline_sha256": "abaeb24abb7a049213f9512b17659db77d2869cec9777ec7c4740a544b6f9437",
+  "candidate": "2.0.0-RC2",
+  "baseline_sha256": "32945eac3a8ffb10918d58d663987bacee22fc58bfc85095837c9b29de21de20",
   "status": "CANDIDATE",
-  "runtime_digest": "42b249ce20eaa6db7b1ead8b6fc2cb843a025e79be63a069fdff782da881b96d",
+  "runtime_digest": "05a9ca0080083cf70e79fd7c8d572c927ee7c497234390f664a7f73f05b1a11d",
   "runtime_digest_method": "SHA256 canonical runtime_files JSON sorted keys compact",
   "runtime_files": {
     "assets/Housing.webp": {
@@ -79,7 +79,7 @@
       "bytes": 3496
     },
     "backup.html": {
-      "sha256": "8124bb0a3af00215c52d5620faeb2d76fc8b19f141fd22eafb5c44ea494938c0",
+      "sha256": "7d307599236b4d0949223be46ccf81f1fb76da49705733515d1622aa04d1afb7",
       "bytes": 4547
     },
     "icons/apple-touch-icon.png": {
@@ -99,30 +99,32 @@
       "bytes": 3412
     },
     "index.html": {
-      "sha256": "cee42cec700578cc2d643cdb0a878e37e914e00583bb64a0ab3fdcfb72e78e4c",
-      "bytes": 351383
+      "sha256": "6e84c711872d197ff92b5c4b1ce9efdf3975d574e8571d14025837b21e6e16ae",
+      "bytes": 352813
     },
     "manifest.webmanifest": {
       "sha256": "6a341e9ed30f81692ea1c3ee53ad36b877c20fcecb55826a757ac413ccce7568",
       "bytes": 875
     },
     "sw.js": {
-      "sha256": "ebe82a1d14f0f81e1dc8f239d2361f50793f89b6aba97075d1eac4ffb8ed5264",
+      "sha256": "a4ef684881d3173c2396ad8d80a0e657543ad073484699717cbd94a86d242e10",
       "bytes": 5150
     }
   },
   "evidence_files": {
-    "README.md": "ac269ba5f57c6a920fea79dd3af19b4f42682f0f90acbf67a8eac31c07bcbc13",
-    "CHANGELOG.md": "fcd55e930d600941b39a67d44f9520b4facbc1b9de146f38c423aeaf4909edf9",
-    "PANDUAN-UPLOAD.md": "3d97497a0f86bbbff0da554179b793bc97a6edf8f25f49b74adcbfc1188a4f8e",
-    "TEST_REPORT.md": "83e12f0a13f45b5dd2655136391117cda2cbef153cab068d43d0d3be657d7009",
-    "ROLLBACK.md": "4ab17b34a5f9d76878df1c90998dfa3f08f4b7de45ac28c3cfa3f97192526bba",
-    "SECURITY_REVIEW.md": "c09429d2ed81d72be7a499c4471eef0c55828a8cb4f66594c4da238314827ea3",
-    "SCOPE_DIFF.md": "10d0ff948658031474c94836b705f9de742eb3fcccb4194fc02d354996978be6",
-    "UAT_INTEGRATION.md": "bed3265dc4ab562856144ea5ead9aa3ae43b6a4c6ae7857f9ba76925fdba0f92",
-    "SOP_PILOT.md": "2eaf2a14cf85aa101a7def7feedd60093110d657cd31bfb84cf55013ae8a0c70",
-    "FORM_EVALUASI_PILOT.md": "a34097276ec009ae11e64729f395d61e13d3b2539557f56607b40864e4f5a103",
-    "SPEC_v2.0.0-RC1.md": "9b769aa9e4923b6c73b38cfad157271335267456249d7738437462536ea2d3aa",
-    "tests/V2_RC1_TEST_TRACE.json": "61581914b66fe669d470e803eaec9ff7eb3842cda1e42e76327bf7f58ef9a151"
+    "README.md": "e884f206422aad78f7f6619ac971e49353323395cea1a1e06bdb9dda81892078",
+    "CHANGELOG.md": "7018abbc138471e09075fa69cd019f7e6a1a66e31c8ac69a19442290995be096",
+    "SOP_PILOT.md": "65a43b8e732a27a67ab0d377ac5a9c3e97d3a3acd7d195fe58afdd19625397fe",
+    "FORM_EVALUASI_PILOT.md": "62b74d1ece0b62b0bd08140649479a7b48f733e5eff52c73ed619b4e0050cd54",
+    "SECURITY_REVIEW.md": "cf09f101afd546dc70caf84acaa82faeb8217fa0c1f2cec6c6c6baabcceadc3a",
+    "UAT_INTEGRATION.md": "59a1eb42f1480369af1a86e94b4ed3fb4dbe4b466d88862f4c0c76835216a8c4",
+    "ROLLBACK.md": "aef205c148b48a0d1e9af2c46e6764d0e71e6181330f3393134d096c917f000e",
+    "PANDUAN-UPLOAD.md": "80682ac2cb4c2edbc903f872abc0314e35a304e16fd1ac278df5316bf6cb71b4",
+    "TEST_REPORT.md": "8bfbfde7841bbd9fd746613d2ac3c12829b037185e1e389c95052ee18524659d",
+    "SCOPE_DIFF.md": "acbed1ca30c94141c8752c639a134f15d801557124a19b9275f11ea3230aecc6",
+    "SPEC_v2.0.0-RC2.md": "50dd290edab6882ea861a1baece8dd3bb0013481805e668cdd0f979d24d4a9b7",
+    "tests/V2_RC2_GUARDS.test.cjs": "62011310695541f045db26319997c60ba3748b9f67c51e7d27d54bf9c8b9c6cd",
+    "tests/V2_RC2_GUARDS_EXTRACT.js": "cfb7a7954f73d5e1356ba2fa93f6f3e1ccedc37bca6bcc3b57968f452e3fc0a0",
+    "tests/V2_RC2_GUARD_RESULTS.txt": "61a22da2779eb6046903602719e271f6a73b639f9321ca4fad67c9fee26e5de2"
   }
 }

@@ -2,17 +2,19 @@
 
 <h1 align="center">HUNIDAYA</h1>
 <p align="center"><strong>Pahami kemampuanmu, rencanakan rumahmu.</strong><br>Asisten kesiapan pembiayaan rumah bagi pekerja berpenghasilan tidak tetap</p>
-<p align="center"><img alt="Versi" src="https://img.shields.io/badge/versi-2.0.0--RC1-FF4C2B"> <img alt="Status" src="https://img.shields.io/badge/status-CANDIDATE-orange"> <img alt="Platform" src="https://img.shields.io/badge/platform-PWA-080F1B"> <img alt="Bahasa" src="https://img.shields.io/badge/bahasa-Indonesia-329DD2"></p>
+<p align="center"><img alt="Versi" src="https://img.shields.io/badge/versi-2.0.0--RC2-FF4C2B"> <img alt="Status" src="https://img.shields.io/badge/status-CANDIDATE-orange"> <img alt="Platform" src="https://img.shields.io/badge/platform-PWA-080F1B"> <img alt="Bahasa" src="https://img.shields.io/badge/bahasa-Indonesia-329DD2"></p>
 <p align="center"><a href="https://polkesrayapress.github.io/hunidaya/">Buka HUNIDAYA</a> · <a href="https://polkesrayapress.github.io/hunidaya/#panduan">Panduan</a> · <a href="https://polkesrayapress.github.io/hunidaya/#keamanan">Keamanan</a> · <a href="CHANGELOG.md">Riwayat versi</a></p>
 
 ![Lingkungan perumahan dengan pepohonan](assets/Housing.webp)
 
 *Foto ilustrasi: [Housing.jpg](https://commons.wikimedia.org/wiki/File:Housing.jpg) oleh Awtux, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Versi WebP dari unggahan (ukuran dan format berbeda dari JPEG asli), tanpa pengeditan tambahan pada batch ini. Hero aplikasi menggunakan pemotongan visual. Bukan foto penawaran rumah subsidi. Lihat [PHOTO_LICENSE.md](PHOTO_LICENSE.md).*
 
-> **Status:** v2.0.0-RC1 Institutional Edition CANDIDATE. Prototipe independen, bukan layanan resmi BTN, BP Tapera atau lembaga kredit. Bukan persetujuan kredit maupun nasihat keuangan personal. Pemilik melaporkan RC2 terpasang dan berjalan lancar (USER_REPORTED_PASS); runtime kandidat belum diverifikasi. Gunakan data sintetis sampai gate wajib terpenuhi.
+> **Status:** v2.0.0-RC2 Institutional Privacy & Pilot Readiness CANDIDATE. Prototipe independen, bukan layanan resmi BTN, BP Tapera atau lembaga kredit. Bukan persetujuan kredit maupun nasihat keuangan personal. Pemilik sebelumnya melaporkan v1.9.0-RC2 terpasang dan berjalan lancar (USER_REPORTED_PASS historis); runtime v2.0.0-RC2 belum diverifikasi. Gunakan data sintetis sampai gate wajib terpenuhi.
 
-**Pembaruan v2.0:** Panduan komunitas dan lembaga, checklist kesiapan di menu Panduan, [SOP pilot](SOP_PILOT.md) dan [form evaluasi agregat](FORM_EVALUASI_PILOT.md). FULL WebUpload 42 file dalam tiga bagian; UPDATE dari RC2 lengkap sesuai [PANDUAN-UPLOAD.md](PANDUAN-UPLOAD.md). SHA-256 aset PWA tetap diperiksa. Tidak ada perubahan mesin finansial, palet, skema data, atau akses.
+**Pembaruan v2.0:** Panduan komunitas dan lembaga, checklist kesiapan di menu Panduan, [SOP pilot](SOP_PILOT.md) dan [form evaluasi agregat](FORM_EVALUASI_PILOT.md). FULL WebUpload 42 file dalam tiga bagian; UPDATE dari v2.0.0-RC1 lengkap sesuai [PANDUAN-UPLOAD.md](PANDUAN-UPLOAD.md). SHA-256 aset PWA tetap diperiksa. Tidak ada perubahan mesin finansial, palet, skema data, atau akses.
 
+
+**Pembaruan RC2:** perlindungan ekspor hasil uji dan bantuan suara. Tidak mengubah format laporan, data tersimpan atau rumus. Gunakan data sintetis hingga gerbang pilot selesai.
 
 ## Daftar isi
 
@@ -98,7 +100,7 @@ Buka Simulasi > Alat tambahan > Mode pendamping. Ringkasan dihitung dari profil 
 
 **Versi 1.9.0-alpha1:** gunakan satu tab saat mendampingi. Jika penyimpanan berubah di tab lain, daftar lama tidak lagi ditampilkan dan tindakan simpan, buka, hapus serta ekspor ditahan. Muat ulang setelah menyelesaikan isian yang masih diperlukan. Web Locks mengoordinasikan penulisan antar-tab yang memakai versi ini jika browser mendukungnya; jika tidak, pemeriksaan snapshot tetap dipakai tetapi tidak menjamin penulisan serentak. Tidak ada perubahan kunci atau schema data, enkripsi, akun, riwayat anggota atau pengumpulan baru. Uji dengan data sintetis sebelum pilot.
 
-Jelaskan tujuan, data yang disimpan, dan siapa yang dapat mengakses perangkat sebelum meminta izin. Gunakan kode anggota, bukan identitas lengkap. Simpan, buka kembali, atau hapus profil melalui Mode pendamping. Kode yang sudah terpakai membutuhkan konfirmasi sebelum penggantian. Persetujuan ekspor diminta tersendiri. Uji pengguna berisi lima pertanyaan sebelum dan sesudah, penilaian kemudahan serta isian singkat. Data mentah evaluasi bukan materi publik dan tidak perlu diunggah ke repositori. Gunakan kode dan data sintetis dalam pengujian teknis.
+Jelaskan tujuan, data yang disimpan, dan siapa yang dapat mengakses perangkat sebelum meminta izin. Gunakan kode anggota, bukan identitas lengkap. Simpan, buka kembali, atau hapus profil melalui Mode pendamping. Kode yang sudah terpakai membutuhkan konfirmasi sebelum penggantian. Persetujuan ekspor diminta tersendiri. Ekspor CSV/JSON Uji pengguna meminta persetujuan setiap kali, dengan pemeriksaan snapshot sebelum dan sesudah dialog. File memuat kode dan komentar, tidak otomatis terenkripsi. Uji pengguna berisi lima pertanyaan sebelum dan sesudah, penilaian kemudahan serta isian singkat. Data mentah evaluasi bukan materi publik dan tidak perlu diunggah ke repositori. Gunakan kode dan data sintetis dalam pengujian teknis.
 
 ## 5. Metode dan keterbatasan
 
@@ -169,7 +171,7 @@ Isian utama berada dalam memori selama sesi dan tidak dijanjikan bertahan setela
 
 Perhitungan berlangsung dalam browser. Data profil berkode dan jawaban uji yang disimpan masih dapat bersifat pribadi. Tidak ada enkripsi khusus aplikasi atau login yang melindungi localStorage. Jangan gunakan perangkat bersama untuk data nyata; gunakan kunci layar, persetujuan, minimisasi data, dan hapus profil/hasil uji serta berkas unduhan saat tidak dibutuhkan.
 
-Foto hero dilayani dari paket yang sama, bukan hotlink Wikimedia. Font Google masih dapat menerima permintaan eksternal; penyedia hosting/font dapat memperoleh informasi teknis jaringan. Tautan atribusi atau referensi mengarah keluar jika dibuka. Fitur suara bergantung pada layanan perangkat dan dapat menggunakan jaringan. Ekspor, clipboard, kalender, QR, cetak dan berbagi melibatkan aplikasi lain; hasil berada di luar kendali HUNIDAYA setelah dibagikan. Jangan menyertakan NIK, rekening, kata sandi atau slip gaji. Tidak ada kemampuan penghapusan data jarak jauh.
+Foto hero dilayani dari paket yang sama, bukan hotlink Wikimedia. Font Google masih dapat menerima permintaan eksternal; penyedia hosting/font dapat memperoleh informasi teknis jaringan. Tautan atribusi atau referensi mengarah keluar jika dibuka. Fitur suara mengutamakan suara Indonesia yang dilaporkan lokal; suara yang tidak dipastikan lokal meminta persetujuan setiap kali dan dapat menggunakan jaringan. Penanda lokal bukan jaminan mutlak. Ekspor, clipboard, kalender, QR, cetak dan berbagi melibatkan aplikasi lain; hasil berada di luar kendali HUNIDAYA setelah dibagikan. Jangan menyertakan NIK, rekening, kata sandi atau slip gaji. Tidak ada kemampuan penghapusan data jarak jauh.
 
 Hardening existing mencakup isolasi cache per scope, penghindaran tabrakan kode profil, persetujuan ekspor dan penanganan gagal simpan pendamping. Risiko perangkat bersama, konflik dengan tab lama atau browser tanpa Web Locks, fitur suara serta modul uji pengguna masih memerlukan pengujian lebih lanjut. Penguncian antar-tab belum diverifikasi melalui browser nyata. Tidak ada klaim kepatuhan hukum atau audit independen. Baca [halaman keamanan](https://polkesrayapress.github.io/hunidaya/#keamanan).
 
@@ -275,7 +277,7 @@ Seluruh berkas runtime di atas harus diterbitkan bersamaan. WebUpload hanya memu
 Lihat [UAT_INTEGRATION.md](UAT_INTEGRATION.md) untuk langkah pengujian end-to-end dan [SECURITY_REVIEW.md](SECURITY_REVIEW.md) untuk risiko tersisa.
 
 
-**Untuk hasil kandidat 2.0.0-RC1, baca [TEST_REPORT.md](TEST_REPORT.md).** Angka dan catatan versi sebelumnya adalah historis, bukan kelulusan kandidat ini.
+**Untuk hasil kandidat 2.0.0-RC2, baca [TEST_REPORT.md](TEST_REPORT.md).** Angka dan catatan versi sebelumnya adalah historis, bukan kelulusan kandidat ini.
 
 Kandidat RC1 sebelumnya memakai POLKESRAYA AI ENGINEERING v2.1-alpha1 dengan scope koreksi jarak ikon dan teks, penghapusan kalimat teknis pada hero, serta distribusi per folder. Pengujian integrasi penuh belum dijalankan. Tidak ada penambahan fitur bisnis, perubahan skema data, kuis, mesin klasifikasi finansial atau palet dasar. Mesin hitung, parameter regulasi, fitur, kunci penyimpanan dan ikon dipertahankan. [TEST_REPORT.md](TEST_REPORT.md) memuat bukti aktual kandidat ini. [RELEASE_MANIFEST.json](RELEASE_MANIFEST.json) memuat hash file runtime. PASS dari versi lama adalah bukti historis, bukan kelulusan kandidat ini.
 
@@ -301,7 +303,7 @@ Slide 4 melaporkan uji awal enam pengguna dengan data sendiri, skor pemahaman pe
 
 Untuk pembaruan, pertahankan salinan rilis lama, unggah aset secara konsisten, dan naikkan versi cache saat runtime berubah. Tutup semua tab/jendela PWA lama agar worker baru dapat aktif sesuai siklus browser. Jangan menghapus seluruh Cache Storage atau localStorage origin bersama. Data pendamping dan uji perlu dicadangkan hanya dengan izin yang sah dan perlindungan file.
 
-Bila kandidat gagal, kembalikan seluruh runtime v1.9.0-RC2 yang tepat (atau baseline yang benar-benar terpasang sebelum upgrade), tutup tab lama dan verifikasi pembaruan serta data dengan fixture sintetis. Jangan kembali ke worker v1.6.2 yang memiliki risiko penghapusan cache lintas aplikasi. Lihat [ROLLBACK.md](ROLLBACK.md).
+Bila kandidat gagal, kembalikan seluruh runtime v2.0.0-RC1 yang tepat (atau baseline yang benar-benar terpasang sebelum upgrade), tutup tab lama dan verifikasi pembaruan serta data dengan fixture sintetis. Jangan kembali ke worker v1.6.2 yang memiliki risiko penghapusan cache lintas aplikasi. Lihat [ROLLBACK.md](ROLLBACK.md).
 
 ## 13. FAQ dan bantuan
 
@@ -343,7 +345,8 @@ Untuk pelaksanaan latihan komunitas, baca [SOP pilot](SOP_PILOT.md) dan [form ev
 | 1.9.0-alpha1 | Community & Mentoring: pemeriksaan konflik tab | CANDIDATE (historis) |
 | 1.8.0-alpha2 | Quiz & Literacy Expansion: 48 soal, 6 kategori | CANDIDATE (historis) |
 | 1.9 | Pendamping, privasi, evaluasi | Usulan |
-| 2.0.0-RC1 | Institutional Edition: panduan, checklist, SOP dan evaluasi agregat | CANDIDATE |
+| 2.0.0-RC1 | Institutional Edition: panduan, checklist, SOP dan evaluasi agregat | CANDIDATE (historis) |
+| 2.0.0-RC2 | Persetujuan ekspor Uji pengguna, pemilihan suara lokal dan peringatan layanan luar | CANDIDATE |
 | 2.0 STABLE | Setelah gate wajib terpenuhi | Belum |
 
 Perubahan formula, data sensitif, arsitektur, atau deployment membutuhkan keputusan pemilik sesuai risiko. Pertahankan prinsip tanpa backend wajib, desain existing, validasi domain dan bukti aktual per versi. Rilis STABLE menunggu pengujian wajib dan penyelesaian temuan Critical/High; tidak ada klaim kelulusan karena sekadar sintaks valid.

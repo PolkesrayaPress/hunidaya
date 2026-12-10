@@ -1,7 +1,7 @@
-/* HUNIDAYA v2.0.0-RC1: verify release bytes before installing. */
+/* HUNIDAYA v2.0.0-RC2: verify release bytes before installing. */
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = 'hunidaya-shell:' + SCOPE.href + ':';
-const CACHE = PREFIX + '2.0.0-RC1';
+const CACHE = PREFIX + '2.0.0-RC2';
 const EXPECTED = {
   "assets/Housing.webp": "ab7d8a93dbde43b359ba313ec53c425a3497567f739efdb10b5077d2f6cfc6f0",
   "assets/action-icons.js": "22a2ccafebba6f29d2ec64866d73f27171c2949e9fa05c9b9ca3fe0e74c4aa80",
@@ -21,12 +21,12 @@ const EXPECTED = {
   "assets/test-store.js": "37565bc6334bc19d21d5d53661dc3bd4437f17879e051db725ccb91b4b9b8936",
   "assets/ux.css": "88e642f461238e63f80cc86bd6fbc3efc7cb9b7c26759b0bd439d718b1e63e51",
   "assets/ux.js": "89809876da1b2f79beeae4b89ee421240e7ef9b38e5f6518b9d6dc364b4c1060",
-  "backup.html": "8124bb0a3af00215c52d5620faeb2d76fc8b19f141fd22eafb5c44ea494938c0",
+  "backup.html": "7d307599236b4d0949223be46ccf81f1fb76da49705733515d1622aa04d1afb7",
   "icons/apple-touch-icon.png": "7892d5ce939f4b5b9494321e3648e506a229ec49dd564263861e0b6386467195",
   "icons/icon-192.png": "a1d42f96d6c3f13d093ee68a52d53a26d83e4d2719ab49fa5d7eeccd365ccf96",
   "icons/icon-512.png": "e8c6e968ab0c20ada0c162999ce01c62fe6a8af9f9ffecae5c8b01a8309c6296",
   "icons/maskable-512.png": "c050abecc6019ebe19fa2a825c1a3e0ca8d35c88086731a1318bd5515cfcfb2e",
-  "index.html": "cee42cec700578cc2d643cdb0a878e37e914e00583bb64a0ab3fdcfb72e78e4c",
+  "index.html": "6e84c711872d197ff92b5c4b1ce9efdf3975d574e8571d14025837b21e6e16ae",
   "manifest.webmanifest": "6a341e9ed30f81692ea1c3ee53ad36b877c20fcecb55826a757ac413ccce7568"
 };
 const FILES = new Map(Object.entries(EXPECTED).map(([path, hash]) => [new URL(path, SCOPE).href, hash]));

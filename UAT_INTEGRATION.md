@@ -1,3 +1,9 @@
+# v2.0.0-RC2 | UAT wajib tambahan (NOT_RUN)
+Gunakan staging HTTPS terisolasi dan data sintetis. Seluruh UAT01–24 historis tetap wajib; untuk semua langkah upgrade gunakan v2.0.0-RC1 sebagai baseline dan v2.0.0-RC2 sebagai kandidat.
+- UAT25: simpan satu sesi sintetis. Klik unduh CSV lalu batalkan; tidak ada file. Klik ulang, setujui, verifikasi format. Ulangi JSON. Setiap klik memerlukan dialog baru. Pada tab lain ubah penyimpanan saat dialog terbuka; verifikasi stale tidak mengunduh. Jangan mengubah data nyata.
+- UAT26: dengan suara Indonesia lokal dan nonlokal, pastikan lokal dipilih. Bila tidak ada lokal, batalkan dialog dan pastikan tidak ada utterance. Uji persetujuan dengan contoh saja. Bila tidak tersedia suara Indonesia, pesan lama tetap tampil. Uji tombol berhenti. Flag localService bukan jaminan privasi.
+- UAT27: upgrade dari RC1, periksa 25 hash, worker aktif dan offline; uji rollback RC1 tanpa menghapus data lokal. Review domain, keamanan dan otorisasi pilot.
+
 # v2.0.0-RC1 | UAT wajib (NOT_RUN)
 - UAT21: Buka Panduan, buka/tutup empat panel komunitas melalui keyboard/touch, centang delapan item, periksa label, kedua tema, mobile dan fokus; pastikan tidak terjadi submit atau perubahan penyimpanan aplikasi.
 - UAT22: Latihan sintetis menggunakan SOP, cek rekap template tanpa identitas dan rujukan keamanan; jangan gunakan data nyata sebelum gate.

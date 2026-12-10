@@ -1,3 +1,9 @@
+# v2.0.0-RC2 | Institutional Privacy & Pilot Readiness (CANDIDATE)
+- Konfirmasi setiap ekspor CSV/JSON Uji pengguna; snapshot diperiksa sebelum dan sesudah dialog.
+- Suara Indonesia lokal diprioritaskan; konfirmasi sebelum suara yang tidak dipastikan lokal.
+- Format data, rumus, palet, ikon, navigasi dan 23 berkas runtime lain tetap.
+- Verifikasi unit guard terisolasi, sintaks, hash dan paket; browser/PWA/domain belum diverifikasi.
+
 # v2.0.0-RC1 | Institutional Edition Candidate
 - Panduan komunitas/lembaga dan delapan butir checklist native di Panduan.
 - SOP pilot dan template evaluasi agregat tanpa identitas.

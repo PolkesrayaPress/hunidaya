@@ -1,43 +1,55 @@
-# 2.0.0-RC1 | Evidence
-36 PASS on focused archive/HTML/diff/hash/syntax checks. No browser, PWA lifecycle, actual user data, independent security or domain review. RED01 baseline lacks checklist (expected). See developer tests/V2_RC1_TEST_TRACE.json. Distribution reconstruction is checked separately after packaging.
+# HUNIDAYA v2.0.0-RC2 | TEST_REPORT
+CANDIDATE. Baseline 32945eac3a8ffb10918d58d663987bacee22fc58bfc85095837c9b29de21de20; runtime digest 05a9ca0080083cf70e79fd7c8d572c927ee7c497234390f664a7f73f05b1a11d.
 
-| ID | Method | Status |
+46 executed assertions before packaging: 14 isolated helper unit tests, 32 structure/diff/syntax assertions. No legacy runtime scripts executed. No browser, PWA lifecycle, domain reviewer or independent security tests. See Developer tests/V2_RC2_TEST_TRACE.json (post-package evidence distributed separately).
+
+| ID | Status | Criterion |
 |---|---|---|
-| B01 | baseline SHA256 and CRC | PASS |
-| B02 | all 26 baseline runtime hashes match | PASS |
-| U01 | section inserted within existing guide | PASS |
-| U02 | four native disclosure panels | PASS |
-| U03 | eight checkbox labels associated, no duplicate IDs | PASS |
-| U04 | no form/JS/name or event handlers in inserted section | PASS |
-| U05 | route links match existing views | PASS |
-| R01 | index reverse diff exact | PASS |
-| R02 | backup reverse diff exact | PASS |
-| R03 | 23 unchanged runtime byte comparisons | PASS |
-| R04 | SW logic exact outside hashes/version | PASS |
-| R05 | 25 expected asset hashes exact | PASS |
-| D01 | README references new documents and version | PASS |
-| L14 | node --check assets/action-icons.js | PASS |
-| L15 | node --check assets/backup-crypto.js | PASS |
-| L16 | node --check assets/backup-ui.js | PASS |
-| L17 | node --check assets/mentor-dashboard.js | PASS |
-| L18 | node --check assets/mentor-guard.js | PASS |
-| L19 | node --check assets/planning.js | PASS |
-| L20 | node --check assets/quiz.js | PASS |
-| L21 | node --check assets/readiness.js | PASS |
-| L22 | node --check assets/reserve.js | PASS |
-| L23 | node --check assets/test-store.js | PASS |
-| L24 | node --check assets/ux.js | PASS |
-| L25 | node --check sw.js | PASS |
-| L26 | node --check index.html inline 6 | PASS |
-| L27 | node --check index.html inline 7 | PASS |
-| L28 | node --check index.html inline 8 | PASS |
-| L29 | node --check index.html inline 9 | PASS |
-| L30 | node --check index.html inline 10 | PASS |
-| L31 | node --check index.html inline 11 | PASS |
-| L32 | node --check index.html inline 12 | PASS |
-| L33 | node --check index.html inline 13 | PASS |
-| L34 | node --check index.html inline 17 | PASS |
-| D02 | all public paths present | PASS |
-| D03 | batches under 90 files | PASS |
+| B01 | PASS | baseline hash and CRC exact |
+| B02 | PASS | 26 baseline hashes match |
+| D01 | PASS | only 3 intended runtime paths differ |
+| D02 | PASS | inline CSS equal |
+| D03 | PASS | all static IDs unchanged |
+| D04 | PASS | backup version only |
+| D05 | PASS | no SW logic change beyond version and table |
+| D06 | PASS | 25 SW hashes match exact file bytes |
+| D07 | PASS | both export handlers guarded before download |
+| D08 | PASS | guard before constructing utterance |
+| D09 | PASS | extracted helper identical to candidate |
+| U01 | PASS | ready and confirmed |
+| U02 | PASS | cancel does not export |
+| U03 | PASS | stale before consent |
+| U04 | PASS | unreadable before consent |
+| U05 | PASS | stale after consent |
+| U06 | PASS | each export requests confirmation |
+| U07 | PASS | prefer local Indonesian voice even if remote listed first |
+| U08 | PASS | remote Indonesian voice fallback |
+| U09 | PASS | missing Indonesian voice |
+| U10 | PASS | local voice needs no additional confirmation |
+| U11 | PASS | remote declined |
+| U12 | PASS | remote accepted |
+| U13 | PASS | unknown localService requires confirmation |
+| U14 | PASS | no voice blocks action |
+| JS-assets/action-icons.js | PASS | syntax valid |
+| JS-assets/backup-crypto.js | PASS | syntax valid |
+| JS-assets/backup-ui.js | PASS | syntax valid |
+| JS-assets/mentor-dashboard.js | PASS | syntax valid |
+| JS-assets/mentor-guard.js | PASS | syntax valid |
+| JS-assets/planning.js | PASS | syntax valid |
+| JS-assets/quiz.js | PASS | syntax valid |
+| JS-assets/readiness.js | PASS | syntax valid |
+| JS-assets/reserve.js | PASS | syntax valid |
+| JS-assets/test-store.js | PASS | syntax valid |
+| JS-assets/ux.js | PASS | syntax valid |
+| JS-sw.js | PASS | syntax valid |
+| JS-index.html-5 | PASS | syntax valid |
+| JS-index.html-6 | PASS | syntax valid |
+| JS-index.html-7 | PASS | syntax valid |
+| JS-index.html-8 | PASS | syntax valid |
+| JS-index.html-9 | PASS | syntax valid |
+| JS-index.html-10 | PASS | syntax valid |
+| JS-index.html-11 | PASS | syntax valid |
+| JS-index.html-12 | PASS | syntax valid |
+| JS-index.html-16 | PASS | syntax valid |
 
-RC2 owner report: USER_REPORTED_PASS, not evidence for candidate. All UAT and expert review NOT_RUN.
+NOT_RUN: full browser integration, actual export/voice dialog, actual PWA install/upgrade/offline, multi-tab, domain/security reviews and institution approval. RED not run before patch; prior RC1 source lacks export consent and local voice prioritization (STATIC).

@@ -1,3 +1,8 @@
+# v2.0.0-RC2 | Review terfokus (STATIC + uji unit guard)
+- Uji pengguna: kedua jalur unduh meminta persetujuan per tindakan; snapshot diperiksa sebelum/sesudah. Pembatalan dan stale menahan tindakan. Ini tidak mengesahkan izin, mencegah seluruh race, atau mengenkripsi file.
+- Suara: prioritas localService===true untuk bahasa Indonesia; jika tidak lokal atau tidak diketahui, persetujuan tambahan sebelum membentuk utterance. Flag browser bukan bukti bahwa OS tidak mengirim data. Tidak ada layanan baru.
+- Data nyata tidak digunakan. Enkripsi localStorage, konkurensi atomik Uji pengguna, risiko perangkat bersama, audit ahli dan validasi domain tetap terbuka. Tidak ada audit independen; UI/lifecycle browser NOT_RUN.
+
 # v2.0.0-RC1 | STATIC scope review
 Penambahan hanya HTML edukasi dan checkbox tanpa form, name, handler atau penyimpanan. Tidak ada pengumpulan data atau izin tambahan. Risiko RC2 tetap berlaku: localStorage belum dienkripsi, ekspor uji, TTS, konkurensi dan validasi domain. Jangan gunakan data nyata untuk pilot sebelum gate terpenuhi. Tidak ada audit independen.
 

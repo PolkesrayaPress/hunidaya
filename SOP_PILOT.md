@@ -1,8 +1,8 @@
-# HUNIDAYA v2.0.0-RC1 | SOP uji coba komunitas dan institusi
+# HUNIDAYA v2.0.0-RC2 | SOP uji coba komunitas dan institusi
 Status CANDIDATE. Panduan operasional usulan, belum disahkan institusi. Tidak ada kemitraan resmi yang diklaim. Kegiatan saat ini dibatasi pada data sintetis; penggunaan data nyata menunggu otorisasi, validasi domain, keamanan dan kebijakan data yang sesuai.
 
 ## 1. Tujuan dan batas
-Membantu calon pembeli rumah memahami arus kas, risiko cicilan, dokumen, biaya serta cara mencari informasi resmi. Bukan pemeringkatan kredit, pemeriksaan legalitas atau persetujuan KPR. Jangan memakai status aplikasi untuk menolak layanan, menentukan kredit, atau menjanjikan rumah. FLPP/KPP tetap menggunakan model RC2 dengan validasi domain parsial.
+Membantu calon pembeli rumah memahami arus kas, risiko cicilan, dokumen, biaya serta cara mencari informasi resmi. Bukan pemeringkatan kredit, pemeriksaan legalitas atau persetujuan KPR. Jangan memakai status aplikasi untuk menolak layanan, menentukan kredit, atau menjanjikan rumah. FLPP/KPP tetap menggunakan model baseline v1.9.0-RC2 dengan validasi domain parsial.
 
 ## 2. Tanggung jawab
 | Peran usulan | Tugas |
@@ -27,7 +27,7 @@ Gunakan data contoh; peserta tidak diwajibkan menceritakan pemasukan sendiri. Un
 ## 4. Sebelum, selama dan setelah kegiatan
 1. Sebelum: cek versi, browser, aksesibilitas, koneksi, izin, alat cadangan dan rollback. Branch staging bukan hosting privat. Uji pada origin terisolasi yang berwenang. Gunakan perangkat terkendali dan satu tab.
 2. Selama: peserta boleh menolak atau berhenti. Bahas setiap hasil secara individual; jangan menampilkan data keuangan kepada kelompok. Catat masalah aplikasi dengan data sintetis. Hubungi bank/otoritas untuk ketentuan terbaru; jangan mengarang biaya atau dokumen.
-3. Setelah: simpulkan pelajaran, bukan keputusan kredit. Isi [FORM_EVALUASI_PILOT.md](FORM_EVALUASI_PILOT.md) tanpa identitas. Hitung peserta yang menyelesaikan kegiatan terpisah dari yang belum. Jangan unggah hasil individu ke GitHub, AI atau grup pesan. Jangan mengekspor tanpa izin.
+3. Setelah: simpulkan pelajaran, bukan keputusan kredit. Isi [FORM_EVALUASI_PILOT.md](FORM_EVALUASI_PILOT.md) tanpa identitas. Hitung peserta yang menyelesaikan kegiatan terpisah dari yang belum. Jangan unggah hasil individu ke GitHub, AI atau grup pesan. Jangan mengekspor tanpa izin. Setiap unduhan CSV/JSON Uji pengguna meminta konfirmasi bahwa seluruh peserta terkait telah memberi izin. Konfirmasi aplikasi tidak membuktikan izin. Untuk pembacaan suara gunakan data contoh; jika suara lokal tidak tersedia, batalkan dialog apabila ragu.
 
 ## 5. Tata kelola data dan insiden
 - Mode pendamping dan hasil uji memakai penyimpanan browser, belum dienkripsi oleh aplikasi. Profil berkode masih berpotensi mengidentifikasi orang. Cadangan .hunibak hanya melindungi salinan file; file JSON asli dan hasil dekripsi tidak terkunci. Tidak ada impor/pemulihan otomatis profil.

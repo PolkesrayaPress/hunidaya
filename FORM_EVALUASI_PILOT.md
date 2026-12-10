@@ -2,7 +2,7 @@
 Untuk latihan sintetis dan evaluasi agregat. Tidak memuat nama, kode anggota, foto, alamat, nomor identitas, data finansial atau komentar yang dapat mengidentifikasi peserta. Dokumen ini diisi pengelola secara terpisah, tidak diimpor ke HUNIDAYA. Jangan unggah hasil yang berisi data sensitif ke GitHub.
 
 ## Identitas kegiatan nonpersonal
-- Versi aplikasi: 2.0.0-RC1
+- Versi aplikasi: 2.0.0-RC2
 - Tanggal kegiatan: ...
 - Jenis kegiatan: ... (komunitas/koperasi/lainnya)
 - Lingkungan uji dan perangkat: ...
