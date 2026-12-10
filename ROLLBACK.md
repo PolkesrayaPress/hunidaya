@@ -1,2 +1,2 @@
-# Rollback v2.0.0-RC3
-Pulihkan FULL WebUpload v2.0.0-RC2 yang identik (atau versi yang benar-benar terpasang sebelum upgrade) pada staging. Jangan hanya mengganti sw.js. Uji data sintetis, promosi setelah otorisasi, tutup semua tab/jendela aplikasi sebelum buka ulang online. Jangan hapus localStorage, cache origin atau cadangan. Jika runtime gagal, hentikan kegiatan.
+# Rollback v2.1.0-alpha1
+Pulihkan FULL WebUpload v2.0.0-RC3 yang identik (atau baseline yang benar-benar terpasang sebelum upgrade) pada staging; jangan hanya mengganti sw.js. File journey.js ekstra tidak dirujuk oleh RC3 dan dapat dibiarkan. Uji data sintetis, promosi hanya setelah otorisasi, tutup semua tab/jendela aplikasi lalu buka kembali online. Jangan hapus localStorage, cache origin atau cadangan.

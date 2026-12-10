@@ -1,3 +1,9 @@
+# v2.1.0-alpha1 | Personal Home Journey (CANDIDATE)
+- Menu Persiapan: jadwal 30/60/90 hari, empat aktivitas, progres dan tindak lanjut.
+- Ringkasan read-only status HomeCheck/DocCheck; reset Journey tidak mengubah alat lain.
+- 27 aset hash PWA dan diagnostik disinkronkan; tanpa perubahan rumus, CSS, hak akses, atau skema data.
+- Pengujian unit, UI terisolasi, diff dan paket; runtime penuh belum diuji.
+
 # v2.0.0-RC3 | Operational Diagnostics (CANDIDATE)
 - Panel pemeriksaan perangkat pada Keamanan, tanpa mutasi penyimpanan atau jaringan.
 - Status worker, pembaruan menunggu, 26 aset cache kandidat, jaringan dan dukungan API.

@@ -1,3 +1,9 @@
+# v2.1.0-alpha1 | UAT tambahan (NOT_RUN pada aplikasi penuh)
+- UAT30: Buka #persiapan; pilih 30/60/90 hari; periksa empat interval berurutan dan progres 0–4. Tanda selesai tidak menjadi hasil kredit.
+- UAT31: Ubah HomeCheck dan DocCheck, lihat ringkasan; reset masing-masing; reset Journey tidak menghapus alat lain.
+- UAT32: Uji tombol lompat ke HomeCheck/CostCheck/DocCheck/Quiz dan tautan Panduan serta Simulasi > Alat tambahan > Goal. Kembali ke Persiapan tanpa reload; pilihan sesi tetap. Reload: Journey kembali ke kondisi awal. Uji keyboard dan kedua tema.
+- UAT33: Upgrade RC3 ke alpha1, verifikasi 27 aset melalui Keamanan, uji mode pesawat dengan data sintetis, rollback FULL RC3. Ulangi UAT01–29 pada kandidat ini. Tidak ada data pengguna nyata.
+
 # v2.0.0-RC3 | UAT tambahan (NOT_RUN)
 Ulangi UAT01–27 dengan baseline v2.0.0-RC2 dan kandidat RC3, 26 aset; catatan lama di bawah bersifat historis.
 - UAT28: buka Keamanan, tekan Periksa status perangkat; uji konteks HTTPS, worker aktif/belum aktif/menunggu, cache lengkap/kurang, browser tanpa dukungan; bandingkan dengan DevTools pada staging. Verifikasi pesan tidak menjamin offline atau keamanan.

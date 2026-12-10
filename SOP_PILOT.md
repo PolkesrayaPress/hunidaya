@@ -39,3 +39,6 @@ UAT seluruh aplikasi, upgrade/offline PWA, dua tab, review ahli domain, keamanan
 
 ## Pemeriksaan perangkat RC3
 Pada menu Keamanan, tekan Periksa status perangkat. Catat versi halaman, status worker, jumlah aset cache dan dukungan API tanpa data peserta. Jika pembaruan menunggu, simpan isian yang diperlukan dan tutup semua jendela aplikasi sebelum membuka kembali online. Jumlah aset lengkap tidak menggantikan pengujian mode pesawat, upgrade, dan validasi keamanan.
+
+## Personal Home Journey (v2.1)
+Pada menu Persiapan, peserta dapat memilih jadwal 30/60/90 hari dan menandai aktivitas sendiri. Gunakan contoh, jangan menilai kelayakan dari jumlah aktivitas. Ringkasan HomeCheck/DocCheck adalah laporan mandiri. Tidak ada riwayat permanen; reset Journey tidak menghapus alat lain. Tinjau kembali sebelum keputusan nyata.

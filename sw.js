@@ -1,7 +1,7 @@
-/* HUNIDAYA v2.0.0-RC3: verify release bytes before installing. */
+/* HUNIDAYA v2.1.0-alpha1: verify release bytes before installing. */
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = 'hunidaya-shell:' + SCOPE.href + ':';
-const CACHE = PREFIX + '2.0.0-RC3';
+const CACHE = PREFIX + '2.1.0-alpha1';
 const EXPECTED = {
   "assets/Housing.webp": "ab7d8a93dbde43b359ba313ec53c425a3497567f739efdb10b5077d2f6cfc6f0",
   "assets/action-icons.js": "22a2ccafebba6f29d2ec64866d73f27171c2949e9fa05c9b9ca3fe0e74c4aa80",
@@ -9,8 +9,9 @@ const EXPECTED = {
   "assets/backup-crypto.js": "6d80e331b8d51de341fc06b2d78f81410506d32c7a84d76ca86ee993cbd24a3e",
   "assets/backup-ui.js": "1bd7f47fa1220cd170676c78c1ebd8a4d35f801aababcf8b051f8c61be2c2fe7",
   "assets/backup.css": "62bf9cff85879ebe5eb16105761a7f26144d5dcdb7804171a6a9218018a12db4",
-  "assets/device-check.js": "cf56f6c49b2f4668238d7c7a3abb6c13d21c30f35f9362ed85c5ad6ae789a920",
+  "assets/device-check.js": "f5ac2f58255dec4d25ad050008461a16970e8dcca8c929321331e9cc64c6907c",
   "assets/hero-fallback.svg": "fc7bad2aa4f9f92833d259da5cbc46a8d68175b35df709f2ee81c65891b698da",
+  "assets/journey.js": "a98ee24e055f91d8682a535934a79c886466793cfd29838aca923c6ab6ca5996",
   "assets/mentor-dashboard.css": "520a2b930cc1c5c6ac5ac83a27b742d644cc1c8a02c26fafba3e95bf8a59b377",
   "assets/mentor-dashboard.js": "2a82820e06a632e70667f5eaa9a84c4d0b1dbb88aac187f2db052e9dfe373ca1",
   "assets/mentor-guard.js": "ba242ce33243139f260c2b78e59b37d3afcadaff9bba35403a2f2b9c948e0dc2",
@@ -22,12 +23,12 @@ const EXPECTED = {
   "assets/test-store.js": "37565bc6334bc19d21d5d53661dc3bd4437f17879e051db725ccb91b4b9b8936",
   "assets/ux.css": "88e642f461238e63f80cc86bd6fbc3efc7cb9b7c26759b0bd439d718b1e63e51",
   "assets/ux.js": "89809876da1b2f79beeae4b89ee421240e7ef9b38e5f6518b9d6dc364b4c1060",
-  "backup.html": "585b7c83c9ebab6c2fd7b1b20766b3a167536321023941e7352008824ee729d1",
+  "backup.html": "bac2799b8d20a9653fdf6dd7e1730537e9f2741d7d3d92793fcc282aacf161cc",
   "icons/apple-touch-icon.png": "7892d5ce939f4b5b9494321e3648e506a229ec49dd564263861e0b6386467195",
   "icons/icon-192.png": "a1d42f96d6c3f13d093ee68a52d53a26d83e4d2719ab49fa5d7eeccd365ccf96",
   "icons/icon-512.png": "e8c6e968ab0c20ada0c162999ce01c62fe6a8af9f9ffecae5c8b01a8309c6296",
   "icons/maskable-512.png": "c050abecc6019ebe19fa2a825c1a3e0ca8d35c88086731a1318bd5515cfcfb2e",
-  "index.html": "3172e6b9aebc1256bf9d55ae4cb5759e6691756e0d8b4c57548d01ab5239592b",
+  "index.html": "83cce490e8318a8ed2fe0e1536f415cbae6e7262acf671fdb6d595cac1030dff",
   "manifest.webmanifest": "6a341e9ed30f81692ea1c3ee53ad36b877c20fcecb55826a757ac413ccce7568"
 };
 const FILES = new Map(Object.entries(EXPECTED).map(([path, hash]) => [new URL(path, SCOPE).href, hash]));

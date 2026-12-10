@@ -1,9 +1,9 @@
 {
   "project_id": "HUNIDAYA",
-  "candidate": "2.0.0-RC3",
-  "baseline_sha256": "52f20b30e2b8d9eaafa1d12be5b8e0897f0b9790cb2b540dc26f5cc441be0b64",
+  "candidate": "2.1.0-alpha1",
+  "baseline_sha256": "67c512b55b47c2d88b1aca07273c1ac9f566c18b265bfe4814510cb2c50b3eee",
   "status": "CANDIDATE",
-  "runtime_digest": "26e471190ee5d8db4f7ac2fcbc9b92fd7bb690c47d0f86738d84bdfef22002ab",
+  "runtime_digest": "691ad33a039b99f481f98cee4ab42c5eec55d6ff419ff17b3a03c329669411ef",
   "runtime_digest_method": "SHA256 canonical runtime_files JSON sorted keys compact",
   "runtime_files": {
     "assets/Housing.webp": {
@@ -31,12 +31,16 @@
       "bytes": 2741
     },
     "assets/device-check.js": {
-      "sha256": "cf56f6c49b2f4668238d7c7a3abb6c13d21c30f35f9362ed85c5ad6ae789a920",
-      "bytes": 4250
+      "sha256": "f5ac2f58255dec4d25ad050008461a16970e8dcca8c929321331e9cc64c6907c",
+      "bytes": 4274
     },
     "assets/hero-fallback.svg": {
       "sha256": "fc7bad2aa4f9f92833d259da5cbc46a8d68175b35df709f2ee81c65891b698da",
       "bytes": 940
+    },
+    "assets/journey.js": {
+      "sha256": "a98ee24e055f91d8682a535934a79c886466793cfd29838aca923c6ab6ca5996",
+      "bytes": 2998
     },
     "assets/mentor-dashboard.css": {
       "sha256": "520a2b930cc1c5c6ac5ac83a27b742d644cc1c8a02c26fafba3e95bf8a59b377",
@@ -83,8 +87,8 @@
       "bytes": 3496
     },
     "backup.html": {
-      "sha256": "585b7c83c9ebab6c2fd7b1b20766b3a167536321023941e7352008824ee729d1",
-      "bytes": 4547
+      "sha256": "bac2799b8d20a9653fdf6dd7e1730537e9f2741d7d3d92793fcc282aacf161cc",
+      "bytes": 4550
     },
     "icons/apple-touch-icon.png": {
       "sha256": "7892d5ce939f4b5b9494321e3648e506a229ec49dd564263861e0b6386467195",
@@ -103,32 +107,33 @@
       "bytes": 3412
     },
     "index.html": {
-      "sha256": "3172e6b9aebc1256bf9d55ae4cb5759e6691756e0d8b4c57548d01ab5239592b",
-      "bytes": 353698
+      "sha256": "83cce490e8318a8ed2fe0e1536f415cbae6e7262acf671fdb6d595cac1030dff",
+      "bytes": 357397
     },
     "manifest.webmanifest": {
       "sha256": "6a341e9ed30f81692ea1c3ee53ad36b877c20fcecb55826a757ac413ccce7568",
       "bytes": 875
     },
     "sw.js": {
-      "sha256": "1ee038509fb904d5a1e3ac70defdfa069454e2b09aa8e58762bfc81e8f2c9ebb",
-      "bytes": 5246
+      "sha256": "5da7cbcc1930686b8d590a8c41971cefde647f7133afd8410fd144483143aa9f",
+      "bytes": 5343
     }
   },
   "evidence_files": {
-    "README.md": "a5519b27ca33c8156de703926f496d569d693a857a8fadfa705bd4361adb5ff1",
-    "CHANGELOG.md": "4ebeb127c30b3788a36c664dcf799af5e2b37870aa8641653e95e6d4cfea4050",
-    "SOP_PILOT.md": "1f2dfa2142863c44b8b896015246dda4335557182e0f5278fea4b29445b47197",
-    "FORM_EVALUASI_PILOT.md": "62b74d1ece0b62b0bd08140649479a7b48f733e5eff52c73ed619b4e0050cd54",
-    "SECURITY_REVIEW.md": "2fe0723d26197af5205313c303abb062e9b3541364dece0c7e7dcbcc7f274817",
-    "UAT_INTEGRATION.md": "c97de9b35b56233dec49ea398e070548e2901a316a6ad52bcffa52402a8967ac",
-    "ROLLBACK.md": "02c4f30bf91ede353977a7409ee8da4d9bc8370e42b00d07cf5e2922bf6beb52",
-    "PANDUAN-UPLOAD.md": "aa48de32058be6e0960ab68df0c5e85ad60f9b270cd16bbb4c87753f7f119e13",
-    "TEST_REPORT.md": "190faac911a1feae8caf301c0cdbddaaf1bf0e7d984f87dcc7a7a64317bf3b27",
-    "SCOPE_DIFF.md": "26bb8d445060ac25682f4f66755954480ee5caab748b70b038d9a142b28e0682",
-    "SPEC_v2.0.0-RC3.md": "963685d8d8c92b59b339e4d21cba53595bf2a7d0f4a4e8aaee83d4eb5f997481",
-    "tests/V2_RC3_DEVICE.test.cjs": "c5b8a27963de8665279cc196090015cc9d7580333a236fca0edd654f6fc75bb8",
-    "tests/V2_RC3_DEVICE_RESULTS.txt": "73b7104116974eea6debf61f22424589ca41b5ae03ac887e166048423ab1a7ef",
-    "tests/V2_RC3_TEST_TRACE.json": "a61e6088ad88da317f85921395cf646d354f928627119d35df3efcd57ef922f6"
+    "README.md": "27883be3de75496c34cce1e1daecef637b663c98c32abbabd1288849ad4d4bac",
+    "CHANGELOG.md": "a21841f29f4767d64db213a4a1b38f1b735c8aad1214d4b3903a3a6daa2a8f5d",
+    "PANDUAN-UPLOAD.md": "84a0adce043617cce653d57a44ce2b5a05d4d31990270c57d327b4265409c1d5",
+    "ROLLBACK.md": "a8f2efeb460eac415eafab74580d7f4e915e84af547ab5658be21586aa78e1bb",
+    "SOP_PILOT.md": "f6e42b49bdfa983f9e4431a1b54d0bcea34ba33fae915485c3eafe4bd8339c30",
+    "SECURITY_REVIEW.md": "6e225c4c346d1ba53f7c7196164ec7666862c40bc5b660d86ff68d5adc940c76",
+    "TEST_REPORT.md": "6468901eb65af97b1029b9d20ec561e455a1520df32c6c47ef810ff014423aae",
+    "UAT_INTEGRATION.md": "735ae857510a80e23ad448fe68aa66d76ffd429afc2adceaab230dabb56a4ae0",
+    "SCOPE_DIFF.md": "247f415737a276924c3fdec925cfd6a6584c507bf395f448e119b7ccf8a4d0db",
+    "SPEC_v2.1.0-alpha1.md": "a0695ab8a19a6fdc2cc391111408e3be5259dc13801a35cdeeabc4dd7d447cb0",
+    "tests/V21_JOURNEY.test.cjs": "935df8057d468a589cf747d4a996faf047d1680c3a0b965a87882062df92aa7e",
+    "tests/V21_JOURNEY_RESULTS.txt": "a0bbf834241765b639f908508d8942d8cd29920004a90a1bdf2f8f69dc957ec6",
+    "tests/V21_JOURNEY_UI.py": "a3f9098dd76f2d976747a49d895b482a7eafc30a7c846a471a0a8fdffd8f6b14",
+    "tests/V21_JOURNEY_UI_RESULTS.json": "bfe3e56de40fcab7daa9ccd725184e0a2366363a8287702b3e61e6608bcd1faf",
+    "tests/V21_TEST_TRACE.json": "063296335180446a188aea5f852785b156c9930bde62de95b27af6bcf9b03b44"
   }
 }

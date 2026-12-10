@@ -1,3 +1,6 @@
+# v2.1.0-alpha1 | Scope review (STATIC + isolated tests)
+Journey membaca status non-nominal HomeCheck/DocCheck dari kontrol yang ada. Tidak membaca isi localStorage/sessionStorage, nominal biaya atau profil. Tidak ada ekspor, upload, network, form submit atau penyimpanan baru. DOM output menggunakan textContent dari pilihan terbatas. Reset Journey hanya mengatur durasi dan empat checkbox. Progres tidak menilai kelayakan kredit. Browser/OS dapat memulihkan tab; jangan anggap sesi sebagai enkripsi. Risiko penyimpanan internal existing, konkurensi, validasi domain, audit independen dan persetujuan institusi tetap terbuka. Jangan gunakan data nyata untuk pilot sebelum gate wajib terpenuhi.
+
 # v2.0.0-RC3 | STATIC + unit terisolasi
 Panel hanya membaca getRegistration, controller, CacheStorage.match pada nama cache versi dan URL aset yang telah ditentukan, dan flag dukungan browser. Tidak membaca payload respons, data pengguna, atau mengirim jaringan. Tidak mengubah cache atau memaksa reload. Informasi keberadaan aset bukan validasi ulang hash, status offline, atau jaminan keamanan. Risiko localStorage tidak terenkripsi, konkurensi, domain dan audit independen tetap terbuka.
 
