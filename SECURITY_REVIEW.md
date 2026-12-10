@@ -1,3 +1,6 @@
+# v3.0.0-alpha1 | STATIC + isolated tests
+Catatan pembanding berada dalam closure, hanya jumlah status. Form nominal stress dan rekap tanpa name/form submit/network/persistence; output textContent. Input browser dapat dipulihkan oleh browser/OS, bukan enkripsi. Tautan eksternal statis target blank noreferrer/noopener. Persentase penyebut kecil ditahan, bukan jaminan anonimitas; jangan publikasi rekap kecil. Tidak membaca profil pendamping. Review adversarial: kosong, nol, batas besar, salah denominator, pembatalan ganti snapshot, reset, output usang, status salah, tidak ada skor kelayakan. Risiko lama: localStorage plaintext, race nonatomik, keamanan host/cache, akses perangkat bersama, review ahli dan independen belum selesai. Tidak ada audit independen. Gunakan data sintetis.
+
 # v2.1.0-alpha1 | Scope review (STATIC + isolated tests)
 Journey membaca status non-nominal HomeCheck/DocCheck dari kontrol yang ada. Tidak membaca isi localStorage/sessionStorage, nominal biaya atau profil. Tidak ada ekspor, upload, network, form submit atau penyimpanan baru. DOM output menggunakan textContent dari pilihan terbatas. Reset Journey hanya mengatur durasi dan empat checkbox. Progres tidak menilai kelayakan kredit. Browser/OS dapat memulihkan tab; jangan anggap sesi sebagai enkripsi. Risiko penyimpanan internal existing, konkurensi, validasi domain, audit independen dan persetujuan institusi tetap terbuka. Jangan gunakan data nyata untuk pilot sebelum gate wajib terpenuhi.
 
@@ -35,3 +38,6 @@ Scope: inspected source paths in GRAPH.json. No penetration test, no real data, 
 | I10 | Domain reconciliation not complete; no lender or independent expert approval | High | open; no changes to finance or classification; see DOMAIN_VALIDATION.md |
 
 Trust boundaries: browser storage and files, same-origin scripts/service worker, external font and voice providers, user-operated export; no back-end or account added. Threats include corrupted/overwritten state, stale cache, unauthorized access to device, and accidental sharing. Do not run real-data pilot until security/domain gates addressed. No claim of independent security audit.
+
+## Alpha2 | scope tambahan (review statis satu model)
+Action Plan membaca nilai field lokal untuk status valid/kosong/tidak valid melalui validator existing, tidak memindahkan nominal ke output, tidak menyimpan atau mengirim nilai. Label ditulis dengan textContent. Input tidak lengkap gagal tertutup. Tidak ada kontrol akses baru. Riwayat temuan di atas tetap historis; tidak ada penutupan risiko penyimpanan internal/konkurensi/domain. Browser nyata dan audit independen belum dijalankan.

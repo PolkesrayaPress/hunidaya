@@ -1,3 +1,9 @@
+# v2.1.0-alpha2 | UAT tambahan (NOT_RUN pada aplikasi penuh)
+- UAT34: Persiapan > Tindak lanjut saya. Awal tiga kelompok belum lengkap; tandai masalah DocCheck dan HomeCheck; masalah didahulukan dan label tepat.
+- UAT35: isi 0, kosong, angka negatif, nominal terformat di CostCheck; daftar tidak menampilkan nominal dan membedakan valid/invalid/kosong. Reset biaya dan checklist, ubah Journey; verifikasi tidak ada mutasi lintas alat dan reload membersihkan sesi.
+- UAT36: gunakan tiga tombol lompat dengan keyboard; uji 360/768/1440 dan kedua tema. Semua isian lengkap tetap bukan persetujuan kredit.
+- UAT37: upgrade alpha1 ke alpha2; 28 aset pada diagnostik; uji offline dan rollback FULL alpha1; ulangi UAT01–33. Data sintetis saja.
+
 # v2.1.0-alpha1 | UAT tambahan (NOT_RUN pada aplikasi penuh)
 - UAT30: Buka #persiapan; pilih 30/60/90 hari; periksa empat interval berurutan dan progres 0–4. Tanda selesai tidak menjadi hasil kredit.
 - UAT31: Ubah HomeCheck dan DocCheck, lihat ringkasan; reset masing-masing; reset Journey tidak menghapus alat lain.
@@ -57,3 +63,11 @@ UAT13: semua halaman termasuk dialog Pedia, tombol yang dibuat ulang, demo, Uji 
 UAT15: upload all FULL batches to same isolated staging branch; verify paths, count, version, asset requests, and no accidental publication. UPDATE only for verified beta3; run same integration tests. NOT_RUN.
 
 UAT16: on actual staging desktop and mobile, verify navigation icon spacing, dynamic buttons, hover, focus, hero attribution and fallback, no underline. All NOT_RUN for full integration.
+
+## v3.0.0-alpha1, semua NOT_RUN pada integrasi nyata
+- UAT-V3-01: Persiapan > Pusat kesiapan 3.0. Ambil catatan awal, isi empat alat, bandingkan termasuk perubahan menurun, batal ganti, hapus, pastikan alat asal tidak berubah dan reload menghapus catatan.
+- UAT-V3-02: stress 5 juta/4 juta/20%/500 ribu menghasilkan -500 ribu; nol valid, kosong tidak valid, 100% dan angka besar; cek bahwa Simulasi/Goal tetap sama.
+- UAT-V3-03: empat tautan resmi dibuka hanya atas klik, tidak ada parameter data pribadi; cek tujuan dan kebijakan.
+- UAT-V3-04: 20/10/5/15 menghasilkan 50%/50%/75%; penyebut kecil ditahan, relasi salah ditolak, reset tidak mengubah data lain.
+- UAT-V3-05: ikon/hover/jarak/fokus, dua tema, mobile, navigasi jump; regresi semua UAT lama; cek console.
+- UAT-V3-06: upload staging lengkap, worker verifikasi 29 aset; uji upgrade/offline, rollback; validasi ahli finansial dan keamanan sebelum rilis.

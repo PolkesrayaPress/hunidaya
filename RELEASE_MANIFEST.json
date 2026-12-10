@@ -1,9 +1,9 @@
 {
   "project_id": "HUNIDAYA",
-  "candidate": "2.1.0-alpha1",
-  "baseline_sha256": "67c512b55b47c2d88b1aca07273c1ac9f566c18b265bfe4814510cb2c50b3eee",
+  "candidate": "3.0.0-alpha1",
+  "baseline_sha256": "7edec406d48d59e648061b6f4f4433955ff104fd77ca44182410cd2799c5b9da",
   "status": "CANDIDATE",
-  "runtime_digest": "691ad33a039b99f481f98cee4ab42c5eec55d6ff419ff17b3a03c329669411ef",
+  "runtime_digest": "da711dd77c02e7851cae731dd75759475ea08858abfbf32ab1e29e85f51deaf4",
   "runtime_digest_method": "SHA256 canonical runtime_files JSON sorted keys compact",
   "runtime_files": {
     "assets/Housing.webp": {
@@ -13,6 +13,10 @@
     "assets/action-icons.js": {
       "sha256": "22a2ccafebba6f29d2ec64866d73f27171c2949e9fa05c9b9ca3fe0e74c4aa80",
       "bytes": 6613
+    },
+    "assets/action-plan.js": {
+      "sha256": "5d8cec8df13cac36d351cd8c7f24339e6d35ce289a6181873fe7353caa1517d4",
+      "bytes": 4386
     },
     "assets/action-ui.css": {
       "sha256": "80af94d47077933631e7c9e20a97b91e8c9da6609f39c84c8b3be5adacf8f124",
@@ -31,8 +35,12 @@
       "bytes": 2741
     },
     "assets/device-check.js": {
-      "sha256": "f5ac2f58255dec4d25ad050008461a16970e8dcca8c929321331e9cc64c6907c",
-      "bytes": 4274
+      "sha256": "66dd395877f41793a00042f0d183b83ffc226f90c21effe7965332dd091adeac",
+      "bytes": 4322
+    },
+    "assets/ecosystem.js": {
+      "sha256": "04af44b7b904865cba7e1ecfc39bdc8200b354f66ff28826763cbaeb89c504a7",
+      "bytes": 6653
     },
     "assets/hero-fallback.svg": {
       "sha256": "fc7bad2aa4f9f92833d259da5cbc46a8d68175b35df709f2ee81c65891b698da",
@@ -67,8 +75,8 @@
       "bytes": 2597
     },
     "assets/readiness.js": {
-      "sha256": "cf9ee550c7cbb9dcfddeb9aeabc1c46bccd95e20c383a13d27ec0b7246e71a77",
-      "bytes": 2976
+      "sha256": "ef3fb3ddb736023151ee438242a91ac7e9ca79024b31491bb03c78fdfc57cea4",
+      "bytes": 3025
     },
     "assets/reserve.js": {
       "sha256": "7ee581dcfa6f2695c50a7bf9630afa21ae1f53a81088fadfa075923875ab40e8",
@@ -87,7 +95,7 @@
       "bytes": 3496
     },
     "backup.html": {
-      "sha256": "bac2799b8d20a9653fdf6dd7e1730537e9f2741d7d3d92793fcc282aacf161cc",
+      "sha256": "334e2dce768b2e92af58c4dedb3cfacef47cea47f08c277dffd27f3f40ef4166",
       "bytes": 4550
     },
     "icons/apple-touch-icon.png": {
@@ -107,33 +115,38 @@
       "bytes": 3412
     },
     "index.html": {
-      "sha256": "83cce490e8318a8ed2fe0e1536f415cbae6e7262acf671fdb6d595cac1030dff",
-      "bytes": 357397
+      "sha256": "126c3ca799bbe4fe4ce18d878335c10088f7b729eef59399a0250329054c0ce1",
+      "bytes": 364697
     },
     "manifest.webmanifest": {
       "sha256": "6a341e9ed30f81692ea1c3ee53ad36b877c20fcecb55826a757ac413ccce7568",
       "bytes": 875
     },
     "sw.js": {
-      "sha256": "5da7cbcc1930686b8d590a8c41971cefde647f7133afd8410fd144483143aa9f",
-      "bytes": 5343
+      "sha256": "2f81cbb7828a844044a1c5b923e5bc05ac2a89c9d8ee59a239e590a15389c281",
+      "bytes": 5531
     }
   },
   "evidence_files": {
-    "README.md": "27883be3de75496c34cce1e1daecef637b663c98c32abbabd1288849ad4d4bac",
-    "CHANGELOG.md": "a21841f29f4767d64db213a4a1b38f1b735c8aad1214d4b3903a3a6daa2a8f5d",
-    "PANDUAN-UPLOAD.md": "84a0adce043617cce653d57a44ce2b5a05d4d31990270c57d327b4265409c1d5",
-    "ROLLBACK.md": "a8f2efeb460eac415eafab74580d7f4e915e84af547ab5658be21586aa78e1bb",
-    "SOP_PILOT.md": "f6e42b49bdfa983f9e4431a1b54d0bcea34ba33fae915485c3eafe4bd8339c30",
-    "SECURITY_REVIEW.md": "6e225c4c346d1ba53f7c7196164ec7666862c40bc5b660d86ff68d5adc940c76",
-    "TEST_REPORT.md": "6468901eb65af97b1029b9d20ec561e455a1520df32c6c47ef810ff014423aae",
-    "UAT_INTEGRATION.md": "735ae857510a80e23ad448fe68aa66d76ffd429afc2adceaab230dabb56a4ae0",
-    "SCOPE_DIFF.md": "247f415737a276924c3fdec925cfd6a6584c507bf395f448e119b7ccf8a4d0db",
-    "SPEC_v2.1.0-alpha1.md": "a0695ab8a19a6fdc2cc391111408e3be5259dc13801a35cdeeabc4dd7d447cb0",
-    "tests/V21_JOURNEY.test.cjs": "935df8057d468a589cf747d4a996faf047d1680c3a0b965a87882062df92aa7e",
-    "tests/V21_JOURNEY_RESULTS.txt": "a0bbf834241765b639f908508d8942d8cd29920004a90a1bdf2f8f69dc957ec6",
-    "tests/V21_JOURNEY_UI.py": "a3f9098dd76f2d976747a49d895b482a7eafc30a7c846a471a0a8fdffd8f6b14",
-    "tests/V21_JOURNEY_UI_RESULTS.json": "bfe3e56de40fcab7daa9ccd725184e0a2366363a8287702b3e61e6608bcd1faf",
-    "tests/V21_TEST_TRACE.json": "063296335180446a188aea5f852785b156c9930bde62de95b27af6bcf9b03b44"
+    "README.md": "293a7e7fbb42966b28303a2458f325ccba8aba16537b944f727ab5fdcc4bfddd",
+    "CHANGELOG.md": "38093cc9ca20909d6496e82ed48866f97f0f93c25c8cbddeab2a84ea263b6220",
+    "PANDUAN-UPLOAD.md": "69d2d263bf0853f10f0ce03f58b82fe4e35037c2fb51a881f5a3bbc0e02500c1",
+    "ROLLBACK.md": "0cc8f6317400a55456855e7e7e360648a5dc169fab850a121548aa0236dc8801",
+    "SECURITY_REVIEW.md": "24879f11d0711907f12be63914bc3974c5ce9e449ad764b654e938048822a76d",
+    "TEST_REPORT.md": "16e5058f22c60abcbb5bdccef8016ca60ba05dcbffd78e98016c3e4a66562706",
+    "UAT_INTEGRATION.md": "7f2c31f825c8501399f81447d8838009d89f262c72c0a3ed4bd581d444682879",
+    "SCOPE_DIFF.md": "2a9b57c8e386300890dbd15cd7d67ed8b473e1ea2eea53199eed2b26562a5d75",
+    "GRAPH.json": "1eea77ad27088193f952b8636f63cb7290a3e7cebed675564eec06b849b09086",
+    "GRAPH_REPORT.md": "2f50045b701866eae62476d80d4e7136a65424563722042ebb75d8db09b0d697",
+    "SPEC_v3.0.0-alpha1.md": "6db37f8b65b32b0547776a39f3c5d57ad9759b3488987f05d846b109b92bcc86",
+    "V3_REFERENCE_REVIEW.md": "f45df4da70c3c7da9e6ee619a75f56f0957addfd08f35fff8d277b3af33037a9",
+    "tests/V3.test.cjs": "1f4a4422733ef24d69abc0c586cd4994c103addfd8cd1b687c317cdf0bde273f",
+    "tests/V3_RED.txt": "468573beac75da42b9c411156ee87412cc40e1d336c154ff1578410c06f521ea",
+    "tests/V3_GREEN.txt": "4f2943c96096bf03b31f84d9aa5fc3d4d6b547e7f31219b4e928b861532642f0",
+    "tests/V3_UI.py": "9d440d73ba623f4ea355ecf24689b01dc7709b1e5bb69adb3fd82ff70c93a927",
+    "tests/V3_UI_RESULTS.json": "82d390232b77e291078d255b1e647cae36cd364c13989278b19b3f708f026b3e",
+    "tests/V3_UI_RUN.txt": "f7ba9cd55d425ea5d0b944fc8c3278cee3744007236eb3600f1a39d0572813a5",
+    "tests/V3_mobile_dark.png": "1a1fa9016a90862047bc27ff44c7b0371052688c251f37fdfda15f9a85a9ea62",
+    "tests/V3_STATIC_TRACE.json": "bd0eee7ea498fd7f45cf4a690362c7381e25cf96957cc4a813bca6104008592e"
   }
 }

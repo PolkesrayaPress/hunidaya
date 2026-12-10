@@ -1,2 +1,2 @@
-# Rollback v2.1.0-alpha1
-Pulihkan FULL WebUpload v2.0.0-RC3 yang identik (atau baseline yang benar-benar terpasang sebelum upgrade) pada staging; jangan hanya mengganti sw.js. File journey.js ekstra tidak dirujuk oleh RC3 dan dapat dibiarkan. Uji data sintetis, promosi hanya setelah otorisasi, tutup semua tab/jendela aplikasi lalu buka kembali online. Jangan hapus localStorage, cache origin atau cadangan.
+# Rollback v3.0.0-alpha1
+Pulihkan FULL v2.1.0-alpha2 yang identik dengan baseline aktual, termasuk sw.js dan device-check.js. Aset ecosystem.js tambahan tidak dirujuk versi lama. Simpan isian sebelum menutup seluruh tab, buka online. Jangan hapus data browser atau file cadangan. Jangan promosikan tanpa persetujuan. Jika baseline produksi berbeda, gunakan paket baseline aktual.

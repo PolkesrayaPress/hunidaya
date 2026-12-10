@@ -2,16 +2,16 @@
 
 <h1 align="center">HUNIDAYA</h1>
 <p align="center"><strong>Pahami kemampuanmu, rencanakan rumahmu.</strong><br>Asisten kesiapan pembiayaan rumah bagi pekerja berpenghasilan tidak tetap</p>
-<p align="center"><img alt="Versi" src="https://img.shields.io/badge/versi-2.1.0--alpha1-FF4C2B"> <img alt="Status" src="https://img.shields.io/badge/status-CANDIDATE-orange"> <img alt="Platform" src="https://img.shields.io/badge/platform-PWA-080F1B"> <img alt="Bahasa" src="https://img.shields.io/badge/bahasa-Indonesia-329DD2"></p>
+<p align="center"><img alt="Versi" src="https://img.shields.io/badge/versi-3.0.0--alpha1-FF4C2B"> <img alt="Status" src="https://img.shields.io/badge/status-CANDIDATE-orange"> <img alt="Platform" src="https://img.shields.io/badge/platform-PWA-080F1B"> <img alt="Bahasa" src="https://img.shields.io/badge/bahasa-Indonesia-329DD2"></p>
 <p align="center"><a href="https://polkesrayapress.github.io/hunidaya/">Buka HUNIDAYA</a> · <a href="https://polkesrayapress.github.io/hunidaya/#panduan">Panduan</a> · <a href="https://polkesrayapress.github.io/hunidaya/#keamanan">Keamanan</a> · <a href="CHANGELOG.md">Riwayat versi</a></p>
 
 ![Lingkungan perumahan dengan pepohonan](assets/Housing.webp)
 
 *Foto ilustrasi: [Housing.jpg](https://commons.wikimedia.org/wiki/File:Housing.jpg) oleh Awtux, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Versi WebP dari unggahan (ukuran dan format berbeda dari JPEG asli), tanpa pengeditan tambahan pada batch ini. Hero aplikasi menggunakan pemotongan visual. Bukan foto penawaran rumah subsidi. Lihat [PHOTO_LICENSE.md](PHOTO_LICENSE.md).*
 
-> **Status:** v2.1.0-alpha1 Personal Home Journey CANDIDATE. Prototipe independen, bukan layanan resmi BTN, BP Tapera atau lembaga kredit. Bukan persetujuan kredit maupun nasihat keuangan personal. Pemilik sebelumnya melaporkan v1.9.0-RC2 terpasang dan berjalan lancar (USER_REPORTED_PASS historis); runtime penuh v2.1.0-alpha1 belum diverifikasi. Gunakan data sintetis sampai gate wajib terpenuhi.
+> **Status:** v3.0.0-alpha1 Housing Readiness Ecosystem CANDIDATE. Prototipe independen; bukan layanan resmi bank atau persetujuan kredit. Integrasi penuh, PWA aktual dan validasi ahli belum diuji. Gunakan data sintetis sampai gate wajib terpenuhi.
 
-**Pembaruan v2.0:** Panduan komunitas dan lembaga, checklist kesiapan di menu Panduan, [SOP pilot](SOP_PILOT.md) dan [form evaluasi agregat](FORM_EVALUASI_PILOT.md). FULL WebUpload 44 file dalam tiga bagian; UPDATE dari v2.0.0-RC3 lengkap sesuai [PANDUAN-UPLOAD.md](PANDUAN-UPLOAD.md). SHA-256 aset PWA tetap diperiksa. Tidak ada perubahan mesin finansial, palet, skema data, atau akses.
+**Riwayat pembaruan v2.0:** Panduan komunitas dan lembaga, checklist kesiapan di menu Panduan, [SOP pilot](SOP_PILOT.md) dan [form evaluasi agregat](FORM_EVALUASI_PILOT.md). FULL WebUpload 44 file dalam tiga bagian; UPDATE dari v2.0.0-RC3 lengkap sesuai [PANDUAN-UPLOAD.md](PANDUAN-UPLOAD.md). SHA-256 aset PWA tetap diperiksa. Tidak ada perubahan mesin finansial, palet, skema data, atau akses.
 
 
 **Pembaruan RC2:** perlindungan ekspor hasil uji dan bantuan suara. Tidak mengubah format laporan, data tersimpan atau rumus. Gunakan data sintetis hingga gerbang pilot selesai.
@@ -283,7 +283,7 @@ Seluruh berkas runtime di atas harus diterbitkan bersamaan. WebUpload hanya memu
 Lihat [UAT_INTEGRATION.md](UAT_INTEGRATION.md) untuk langkah pengujian end-to-end dan [SECURITY_REVIEW.md](SECURITY_REVIEW.md) untuk risiko tersisa.
 
 
-**Untuk hasil kandidat 2.1.0-alpha1, baca [TEST_REPORT.md](TEST_REPORT.md).** Angka dan catatan versi sebelumnya adalah historis, bukan kelulusan kandidat ini.
+**Untuk hasil kandidat 3.0.0-alpha1, baca [TEST_REPORT.md](TEST_REPORT.md).** Angka dan catatan versi sebelumnya adalah historis, bukan kelulusan kandidat ini.
 
 Kandidat RC1 sebelumnya memakai POLKESRAYA AI ENGINEERING v2.1-alpha1 dengan scope koreksi jarak ikon dan teks, penghapusan kalimat teknis pada hero, serta distribusi per folder. Pengujian integrasi penuh belum dijalankan. Tidak ada penambahan fitur bisnis, perubahan skema data, kuis, mesin klasifikasi finansial atau palet dasar. Mesin hitung, parameter regulasi, fitur, kunci penyimpanan dan ikon dipertahankan. [TEST_REPORT.md](TEST_REPORT.md) memuat bukti aktual kandidat ini. [RELEASE_MANIFEST.json](RELEASE_MANIFEST.json) memuat hash file runtime. PASS dari versi lama adalah bukti historis, bukan kelulusan kandidat ini.
 
@@ -396,3 +396,9 @@ Pemeriksaan perangkat read-only; kandidat, pengujian integrasi dan validasi doma
 
 ### v2.1.0-alpha1
 Personal Home Journey, pilihan jadwal 30/60/90 hari, empat aktivitas dan ringkasan checklist sesi. CANDIDATE; tanpa penyimpanan baru.
+
+### v2.1.0-alpha2
+Pada Persiapan > Personal Home Journey > Tindak lanjut saya, daftar diperbarui dari status HomeCheck, format dan kelengkapan CostCheck, serta DocCheck. Masalah didahulukan; nilai biaya tidak ditampilkan di daftar. Nol yang valid berbeda dari kosong. Daftar tidak menyimpan data, tidak mengubah tanda selesai, dan bukan verifikasi atau keputusan kredit.
+
+### v3.0.0-alpha1
+Persiapan > Pusat kesiapan 3.0: bandingkan progres sesi, uji tekanan arus kas mandiri, empat rujukan resmi, dan rekap edukasi komunitas manual. Tidak ada riwayat lintas sesi, skor kredit baru, integrasi bank, akses profil pendamping otomatis atau perubahan mesin finansial. Gunakan FULL jika baseline bukan alpha2 lengkap identik. Lihat PANDUAN-UPLOAD.md.

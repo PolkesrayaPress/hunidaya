@@ -1,3 +1,14 @@
+# v3.0.0-alpha1 | Housing Readiness Ecosystem (CANDIDATE)
+- Empat slice roadmap dalam satu panel: Progress, Resilience, Housing references, Community recap.
+- Semua sesi saja; tanpa migrasi, akun, API baru atau perubahan rumus existing.
+- 29 aset hash PWA; dua aset update.
+- 14 unit + 6 skenario browser terisolasi; full integration belum diuji.
+
+# v2.1.0-alpha2 | Personal Action Plan (CANDIDATE)
+- Tindak lanjut berdasarkan masalah dan kelengkapan tiga alat Persiapan; mengikuti sesi.
+- Reuse validator CostCheck; tidak mengubah perhitungan atau skema penyimpanan.
+- 28 aset hash PWA; 3 aset update.
+
 # v2.1.0-alpha1 | Personal Home Journey (CANDIDATE)
 - Menu Persiapan: jadwal 30/60/90 hari, empat aktivitas, progres dan tindak lanjut.
 - Ringkasan read-only status HomeCheck/DocCheck; reset Journey tidak mengubah alat lain.
