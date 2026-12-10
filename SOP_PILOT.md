@@ -36,3 +36,6 @@ Gunakan data contoh; peserta tidak diwajibkan menceritakan pemasukan sendiri. Un
 
 ## 6. Gerbang kesiapan pilot
 UAT seluruh aplikasi, upgrade/offline PWA, dua tab, review ahli domain, keamanan dan persetujuan institusi belum lengkap. Gunakan [UAT_INTEGRATION.md](UAT_INTEGRATION.md) dan [SECURITY_REVIEW.md](SECURITY_REVIEW.md). Hentikan pilot yang memakai data nyata jika kontrol wajib belum terpenuhi. Status CANDIDATE bukan otorisasi publikasi maupun pilot data nyata. Checklist di menu Panduan adalah alat pengingat, bukan audit.
+
+## Pemeriksaan perangkat RC3
+Pada menu Keamanan, tekan Periksa status perangkat. Catat versi halaman, status worker, jumlah aset cache dan dukungan API tanpa data peserta. Jika pembaruan menunggu, simpan isian yang diperlukan dan tutup semua jendela aplikasi sebelum membuka kembali online. Jumlah aset lengkap tidak menggantikan pengujian mode pesawat, upgrade, dan validasi keamanan.

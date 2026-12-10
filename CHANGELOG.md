@@ -1,3 +1,9 @@
+# v2.0.0-RC3 | Operational Diagnostics (CANDIDATE)
+- Panel pemeriksaan perangkat pada Keamanan, tanpa mutasi penyimpanan atau jaringan.
+- Status worker, pembaruan menunggu, 26 aset cache kandidat, jaringan dan dukungan API.
+- Tidak ada perubahan desain, rumus, data, akses, atau navigasi.
+- Uji unit baru dan pemeriksaan struktur/paket; UAT nyata masih wajib.
+
 # v2.0.0-RC2 | Institutional Privacy & Pilot Readiness (CANDIDATE)
 - Konfirmasi setiap ekspor CSV/JSON Uji pengguna; snapshot diperiksa sebelum dan sesudah dialog.
 - Suara Indonesia lokal diprioritaskan; konfirmasi sebelum suara yang tidak dipastikan lokal.

@@ -1,3 +1,8 @@
+# v2.0.0-RC3 | UAT tambahan (NOT_RUN)
+Ulangi UAT01–27 dengan baseline v2.0.0-RC2 dan kandidat RC3, 26 aset; catatan lama di bawah bersifat historis.
+- UAT28: buka Keamanan, tekan Periksa status perangkat; uji konteks HTTPS, worker aktif/belum aktif/menunggu, cache lengkap/kurang, browser tanpa dukungan; bandingkan dengan DevTools pada staging. Verifikasi pesan tidak menjamin offline atau keamanan.
+- UAT29: lakukan upgrade RC2 ke RC3, tutup tab setelah menyimpan isian; uji mode pesawat, root dan backup, kedua tema serta keyboard. Jangan hapus data atau cache origin. Rollback ke RC2 penuh jika gagal.
+
 # v2.0.0-RC2 | UAT wajib tambahan (NOT_RUN)
 Gunakan staging HTTPS terisolasi dan data sintetis. Seluruh UAT01–24 historis tetap wajib; untuk semua langkah upgrade gunakan v2.0.0-RC1 sebagai baseline dan v2.0.0-RC2 sebagai kandidat.
 - UAT25: simpan satu sesi sintetis. Klik unduh CSV lalu batalkan; tidak ada file. Klik ulang, setujui, verifikasi format. Ulangi JSON. Setiap klik memerlukan dialog baru. Pada tab lain ubah penyimpanan saat dialog terbuka; verifikasi stale tidak mengunduh. Jangan mengubah data nyata.

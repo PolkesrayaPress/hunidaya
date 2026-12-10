@@ -1,3 +1,6 @@
+# v2.0.0-RC3 | STATIC + unit terisolasi
+Panel hanya membaca getRegistration, controller, CacheStorage.match pada nama cache versi dan URL aset yang telah ditentukan, dan flag dukungan browser. Tidak membaca payload respons, data pengguna, atau mengirim jaringan. Tidak mengubah cache atau memaksa reload. Informasi keberadaan aset bukan validasi ulang hash, status offline, atau jaminan keamanan. Risiko localStorage tidak terenkripsi, konkurensi, domain dan audit independen tetap terbuka.
+
 # v2.0.0-RC2 | Review terfokus (STATIC + uji unit guard)
 - Uji pengguna: kedua jalur unduh meminta persetujuan per tindakan; snapshot diperiksa sebelum/sesudah. Pembatalan dan stale menahan tindakan. Ini tidak mengesahkan izin, mencegah seluruh race, atau mengenkripsi file.
 - Suara: prioritas localService===true untuk bahasa Indonesia; jika tidak lokal atau tidak diketahui, persetujuan tambahan sebelum membentuk utterance. Flag browser bukan bukti bahwa OS tidak mengirim data. Tidak ada layanan baru.

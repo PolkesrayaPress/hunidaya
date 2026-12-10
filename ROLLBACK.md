@@ -1,2 +1,2 @@
-# Rollback v2.0.0-RC2
-Jika terjadi regresi, hentikan kegiatan dan pulihkan seluruh FULL WebUpload v2.0.0-RC1 yang identik dengan baseline. Jangan hanya mengganti sw.js. Gunakan branch staging, uji dengan data sintetis, promosikan hanya setelah persetujuan. Tutup semua tab/jendela PWA dan buka saat online untuk aktivasi worker lama yang dipasang ulang. Jangan hapus localStorage, cache origin bersama, file cadangan atau data pengguna. Jika sebelumnya memakai versi lain, pulihkan paket yang benar-benar terpasang.
+# Rollback v2.0.0-RC3
+Pulihkan FULL WebUpload v2.0.0-RC2 yang identik (atau versi yang benar-benar terpasang sebelum upgrade) pada staging. Jangan hanya mengganti sw.js. Uji data sintetis, promosi setelah otorisasi, tutup semua tab/jendela aplikasi sebelum buka ulang online. Jangan hapus localStorage, cache origin atau cadangan. Jika runtime gagal, hentikan kegiatan.

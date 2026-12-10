@@ -2,19 +2,21 @@
 
 <h1 align="center">HUNIDAYA</h1>
 <p align="center"><strong>Pahami kemampuanmu, rencanakan rumahmu.</strong><br>Asisten kesiapan pembiayaan rumah bagi pekerja berpenghasilan tidak tetap</p>
-<p align="center"><img alt="Versi" src="https://img.shields.io/badge/versi-2.0.0--RC2-FF4C2B"> <img alt="Status" src="https://img.shields.io/badge/status-CANDIDATE-orange"> <img alt="Platform" src="https://img.shields.io/badge/platform-PWA-080F1B"> <img alt="Bahasa" src="https://img.shields.io/badge/bahasa-Indonesia-329DD2"></p>
+<p align="center"><img alt="Versi" src="https://img.shields.io/badge/versi-2.0.0--RC3-FF4C2B"> <img alt="Status" src="https://img.shields.io/badge/status-CANDIDATE-orange"> <img alt="Platform" src="https://img.shields.io/badge/platform-PWA-080F1B"> <img alt="Bahasa" src="https://img.shields.io/badge/bahasa-Indonesia-329DD2"></p>
 <p align="center"><a href="https://polkesrayapress.github.io/hunidaya/">Buka HUNIDAYA</a> · <a href="https://polkesrayapress.github.io/hunidaya/#panduan">Panduan</a> · <a href="https://polkesrayapress.github.io/hunidaya/#keamanan">Keamanan</a> · <a href="CHANGELOG.md">Riwayat versi</a></p>
 
 ![Lingkungan perumahan dengan pepohonan](assets/Housing.webp)
 
 *Foto ilustrasi: [Housing.jpg](https://commons.wikimedia.org/wiki/File:Housing.jpg) oleh Awtux, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Versi WebP dari unggahan (ukuran dan format berbeda dari JPEG asli), tanpa pengeditan tambahan pada batch ini. Hero aplikasi menggunakan pemotongan visual. Bukan foto penawaran rumah subsidi. Lihat [PHOTO_LICENSE.md](PHOTO_LICENSE.md).*
 
-> **Status:** v2.0.0-RC2 Institutional Privacy & Pilot Readiness CANDIDATE. Prototipe independen, bukan layanan resmi BTN, BP Tapera atau lembaga kredit. Bukan persetujuan kredit maupun nasihat keuangan personal. Pemilik sebelumnya melaporkan v1.9.0-RC2 terpasang dan berjalan lancar (USER_REPORTED_PASS historis); runtime v2.0.0-RC2 belum diverifikasi. Gunakan data sintetis sampai gate wajib terpenuhi.
+> **Status:** v2.0.0-RC3 Operational Diagnostics CANDIDATE. Prototipe independen, bukan layanan resmi BTN, BP Tapera atau lembaga kredit. Bukan persetujuan kredit maupun nasihat keuangan personal. Pemilik sebelumnya melaporkan v1.9.0-RC2 terpasang dan berjalan lancar (USER_REPORTED_PASS historis); runtime v2.0.0-RC3 belum diverifikasi. Gunakan data sintetis sampai gate wajib terpenuhi.
 
-**Pembaruan v2.0:** Panduan komunitas dan lembaga, checklist kesiapan di menu Panduan, [SOP pilot](SOP_PILOT.md) dan [form evaluasi agregat](FORM_EVALUASI_PILOT.md). FULL WebUpload 42 file dalam tiga bagian; UPDATE dari v2.0.0-RC1 lengkap sesuai [PANDUAN-UPLOAD.md](PANDUAN-UPLOAD.md). SHA-256 aset PWA tetap diperiksa. Tidak ada perubahan mesin finansial, palet, skema data, atau akses.
+**Pembaruan v2.0:** Panduan komunitas dan lembaga, checklist kesiapan di menu Panduan, [SOP pilot](SOP_PILOT.md) dan [form evaluasi agregat](FORM_EVALUASI_PILOT.md). FULL WebUpload 43 file dalam tiga bagian; UPDATE dari v2.0.0-RC2 lengkap sesuai [PANDUAN-UPLOAD.md](PANDUAN-UPLOAD.md). SHA-256 aset PWA tetap diperiksa. Tidak ada perubahan mesin finansial, palet, skema data, atau akses.
 
 
 **Pembaruan RC2:** perlindungan ekspor hasil uji dan bantuan suara. Tidak mengubah format laporan, data tersimpan atau rumus. Gunakan data sintetis hingga gerbang pilot selesai.
+
+**Pembaruan RC3:** buka Keamanan > Periksa kesiapan perangkat > Periksa status perangkat. Panel menampilkan status worker, keberadaan 26 aset di cache versi ini, petunjuk jaringan dan dukungan Web Crypto/Web Locks. Tidak mengakses data pengguna, tidak memaksa pembaruan, dan bukan bukti aplikasi berfungsi offline. Uji mode pesawat dengan data sintetis.
 
 ## Daftar isi
 
@@ -277,7 +279,7 @@ Seluruh berkas runtime di atas harus diterbitkan bersamaan. WebUpload hanya memu
 Lihat [UAT_INTEGRATION.md](UAT_INTEGRATION.md) untuk langkah pengujian end-to-end dan [SECURITY_REVIEW.md](SECURITY_REVIEW.md) untuk risiko tersisa.
 
 
-**Untuk hasil kandidat 2.0.0-RC2, baca [TEST_REPORT.md](TEST_REPORT.md).** Angka dan catatan versi sebelumnya adalah historis, bukan kelulusan kandidat ini.
+**Untuk hasil kandidat 2.0.0-RC3, baca [TEST_REPORT.md](TEST_REPORT.md).** Angka dan catatan versi sebelumnya adalah historis, bukan kelulusan kandidat ini.
 
 Kandidat RC1 sebelumnya memakai POLKESRAYA AI ENGINEERING v2.1-alpha1 dengan scope koreksi jarak ikon dan teks, penghapusan kalimat teknis pada hero, serta distribusi per folder. Pengujian integrasi penuh belum dijalankan. Tidak ada penambahan fitur bisnis, perubahan skema data, kuis, mesin klasifikasi finansial atau palet dasar. Mesin hitung, parameter regulasi, fitur, kunci penyimpanan dan ikon dipertahankan. [TEST_REPORT.md](TEST_REPORT.md) memuat bukti aktual kandidat ini. [RELEASE_MANIFEST.json](RELEASE_MANIFEST.json) memuat hash file runtime. PASS dari versi lama adalah bukti historis, bukan kelulusan kandidat ini.
 
@@ -303,7 +305,7 @@ Slide 4 melaporkan uji awal enam pengguna dengan data sendiri, skor pemahaman pe
 
 Untuk pembaruan, pertahankan salinan rilis lama, unggah aset secara konsisten, dan naikkan versi cache saat runtime berubah. Tutup semua tab/jendela PWA lama agar worker baru dapat aktif sesuai siklus browser. Jangan menghapus seluruh Cache Storage atau localStorage origin bersama. Data pendamping dan uji perlu dicadangkan hanya dengan izin yang sah dan perlindungan file.
 
-Bila kandidat gagal, kembalikan seluruh runtime v2.0.0-RC1 yang tepat (atau baseline yang benar-benar terpasang sebelum upgrade), tutup tab lama dan verifikasi pembaruan serta data dengan fixture sintetis. Jangan kembali ke worker v1.6.2 yang memiliki risiko penghapusan cache lintas aplikasi. Lihat [ROLLBACK.md](ROLLBACK.md).
+Bila kandidat gagal, kembalikan seluruh runtime v2.0.0-RC2 yang tepat (atau baseline yang benar-benar terpasang sebelum upgrade), tutup tab lama dan verifikasi pembaruan serta data dengan fixture sintetis. Jangan kembali ke worker v1.6.2 yang memiliki risiko penghapusan cache lintas aplikasi. Lihat [ROLLBACK.md](ROLLBACK.md).
 
 ## 13. FAQ dan bantuan
 
@@ -384,3 +386,6 @@ Rujukan ini bukan pernyataan bahwa semua ketentuan masih berlaku pada tanggal ri
 Identitas tim dicantumkan pada footer website. HUNIDAYA merupakan prototipe independen; penyebutan Tim Polkesraya tidak menyatakan pengesahan institusi atau kemitraan bank.
 
 <p align="center"><strong>HUNIDAYA</strong><br>Pahami kemampuanmu, rencanakan rumahmu.</p>
+
+### v2.0.0-RC3
+Pemeriksaan perangkat read-only; kandidat, pengujian integrasi dan validasi domain masih terbuka.
